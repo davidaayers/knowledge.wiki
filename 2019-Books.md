@@ -4,24 +4,40 @@
 
 ### Reading
 
-* Domain Driven Design, Eric Evans
+* [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
+* [Kafka: The Definitive Guide](https://www.amazon.com/Kafka-Definitive-Real-Time-Stream-Processing/dp/1491936169/ref=sr_1_1?crid=3N1HEUAOUL7NK&keywords=kafka+the+definitive+guide&qid=1548193986&s=Books&sprefix=kafka+the+d%2Cstripbooks%2C159&sr=1-1), Neha Narkhede & Gwen Shapira & Todd Palino
 
 ### Backlog
 
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
 * [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
+* [Why Zebras Don't Get Ulcers](https://www.amazon.com/Why-Zebras-Dont-Ulcers-Third/dp/0805073698), Rober Sapolsky
+* [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
+* [Antifragile: Things That Gain from Disorder](https://www.amazon.com/Antifragile-Things-That-Disorder-Incerto/dp/1400067820/ref=sr_1_1?crid=2MRULHBHQYDTJ&keywords=antifragile&qid=1548193810&s=Books&sprefix=antifra%2Cstripbooks%2C157&sr=1-1), Nassim Nicholas Taleb
+* [Sprint](https://www.amazon.com/Sprint-Solve-Problems-Test-Ideas/dp/150112174X/ref=sr_1_1?keywords=sprint&qid=1548193864&s=Books&sr=1-1), Jake Knapp & Others
+* [Making Work Visible: Exposing Time Theft to Optimize Work & Flow](https://www.amazon.com/Making-Work-Visible-Exposing-Optimize/dp/1942788150/ref=sr_1_1?crid=AN288JZMTJYD&keywords=making+work+visible&qid=1548193901&s=Books&sprefix=making+work+vi%2Cstripbooks%2C156&sr=1-1), Dominica Degrandis
+* [Lean UX: Designing Great Products with Agile Teams](https://www.amazon.com/Lean-UX-Designing-Great-Products/dp/1491953608/ref=sr_1_1?crid=PX95AF39NOW0&keywords=lean+ux&qid=1548193939&s=Books&sprefix=lean+ux%2Cstripbooks%2C216&sr=1-1), Jeff Gothelf & Josh Seiden
+* [Stories For Work: The Essential Guide To Business Storytelling](https://www.amazon.com/STORIES-WORK-ESSENTIAL-BUSINESS-STORYTELLING/dp/0730343294/ref=sr_1_1?keywords=stories+for+work&qid=1548194040&s=Books&sr=1-1), Gabrielle Dolan
+* [The Principles of Product Development Flow](https://www.amazon.com/Principles-Product-Development-Flow-Generation/dp/1935401009/ref=sr_1_2?crid=24KRM8KC9LUFH&keywords=principles+of+product+development+flow&qid=1548194096&s=Books&sprefix=principles+of+produ%2Cstripbooks%2C155&sr=1-2-catcorr), Donald G. Reinertsen
+* [Let the Story Do the Work: The Art of Storytelling for Business Success](https://www.amazon.com/Let-Story-Do-Work-Storytelling/dp/0814438016/ref=sr_1_2?crid=AI9YMZXKG9Y3&keywords=let+the+story+do+the+work&qid=1548194124&s=Books&sprefix=let+the+stor%2Cstripbooks%2C153&sr=1-2), Esther Choy
+* [Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers](https://www.amazon.com/Gamestorming-Playbook-Innovators-Rulebreakers-Changemakers/dp/0596804172/ref=sr_1_1?crid=33OUK10KIV9U&keywords=gamestorming&qid=1548194177&s=Books&sprefix=gamestor%2Cstripbooks%2C155&sr=1-1), Dave Gray & Sunni Brown & James Macanufo
 
 ### Finished
 
 ## Fiction
 
 ### Reading
-* Vicious, VE Schwab
+* [Vicious](https://www.amazon.com/Vicious-Villains-V-Schwab/dp/125016026X/ref=sr_1_1?crid=2RU52347UGSM6&keywords=vicious+ve+schwab&qid=1548194461&sprefix=vicious%2Caps%2C160&sr=8-1), VE Schwab
 
 ### Backlog
-* The Raw Shark Texts, Steven Hall
-* Sandman - The Doll's House, Neil Gaiman
-* Sandman - Dream Country, Neil Gaiman
-* The Teleportation Accident, Ned Beauman
+* [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
+* [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
+* [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
+* [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
+* [The Consuming Fire](https://www.audible.com/pd/The-Consuming-Fire-Audiobook/B07HNMVMK8?ref=a_lib_c4_libItem_4_B07HNMVMK8&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), John Scalzi
+* [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton
+* [Chasm City](https://www.audible.com/pd/Chasm-City-Audiobook/B0030MTMLS?ref=a_lib_c4_libItem_2_B0030MTMLS&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&), Alastair Reynolds
+* [Sourdough](https://www.audible.com/pd/Sourdough-Audiobook/B073JXRBT2?ref=a_lib_c4_libItem_1_B073JXRBT2&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&), Robin Sloan
+* [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&), Jeremy Robinson
 
 ### Finished
