@@ -9,13 +9,13 @@
 
 ### Backlog
 
+* [Making Work Visible: Exposing Time Theft to Optimize Work & Flow](https://www.amazon.com/Making-Work-Visible-Exposing-Optimize/dp/1942788150/ref=sr_1_1?crid=AN288JZMTJYD&keywords=making+work+visible&qid=1548193901&s=Books&sprefix=making+work+vi%2Cstripbooks%2C156&sr=1-1), Dominica Degrandis
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
 * [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
 * [Why Zebras Don't Get Ulcers](https://www.amazon.com/Why-Zebras-Dont-Ulcers-Third/dp/0805073698), Rober Sapolsky
 * [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
 * [Antifragile: Things That Gain from Disorder](https://www.amazon.com/Antifragile-Things-That-Disorder-Incerto/dp/1400067820/ref=sr_1_1?crid=2MRULHBHQYDTJ&keywords=antifragile&qid=1548193810&s=Books&sprefix=antifra%2Cstripbooks%2C157&sr=1-1), Nassim Nicholas Taleb
 * [Sprint](https://www.amazon.com/Sprint-Solve-Problems-Test-Ideas/dp/150112174X/ref=sr_1_1?keywords=sprint&qid=1548193864&s=Books&sr=1-1), Jake Knapp & Others
-* [Making Work Visible: Exposing Time Theft to Optimize Work & Flow](https://www.amazon.com/Making-Work-Visible-Exposing-Optimize/dp/1942788150/ref=sr_1_1?crid=AN288JZMTJYD&keywords=making+work+visible&qid=1548193901&s=Books&sprefix=making+work+vi%2Cstripbooks%2C156&sr=1-1), Dominica Degrandis
 * [Lean UX: Designing Great Products with Agile Teams](https://www.amazon.com/Lean-UX-Designing-Great-Products/dp/1491953608/ref=sr_1_1?crid=PX95AF39NOW0&keywords=lean+ux&qid=1548193939&s=Books&sprefix=lean+ux%2Cstripbooks%2C216&sr=1-1), Jeff Gothelf & Josh Seiden
 * [Stories For Work: The Essential Guide To Business Storytelling](https://www.amazon.com/STORIES-WORK-ESSENTIAL-BUSINESS-STORYTELLING/dp/0730343294/ref=sr_1_1?keywords=stories+for+work&qid=1548194040&s=Books&sr=1-1), Gabrielle Dolan
 * [The Principles of Product Development Flow](https://www.amazon.com/Principles-Product-Development-Flow-Generation/dp/1935401009/ref=sr_1_2?crid=24KRM8KC9LUFH&keywords=principles+of+product+development+flow&qid=1548194096&s=Books&sprefix=principles+of+produ%2Cstripbooks%2C155&sr=1-2-catcorr), Donald G. Reinertsen
@@ -26,10 +26,12 @@
 
 ## Fiction
 
+* Nothing currently
+
 ### Reading
-* [Vicious](https://www.amazon.com/Vicious-Villains-V-Schwab/dp/125016026X/ref=sr_1_1?crid=2RU52347UGSM6&keywords=vicious+ve+schwab&qid=1548194461&sprefix=vicious%2Caps%2C160&sr=8-1), VE Schwab
 
 ### Backlog
+
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
@@ -41,3 +43,5 @@
 * [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&), Jeremy Robinson
 
 ### Finished
+
+* [Vicious](https://www.amazon.com/Vicious-Villains-V-Schwab/dp/125016026X/ref=sr_1_1?crid=2RU52347UGSM6&keywords=vicious+ve+schwab&qid=1548194461&sprefix=vicious%2Caps%2C160&sr=8-1), VE Schwab
