@@ -7,3 +7,7 @@ A collections of links and thoughts about Architecture.
 ## Reference
 
 * [Why Architectural Diagrams?](https://www.infoq.com/articles/why-architectural-diagrams)
+
+## Other
+
+* [APIs](Apis)
