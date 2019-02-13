@@ -9,3 +9,4 @@ Engineering Management:
 * https://github.com/ryanburgess/engineer-manager/blob/master/README.md
 * https://github.com/davidaayers/knowledge/wiki/IT-Specific/_edit
 * https://github.com/LappleApple/awesome-leading-and-managing
+* https://github.com/engmanagers/awesome-engineering-management
