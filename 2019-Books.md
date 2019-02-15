@@ -6,6 +6,7 @@
 
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
 * [Kafka: The Definitive Guide](https://www.amazon.com/Kafka-Definitive-Real-Time-Stream-Processing/dp/1491936169/ref=sr_1_1?crid=3N1HEUAOUL7NK&keywords=kafka+the+definitive+guide&qid=1548193986&s=Books&sprefix=kafka+the+d%2Cstripbooks%2C159&sr=1-1), Neha Narkhede & Gwen Shapira & Todd Palino
+* [How to Meditate: A Practical Guide to Making Friends with Your Mind](https://www.amazon.com/How-Meditate-Practical-Making-Friends/dp/1604079339), Pema Chodron
 
 ### Backlog (Owned)
 
