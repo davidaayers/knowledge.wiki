@@ -4,3 +4,8 @@ Useful information about managing people
 * [Hiring](Hiring)
 * [Meetings](Meetings)
 * [IT Specific Management](IT-Specific)
+
+
+Probably need a new page for this, but I like this article about writing produce specs, and it can be expanded, I think, on how to write good plans in general for IT projects:
+
+* https://goberoi.com/on-writing-product-specs-5ca697b992fd
