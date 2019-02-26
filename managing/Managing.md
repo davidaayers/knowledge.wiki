@@ -5,3 +5,8 @@ Useful information about managing people
 * [Meetings](Meetings)
 * [IT Specific Management](IT-Specific)
 * [Taking over a Team](New-Team)
+
+Probably need a new page for this, but I like this article about writing produce specs, and it can be expanded, I think, on how to write good plans in general for IT projects:
+
+* https://goberoi.com/on-writing-product-specs-5ca697b992fd
+* https://goberoi.com/on-writing-product-roadmaps-a4d72f96326c <- companion article on product roadmaps
