@@ -2,6 +2,7 @@ I have to switch to a windows computer for my new job. I'm starting to collect t
 
 These links may or may not be useful:
 
+* https://github.com/notable/notable
 * https://www.theverge.com/circuitbreaker/2017/4/24/15406020/lightshot-seer-wox-windows-10-mac-essential-apps
 * https://zapier.com/blog/best-windows-productivity-software/
 * https://www.hongkiat.com/blog/free-windows-productivity-tools/
