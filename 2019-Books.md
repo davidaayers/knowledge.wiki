@@ -31,6 +31,8 @@
 
 ### Finished
 
+* [The Sketchnote Handbook Video Edition: the illustrated guide to visual note taking](https://www.amazon.com/gp/product/0321885112/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1), Mike Rohde
+
 ## Fiction
 
 ### Reading
