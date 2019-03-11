@@ -37,16 +37,15 @@
 
 ### Reading
 
-* [Revelation Space](https://www.audible.com/pd/Revelation-Space-Audiobook/B002V5GYHA?ref=a_series_c5_lProduct_1_1&pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=4RGG1VFXZHWSMSNPC0B7&) (Audiobook), Alistair Reynolds
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
 
+* [Chasm City](https://www.audible.com/pd/Chasm-City-Audiobook/B0030MTMLS?ref=a_lib_c4_libItem_2_B0030MTMLS&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Alastair Reynolds
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton
-* [Chasm City](https://www.audible.com/pd/Chasm-City-Audiobook/B0030MTMLS?ref=a_lib_c4_libItem_2_B0030MTMLS&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Alastair Reynolds
 * [Sourdough](https://www.audible.com/pd/Sourdough-Audiobook/B073JXRBT2?ref=a_lib_c4_libItem_1_B073JXRBT2&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Robin Sloan
 * [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Jeremy Robinson
 
@@ -58,4 +57,4 @@
 
 * [Vicious](https://www.amazon.com/Vicious-Villains-V-Schwab/dp/125016026X/ref=sr_1_1?crid=2RU52347UGSM6&keywords=vicious+ve+schwab&qid=1548194461&sprefix=vicious%2Caps%2C160&sr=8-1), VE Schwab (1/28/2019)
 * [The Consuming Fire](https://www.audible.com/pd/The-Consuming-Fire-Audiobook/B07HNMVMK8?ref=a_lib_c4_libItem_4_B07HNMVMK8&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), John Scalzi (2/5/2019)
-
+* [Revelation Space](https://www.audible.com/pd/Revelation-Space-Audiobook/B002V5GYHA?ref=a_series_c5_lProduct_1_1&pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=4RGG1VFXZHWSMSNPC0B7&) (Audiobook), Alistair Reynolds
