@@ -3,4 +3,3 @@
 * [Architecture](Architecture)
 * [Managing](Managing)
 * [Getting Organized](Getting-Organized)
-
