@@ -11,9 +11,11 @@ Not Windows Specific:
 * Gimp
 * Sublime Text 3 - Duh
 
+Tried and rejected:
+* [Notable](https://github.com/notable/notable). I really, really wanted this to work. Evernote is fine, but I really want a markdown-compatible editor, and loved Bear notes. This just isn't ready for primetime. Lots of little bugs, and as much as I'd like to, I don't have the time to devote to helping make it better (it's open source).
+
 These links may or may not be useful:
 
-* https://github.com/notable/notable
 * https://www.theverge.com/circuitbreaker/2017/4/24/15406020/lightshot-seer-wox-windows-10-mac-essential-apps
 * https://zapier.com/blog/best-windows-productivity-software/
 * https://www.hongkiat.com/blog/free-windows-productivity-tools/
