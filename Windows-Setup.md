@@ -1,4 +1,15 @@
-I have to switch to a windows computer for my new job. I'm starting to collect things that will make this less painful:
+I recently switched to a windows machine as my primary work computer, after being a mac user for the last 10+ years. I'm recording some of my learning and programs I find useful here.
+
+Things I actually installed:
+* Greenshot (https://getgreenshot.org/) - Better screenshot capabilities, bonus points for open source. Defaults to replace print-screen button.
+* Git for windows
+* Conemu - The git bash terminal window sucks
+
+Not Windows Specific:
+* Dropbox
+* Evernote
+* Gimp
+* Sublime Text 3 - Duh
 
 These links may or may not be useful:
 
