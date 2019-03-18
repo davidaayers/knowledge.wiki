@@ -26,3 +26,6 @@ These links may or may not be useful:
 * https://github.com/jayharris/dotfiles-windows
 * http://jbeckwith.com/2012/11/28/5-steps-to-a-better-windows-command-line/
 * https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux
+
+Random other stuff:
+* [Using a superdrive with a windows PC](http://osxdaily.com/2018/02/25/use-apple-superdrive-windows/)
