@@ -57,8 +57,8 @@
 
 * [Vicious](https://www.amazon.com/Vicious-Villains-V-Schwab/dp/125016026X/ref=sr_1_1?crid=2RU52347UGSM6&keywords=vicious+ve+schwab&qid=1548194461&sprefix=vicious%2Caps%2C160&sr=8-1), VE Schwab (1/28/2019)
 * [The Consuming Fire](https://www.audible.com/pd/The-Consuming-Fire-Audiobook/B07HNMVMK8?ref=a_lib_c4_libItem_4_B07HNMVMK8&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), John Scalzi (2/5/2019)
-* [Revelation Space](https://www.audible.com/pd/Revelation-Space-Audiobook/B002V5GYHA?ref=a_series_c5_lProduct_1_1&pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=4RGG1VFXZHWSMSNPC0B7&) (Audiobook), Alistair Reynolds
-* [Chasm City](https://www.audible.com/pd/Chasm-City-Audiobook/B0030MTMLS?ref=a_lib_c4_libItem_2_B0030MTMLS&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Alastair Reynolds
-* [Sourdough](https://www.audible.com/pd/Sourdough-Audiobook/B073JXRBT2?ref=a_lib_c4_libItem_1_B073JXRBT2&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Robin Sloan
+* [Revelation Space](https://www.audible.com/pd/Revelation-Space-Audiobook/B002V5GYHA?ref=a_series_c5_lProduct_1_1&pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=4RGG1VFXZHWSMSNPC0B7&) (Audiobook), Alistair Reynolds (March 2019)
+* [Chasm City](https://www.audible.com/pd/Chasm-City-Audiobook/B0030MTMLS?ref=a_lib_c4_libItem_2_B0030MTMLS&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Alastair Reynolds (March 2019)
+* [Sourdough](https://www.audible.com/pd/Sourdough-Audiobook/B073JXRBT2?ref=a_lib_c4_libItem_1_B073JXRBT2&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Robin Sloan (3/26/2019)
 
 
