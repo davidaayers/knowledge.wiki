@@ -37,6 +37,7 @@
 
 ### Reading
 
+* [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Jeremy Robinson
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
@@ -45,7 +46,6 @@
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton
-* [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Jeremy Robinson
 
 ### Wishlist
 
