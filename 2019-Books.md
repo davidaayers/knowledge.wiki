@@ -52,6 +52,7 @@
 * [Dead Moon](https://www.audible.com/pd/Dead-Moon-Audiobook/B07MS6267K) (Audiobook Only), Peter Clines
 * [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1), Ian McDonald
 * [Fall; or, Dodge in Hell: A Novel](https://www.amazon.com/Fall-Dodge-Hell-Neal-Stephenson/dp/006245871X/ref=pd_sim_14_2/132-8156768-9102765?_encoding=UTF8&pd_rd_i=006245871X&pd_rd_r=6387d220-443d-11e9-a7ea-b1e25892d333&pd_rd_w=diGLC&pd_rd_wg=G76zH&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=6QVS498GBY3MZQRTN8H7&psc=1&refRID=6QVS498GBY3MZQRTN8H7), Neal Stephenson
+* [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1), C. Robert Cargill
 
 ### Finished
 
