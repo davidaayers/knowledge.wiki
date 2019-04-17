@@ -28,6 +28,8 @@
 * [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott
 * [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402), David J. Anderson
 * [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
+* [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
+* [How to Do Nothing](https://www.amazon.com/How-Do-Nothing-Resisting-Attention/dp/1612197493/ref=sr_1_1?keywords=how+to+do+nothing&qid=1555522993&s=gateway&sr=8-1), Jenny Odell
 
 ### Finished
 
