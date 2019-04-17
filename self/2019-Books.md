@@ -37,7 +37,7 @@
 
 ### Reading
 
-* [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Jeremy Robinson
+* [Tiamat's Wrath: The Expanse, Book 8](https://www.audible.com/pd/Tiamats-Wrath-Audiobook/1980006520?ref=a_account_p_c1_order_detail_pdp&pf_rd_p=be5880e8-6386-440e-a7af-e00fdf352b08&pf_rd_r=MM17GRK9MDVFSNW1ZCM5), (Audiobook) James S. A. Corey
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
@@ -61,5 +61,6 @@
 * [Revelation Space](https://www.audible.com/pd/Revelation-Space-Audiobook/B002V5GYHA?ref=a_series_c5_lProduct_1_1&pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=4RGG1VFXZHWSMSNPC0B7&) (Audiobook), Alistair Reynolds (March 2019)
 * [Chasm City](https://www.audible.com/pd/Chasm-City-Audiobook/B0030MTMLS?ref=a_lib_c4_libItem_2_B0030MTMLS&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Alastair Reynolds (March 2019)
 * [Sourdough](https://www.audible.com/pd/Sourdough-Audiobook/B073JXRBT2?ref=a_lib_c4_libItem_1_B073JXRBT2&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Robin Sloan (3/26/2019)
+* [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Jeremy Robinson (4/9/2019)
 
 
