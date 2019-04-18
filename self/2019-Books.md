@@ -47,7 +47,7 @@
 
 ### Backlog (Owned)
 
-* [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1), Ian McDonald
+* [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
