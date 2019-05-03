@@ -5,7 +5,6 @@
 ### Reading
 
 * [The Phoenix Project](https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/0988262592), Gene Kim, Kevin Behr, George Spafford (re-reading for book club)
-* [How to Meditate: A Practical Guide to Making Friends with Your Mind](https://www.amazon.com/How-Meditate-Practical-Making-Friends/dp/1604079339), Pema Chodron
 
 ### Backlog (Owned)
 
@@ -35,19 +34,17 @@
 * [Kafka: The Definitive Guide](https://www.amazon.com/Kafka-Definitive-Real-Time-Stream-Processing/dp/1491936169/ref=sr_1_1?crid=3N1HEUAOUL7NK&keywords=kafka+the+definitive+guide&qid=1548193986&s=Books&sprefix=kafka+the+d%2Cstripbooks%2C159&sr=1-1), Neha Narkhede & Gwen Shapira & Todd Palino. Same as above.
 
 ### Finished
-
-* [The Sketchnote Handbook Video Edition: the illustrated guide to visual note taking](https://www.amazon.com/gp/product/0321885112/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1), Mike Rohde
+* [The Sketchnote Handbook Video Edition: the illustrated guide to visual note taking](https://www.amazon.com/gp/product/0321885112/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1), Mike Rohde (March, 2019)
+* [How to Meditate: A Practical Guide to Making Friends with Your Mind](https://www.amazon.com/How-Meditate-Practical-Making-Friends/dp/1604079339), Pema Chodron (4/30/19)
 
 ## Fiction
 
 ### Reading
-
-* [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton
+* [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
 
-* [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
@@ -67,5 +64,4 @@
 * [Sourdough](https://www.audible.com/pd/Sourdough-Audiobook/B073JXRBT2?ref=a_lib_c4_libItem_1_B073JXRBT2&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Robin Sloan (3/26/2019)
 * [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Jeremy Robinson (4/9/2019)
 * [Tiamat's Wrath: The Expanse, Book 8](https://www.audible.com/pd/Tiamats-Wrath-Audiobook/1980006520?ref=a_account_p_c1_order_detail_pdp&pf_rd_p=be5880e8-6386-440e-a7af-e00fdf352b08&pf_rd_r=MM17GRK9MDVFSNW1ZCM5), (Audiobook) James S. A. Corey (4/17/2019)
-
-
+* [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton (April 2019)
