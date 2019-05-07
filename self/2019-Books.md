@@ -28,6 +28,7 @@
 * [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
 * [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
 * [How to Do Nothing](https://www.amazon.com/How-Do-Nothing-Resisting-Attention/dp/1612197493/ref=sr_1_1?keywords=how+to+do+nothing&qid=1555522993&s=gateway&sr=8-1), Jenny Odell
+* [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson
 
 ### On Hold (Books I was reading but decided not to finish)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
