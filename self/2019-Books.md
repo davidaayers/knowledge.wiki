@@ -41,7 +41,7 @@
 ## Fiction
 
 ### Reading
-* [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald
+* [Dead Moon](https://www.audible.com/pd/Dead-Moon-Audiobook/B07MS6267K) (Audiobook Only), Peter Clines
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
@@ -52,7 +52,6 @@
 
 ### Wishlist
 
-* [Dead Moon](https://www.audible.com/pd/Dead-Moon-Audiobook/B07MS6267K) (Audiobook Only), Peter Clines
 * [Fall; or, Dodge in Hell: A Novel](https://www.amazon.com/Fall-Dodge-Hell-Neal-Stephenson/dp/006245871X/ref=pd_sim_14_2/132-8156768-9102765?_encoding=UTF8&pd_rd_i=006245871X&pd_rd_r=6387d220-443d-11e9-a7ea-b1e25892d333&pd_rd_w=diGLC&pd_rd_wg=G76zH&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=6QVS498GBY3MZQRTN8H7&psc=1&refRID=6QVS498GBY3MZQRTN8H7), Neal Stephenson
 * [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1), C. Robert Cargill
 
@@ -66,3 +65,4 @@
 * [Infinite](https://www.audible.com/pd/Infinite-Audiobook/B076QGRFGD?ref=a_lib_c4_libItem_0_B076QGRFGD&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Jeremy Robinson (4/9/2019)
 * [Tiamat's Wrath: The Expanse, Book 8](https://www.audible.com/pd/Tiamats-Wrath-Audiobook/1980006520?ref=a_account_p_c1_order_detail_pdp&pf_rd_p=be5880e8-6386-440e-a7af-e00fdf352b08&pf_rd_r=MM17GRK9MDVFSNW1ZCM5), (Audiobook) James S. A. Corey (4/17/2019)
 * [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton (April 2019)
+* [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald (5/7/2019)
