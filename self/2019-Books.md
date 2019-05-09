@@ -45,7 +45,7 @@
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
-
+* [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1), C. Robert Cargill
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
@@ -53,7 +53,6 @@
 ### Wishlist
 
 * [Fall; or, Dodge in Hell: A Novel](https://www.amazon.com/Fall-Dodge-Hell-Neal-Stephenson/dp/006245871X/ref=pd_sim_14_2/132-8156768-9102765?_encoding=UTF8&pd_rd_i=006245871X&pd_rd_r=6387d220-443d-11e9-a7ea-b1e25892d333&pd_rd_w=diGLC&pd_rd_wg=G76zH&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=6QVS498GBY3MZQRTN8H7&psc=1&refRID=6QVS498GBY3MZQRTN8H7), Neal Stephenson
-* [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1), C. Robert Cargill
 
 ### Finished
 
