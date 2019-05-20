@@ -42,11 +42,10 @@
 ## Fiction
 
 ### Reading
-* [Dead Moon](https://www.audible.com/pd/Dead-Moon-Audiobook/B07MS6267K) (Audiobook Only), Peter Clines
+* [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1) (Audiobook), C. Robert Cargill
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
-* [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1) (Audiobook), C. Robert Cargill
 * [Redemption Ark](https://www.audible.com/pd/Redemption-Ark-Audiobook/B002V1O58E?ref=a_typ_c1_lProduct_1&pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=HZ84WVV6KZP5AWD048P5) (Audiobook), Alistair Reynolds
 * [Absolution Gap](https://www.audible.com/pd/Absolution-Gap-Audiobook/B002V5B3BW?ref=a_typ_c1_lProduct_2&pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=HZ84WVV6KZP5AWD048P5) (Audiobook), Alistair Reynolds
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -68,3 +67,4 @@
 * [Tiamat's Wrath: The Expanse, Book 8](https://www.audible.com/pd/Tiamats-Wrath-Audiobook/1980006520?ref=a_account_p_c1_order_detail_pdp&pf_rd_p=be5880e8-6386-440e-a7af-e00fdf352b08&pf_rd_r=MM17GRK9MDVFSNW1ZCM5), (Audiobook) James S. A. Corey (4/17/2019)
 * [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton (April 2019)
 * [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald (5/7/2019)
+* [Dead Moon](https://www.audible.com/pd/Dead-Moon-Audiobook/B07MS6267K) (Audiobook Only), Peter Clines (5/18/2019)
