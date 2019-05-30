@@ -29,7 +29,6 @@
 * [How to Do Nothing](https://www.amazon.com/How-Do-Nothing-Resisting-Attention/dp/1612197493/ref=sr_1_1?keywords=how+to+do+nothing&qid=1555522993&s=gateway&sr=8-1), Jenny Odell
 * [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson
 * [War and Peace and IT](https://www.amazon.com/War-Peace-Business-Leadership-Technology/dp/1942788711/ref=sr_1_1?keywords=war+and+peace+and+it&qid=1557851950&s=gateway&sr=8-1), Mark Schwartz
-* [An Elegant Puzzle: Systems of Engineering Management](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson
 
 ### On Hold (Books I was reading but decided not to finish)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
