@@ -42,7 +42,6 @@
 ## Fiction
 
 ### Reading
-* [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1) (Audiobook), C. Robert Cargill
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
@@ -68,3 +67,4 @@
 * [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton (April 2019)
 * [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald (5/7/2019)
 * [Dead Moon](https://www.audible.com/pd/Dead-Moon-Audiobook/B07MS6267K) (Audiobook Only), Peter Clines (5/18/2019)
+* [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1) (Audiobook), C. Robert Cargill (5/31/2019)
