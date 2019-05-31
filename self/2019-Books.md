@@ -19,10 +19,10 @@
 * [The Principles of Product Development Flow](https://www.amazon.com/Principles-Product-Development-Flow-Generation/dp/1935401009/ref=sr_1_2?crid=24KRM8KC9LUFH&keywords=principles+of+product+development+flow&qid=1548194096&s=Books&sprefix=principles+of+produ%2Cstripbooks%2C155&sr=1-2-catcorr), Donald G. Reinertsen
 * [Let the Story Do the Work: The Art of Storytelling for Business Success](https://www.amazon.com/Let-Story-Do-Work-Storytelling/dp/0814438016/ref=sr_1_2?crid=AI9YMZXKG9Y3&keywords=let+the+story+do+the+work&qid=1548194124&s=Books&sprefix=let+the+stor%2Cstripbooks%2C153&sr=1-2), Esther Choy
 * [Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers](https://www.amazon.com/Gamestorming-Playbook-Innovators-Rulebreakers-Changemakers/dp/0596804172/ref=sr_1_1?crid=33OUK10KIV9U&keywords=gamestorming&qid=1548194177&s=Books&sprefix=gamestor%2Cstripbooks%2C155&sr=1-1), Dave Gray & Sunni Brown & James Macanufo
+* [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott
 
 ### Wishlist
 
-* [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott
 * [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402), David J. Anderson
 * [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
 * [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
