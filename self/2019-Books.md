@@ -54,6 +54,7 @@
 ### Wishlist
 
 * [Fall; or, Dodge in Hell: A Novel](https://www.amazon.com/Fall-Dodge-Hell-Neal-Stephenson/dp/006245871X/ref=pd_sim_14_2/132-8156768-9102765?_encoding=UTF8&pd_rd_i=006245871X&pd_rd_r=6387d220-443d-11e9-a7ea-b1e25892d333&pd_rd_w=diGLC&pd_rd_wg=G76zH&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=6QVS498GBY3MZQRTN8H7&psc=1&refRID=6QVS498GBY3MZQRTN8H7), Neal Stephenson
+* [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
 
 ### Finished
 
