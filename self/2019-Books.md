@@ -44,10 +44,11 @@
 ## Fiction
 
 ### Reading
+* [Redemption Ark](https://www.audible.com/pd/Redemption-Ark-Audiobook/B002V1O58E?
 * [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
 
 ### Backlog (Owned)
-* [Redemption Ark](https://www.audible.com/pd/Redemption-Ark-Audiobook/B002V1O58E?ref=a_typ_c1_lProduct_1&pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=HZ84WVV6KZP5AWD048P5) (Audiobook), Alistair Reynolds
+ref=a_typ_c1_lProduct_1&pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=HZ84WVV6KZP5AWD048P5) (Audiobook), Alistair Reynolds
 * [Absolution Gap](https://www.audible.com/pd/Absolution-Gap-Audiobook/B002V5B3BW?ref=a_typ_c1_lProduct_2&pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=HZ84WVV6KZP5AWD048P5) (Audiobook), Alistair Reynolds
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
