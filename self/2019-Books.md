@@ -7,6 +7,7 @@
 
 ### Backlog (Owned)
 
+* [Remote: Office Not Required](https://www.amazon.com/Remote-Office-Required-Jason-Fried/dp/0091954673/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=), Jason Fried & David Heinemeier Hansson
 * [Making Work Visible: Exposing Time Theft to Optimize Work & Flow](https://www.amazon.com/Making-Work-Visible-Exposing-Optimize/dp/1942788150/ref=sr_1_1?crid=AN288JZMTJYD&keywords=making+work+visible&qid=1548193901&s=Books&sprefix=making+work+vi%2Cstripbooks%2C156&sr=1-1), Dominica Degrandis
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
 * [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
