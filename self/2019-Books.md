@@ -3,7 +3,6 @@
 ## Non-Fiction
 
 ### Reading
-* [The DevOps Handbook](https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations/dp/1942788002/ref=sxts_sxwds-bia?crid=3C6C0ZVGYW8B4&keywords=devops+handbook&pd_rd_i=1942788002&pd_rd_r=ed2554a0-5dc5-40c2-acdb-e22d6db38a45&pd_rd_w=S7xuM&pd_rd_wg=Cxoj6&pf_rd_p=f0479f98-a32d-45cd-9c12-7aaced42b1ec&pf_rd_r=V32ZBN9FF2WWD3KPCPXB&qid=1557852065&s=gateway&sprefix=devops+han%2Caps%2C175) (Re-reading for book club), Gene Kim, Patrick Debois, John Willis, Jez Humble
 
 ### Backlog (Owned)
 
@@ -41,6 +40,8 @@
 * [The Sketchnote Handbook Video Edition: the illustrated guide to visual note taking](https://www.amazon.com/gp/product/0321885112/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1), Mike Rohde (March, 2019)
 * [How to Meditate: A Practical Guide to Making Friends with Your Mind](https://www.amazon.com/How-Meditate-Practical-Making-Friends/dp/1604079339), Pema Chodron (4/30/2019)
 * [The Phoenix Project](https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/0988262592), Gene Kim, Kevin Behr, George Spafford (re-reading for book club) (5/10/2019)
+* [The DevOps Handbook](https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations/dp/1942788002/ref=sxts_sxwds-bia?crid=3C6C0ZVGYW8B4&keywords=devops+handbook&pd_rd_i=1942788002&pd_rd_r=ed2554a0-5dc5-40c2-acdb-e22d6db38a45&pd_rd_w=S7xuM&pd_rd_wg=Cxoj6&pf_rd_p=f0479f98-a32d-45cd-9c12-7aaced42b1ec&pf_rd_r=V32ZBN9FF2WWD3KPCPXB&qid=1557852065&s=gateway&sprefix=devops+han%2Caps%2C175) (Re-reading for book club), Gene Kim, Patrick Debois, John Willis, Jez Humble (6/21/2019)
+
 
 ## Fiction
 
