@@ -33,7 +33,7 @@
 * [Seeing What Other's Don't](https://www.amazon.com/Seeing-What-Others-Dont-Remarkable/dp/1610392515/ref=sr_1_1?keywords=seeing+what+other%27s+dont&qid=1560115352&s=gateway&sr=8-1), Gary Klein
 * [Range: Why Generalists Triumph in a Specialized World](https://www.amazon.com/dp/B07H1ZYWTM), David J. Epstein
 
-### On Hold (Books I was reading but decided not to finish)
+### On Hold (Books I was reading but decided not to finish because my role changed)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
 * [Kafka: The Definitive Guide](https://www.amazon.com/Kafka-Definitive-Real-Time-Stream-Processing/dp/1491936169/ref=sr_1_1?crid=3N1HEUAOUL7NK&keywords=kafka+the+definitive+guide&qid=1548193986&s=Books&sprefix=kafka+the+d%2Cstripbooks%2C159&sr=1-1), Neha Narkhede & Gwen Shapira & Todd Palino. Same as above.
 
