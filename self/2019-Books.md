@@ -70,5 +70,8 @@
 * [A Window into Time](https://www.audible.com/pd/A-Window-into-Time-Audiobook/B01KI9B8FI?ref=a_lib_c4_libItem_3_B01KI9B8FI&pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NDMD2GKVZYDZEKP70P4X&) (Audiobook), Peter F. Hamilton (April 2019)
 * [Luna: Moon Rising](https://www.amazon.com/Luna-Moon-Rising-Ian-McDonald/dp/0765391473/ref=sr_1_1?keywords=Luna%3A+Moon+Rising&qid=1552336602&s=gateway&sr=8-1) (Audiobook), Ian McDonald (5/7/2019)
 * [Dead Moon](https://www.audible.com/pd/Dead-Moon-Audiobook/B07MS6267K) (Audiobook Only), Peter Clines (5/18/2019)
+* [The Kind Worth Killing](https://www.audible.com/pd/The-Kind-Worth-Killing-Audiobook/B00TE22U2G?pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NN6BBND6DFJNPMPQVF78&ref=a_lib_c4_libItem_B00TE22U2G) (Audiobook), Peter Swanson (5/26/2019)
 * [Sea of Rust](https://www.amazon.com/Sea-Rust-C-Robert-Cargill/dp/0062405837/ref=sr_1_1?keywords=sea+of+rust&qid=1554488979&s=gateway&sr=8-1) (Audiobook), C. Robert Cargill (5/31/2019)
 * [Redemption Ark](https://www.audible.com/pd/Redemption-Ark-Audiobook/B002V1O58E?ref=a_typ_c1_lProduct_1&pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=HZ84WVV6KZP5AWD048P5) (Audiobook), Alistair Reynolds (6/27/2019)
+* [The Silent Patient](https://www.audible.com/pd/The-Silent-Patient-Audiobook/1250317533?pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NN6BBND6DFJNPMPQVF78&ref=a_lib_c4_libItem_1250317533) (Audiobook), Alex Michaelides (7/5/2019)
+
