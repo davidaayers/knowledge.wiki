@@ -33,6 +33,7 @@
 * [War and Peace and IT](https://www.amazon.com/War-Peace-Business-Leadership-Technology/dp/1942788711/ref=sr_1_1?keywords=war+and+peace+and+it&qid=1557851950&s=gateway&sr=8-1), Mark Schwartz
 * [Seeing What Other's Don't](https://www.amazon.com/Seeing-What-Others-Dont-Remarkable/dp/1610392515/ref=sr_1_1?keywords=seeing+what+other%27s+dont&qid=1560115352&s=gateway&sr=8-1), Gary Klein
 * [Range: Why Generalists Triumph in a Specialized World](https://www.amazon.com/dp/B07H1ZYWTM), David J. Epstein
+* [7 Rules for Positive, Productive Change](https://www.amazon.com/Rules-Positive-Productive-Change-Results-ebook/dp/B07R1ZLFVC/), Esther Derby
 
 ### On Hold (Books I was reading but decided not to finish because my role changed)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
