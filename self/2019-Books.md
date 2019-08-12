@@ -37,6 +37,7 @@
 * [Behind Closed Doors: Secrets of Great Management](https://www.amazon.com/gp/product/0976694026/ref=dbs_a_def_rwt_bibl_vppi_i2), Esther Derby
 * [Team Topologies: Organizing Business and Technology Teams for Fast Flow](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1558946985&sr=8-1), by Matthew Skelton, Manuel Pais
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
+* [Difficult Conversations: How to Discuss What Matters Most](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447/ref=sr_1_3?crid=352RV2HSL4LJT&keywords=difficult+conversations&qid=1565654039&s=gateway&sprefix=difficult+c%2Caps%2C175&sr=8-3), y Douglas Stone, Bruce Patton, Sheila Heen
 
 ### On Hold (Books I was reading but decided not to finish because my role changed)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
