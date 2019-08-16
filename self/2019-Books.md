@@ -55,11 +55,10 @@
 
 ### Reading
 * [Elysium Fire](https://www.audible.com/pd/Elysium-Fire-Audiobook/B076HCJD56?pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=GNZMSFRF6DZV91948WC5&ref=a_series_In_c5_lProduct_1_2)(Audiobook), Alastair Reynolds
-* [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman
+* [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
-* [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 
 ### Wishlist
@@ -86,4 +85,5 @@
 * [The Silent Patient](https://www.audible.com/pd/The-Silent-Patient-Audiobook/1250317533?pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=NN6BBND6DFJNPMPQVF78&ref=a_lib_c4_libItem_1250317533) (Audiobook), Alex Michaelides (7/5/2019)
 * [Absolution Gap](https://www.audible.com/pd/Absolution-Gap-Audiobook/B002V5B3BW?ref=a_typ_c1_lProduct_2&pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=HZ84WVV6KZP5AWD048P5) (Audiobook), Alistair Reynolds (7/24/2019)
 * [The Prefect](https://www.audible.com/pd/The-Prefect-Audiobook/B004P7VGWU?pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=XTX5Q51JZTC8BMKCZ9DZ&ref=a_typ_c1_lProduct_1) (Audiobook), Alastair Reynolds (8/13/19)
+* [Sandman - The Doll's House](https://www.amazon.com/Sandman-Dolls-House-Book-II/dp/1563892251/ref=sr_1_4?crid=14HPHZ5HA25YS&keywords=sandman+the+dolls+house&qid=1548194504&sprefix=sandman+the+do%2Caps%2C161&sr=8-4), Neil Gaiman (August 2019)
 
