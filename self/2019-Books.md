@@ -53,7 +53,6 @@
 ## Fiction
 
 ### Reading
-* [Diamond Dogs, Turquoise Days](https://www.audible.com/pd/Diamond-Dogs-Turquoise-Days-Audiobook/B0128481DI?pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=7EBCZEBMWCV7Z5PQZDMV&ref=a_lib_c4_libItem_B0128481DI) (Audiobook), Alistair Reynolds
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -86,4 +85,5 @@
 * [The Prefect](https://www.audible.com/pd/The-Prefect-Audiobook/B004P7VGWU?pf_rd_p=3aa0f0bc-1d10-438f-b86c-7f28cc26ca23&pf_rd_r=XTX5Q51JZTC8BMKCZ9DZ&ref=a_typ_c1_lProduct_1) (Audiobook), Alastair Reynolds (8/13/19)
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman (8/19/19)
 * [Elysium Fire](https://www.audible.com/pd/Elysium-Fire-Audiobook/B076HCJD56?pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=GNZMSFRF6DZV91948WC5&ref=a_series_In_c5_lProduct_1_2) (Audiobook), Alastair Reynolds (8/27/19)
+* [Diamond Dogs, Turquoise Days](https://www.audible.com/pd/Diamond-Dogs-Turquoise-Days-Audiobook/B0128481DI?pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=7EBCZEBMWCV7Z5PQZDMV&ref=a_lib_c4_libItem_B0128481DI) (Audiobook), Alistair Reynolds (9/5/19)
 
