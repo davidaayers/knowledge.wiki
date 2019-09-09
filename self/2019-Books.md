@@ -51,9 +51,9 @@
 * [Start With Why](https://www.amazon.com/Start-Why-Leaders-Inspire-Everyone/dp/1591846447/ref=sr_1_1?crid=3C1DZCIYPGVKS&keywords=start+with+why+simon+sinek&qid=1562713541&s=gateway&sprefix=start+with+why%2Caps%2C182&sr=8-1), Simon Sinek (8/22/19)
 
 ## Fiction
-* [Artemis](https://www.audible.com/pd/Artemis-Audiobook/B072R1CY4P?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=2V95EV2E1XCWV59SRWR4&ref=a_lib_c4_libItem_B072R1CY4P) (Audiobook), Andy Weir
 
 ### Reading
+* [Artemis](https://www.audible.com/pd/Artemis-Audiobook/B072R1CY4P?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=2V95EV2E1XCWV59SRWR4&ref=a_lib_c4_libItem_B072R1CY4P) (Audiobook), Andy Weir
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
