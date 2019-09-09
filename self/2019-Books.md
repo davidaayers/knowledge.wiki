@@ -56,6 +56,7 @@
 * [Artemis](https://www.audible.com/pd/Artemis-Audiobook/B072R1CY4P?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=2V95EV2E1XCWV59SRWR4&ref=a_lib_c4_libItem_B072R1CY4P) (Audiobook), Andy Weir
 
 ### Backlog (Owned)
+* [Paradox Bound](https://www.audible.com/pd/Paradox-Bound-Audiobook/B074WH171J?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=7WDM553K12P3KKCQBJ5R&ref=a_lib_c4_libItem_B074WH171J), Peter Clines
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 
