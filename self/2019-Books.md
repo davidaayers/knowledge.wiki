@@ -53,10 +53,9 @@
 ## Fiction
 
 ### Reading
-* [Artemis](https://www.audible.com/pd/Artemis-Audiobook/B072R1CY4P?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=2V95EV2E1XCWV59SRWR4&ref=a_lib_c4_libItem_B072R1CY4P) (Audiobook), Andy Weir
+* [Paradox Bound](https://www.audible.com/pd/Paradox-Bound-Audiobook/B074WH171J?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=7WDM553K12P3KKCQBJ5R&ref=a_lib_c4_libItem_B074WH171J), Peter Clines
 
 ### Backlog (Owned)
-* [Paradox Bound](https://www.audible.com/pd/Paradox-Bound-Audiobook/B074WH171J?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=7WDM553K12P3KKCQBJ5R&ref=a_lib_c4_libItem_B074WH171J), Peter Clines
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 
@@ -89,4 +88,5 @@
 * [Sandman - Dream Country](https://www.amazon.com/Sandman-Vol-Dream-Country/dp/1401229352/ref=sr_1_1?keywords=sandman+dream+country&qid=1548194528&sr=8-1), Neil Gaiman (8/19/19)
 * [Elysium Fire](https://www.audible.com/pd/Elysium-Fire-Audiobook/B076HCJD56?pf_rd_p=284b47b1-a5db-4711-9667-612f2ac7458e&pf_rd_r=GNZMSFRF6DZV91948WC5&ref=a_series_In_c5_lProduct_1_2) (Audiobook), Alastair Reynolds (8/27/19)
 * [Diamond Dogs, Turquoise Days](https://www.audible.com/pd/Diamond-Dogs-Turquoise-Days-Audiobook/B0128481DI?pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=7EBCZEBMWCV7Z5PQZDMV&ref=a_lib_c4_libItem_B0128481DI) (Audiobook), Alistair Reynolds (9/5/19)
+* [Artemis](https://www.audible.com/pd/Artemis-Audiobook/B072R1CY4P?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=2V95EV2E1XCWV59SRWR4&ref=a_lib_c4_libItem_B072R1CY4P) (Audiobook), Andy Weir (9/18/19)
 
