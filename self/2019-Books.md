@@ -3,7 +3,6 @@
 ## Non-Fiction
 
 ### Reading
-* [Making Work Visible: Exposing Time Theft to Optimize Work & Flow](https://www.amazon.com/Making-Work-Visible-Exposing-Optimize/dp/1942788150/ref=sr_1_1?crid=AN288JZMTJYD&keywords=making+work+visible&qid=1548193901&s=Books&sprefix=making+work+vi%2Cstripbooks%2C156&sr=1-1), Dominica Degrandis
 
 ### Backlog (Owned)
 
@@ -47,6 +46,7 @@
 * [The Phoenix Project](https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/0988262592) (Re-read for book club), Gene Kim, Kevin Behr, George Spafford (5/10/2019)
 * [The DevOps Handbook](https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations/dp/1942788002/ref=sxts_sxwds-bia?crid=3C6C0ZVGYW8B4&keywords=devops+handbook&pd_rd_i=1942788002&pd_rd_r=ed2554a0-5dc5-40c2-acdb-e22d6db38a45&pd_rd_w=S7xuM&pd_rd_wg=Cxoj6&pf_rd_p=f0479f98-a32d-45cd-9c12-7aaced42b1ec&pf_rd_r=V32ZBN9FF2WWD3KPCPXB&qid=1557852065&s=gateway&sprefix=devops+han%2Caps%2C175) (Re-read for book club), Gene Kim, Patrick Debois, John Willis, Jez Humble (6/21/2019)
 * [Start With Why](https://www.amazon.com/Start-Why-Leaders-Inspire-Everyone/dp/1591846447/ref=sr_1_1?crid=3C1DZCIYPGVKS&keywords=start+with+why+simon+sinek&qid=1562713541&s=gateway&sprefix=start+with+why%2Caps%2C182&sr=8-1), Simon Sinek (8/22/19)
+* [Making Work Visible: Exposing Time Theft to Optimize Work & Flow](https://www.amazon.com/Making-Work-Visible-Exposing-Optimize/dp/1942788150/ref=sr_1_1?crid=AN288JZMTJYD&keywords=making+work+visible&qid=1548193901&s=Books&sprefix=making+work+vi%2Cstripbooks%2C156&sr=1-1), Dominica Degrandis (11/6/19)
 
 ## Fiction
 
