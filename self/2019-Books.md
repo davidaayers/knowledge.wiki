@@ -51,7 +51,7 @@
 ## Fiction
 
 ### Reading
-* [Wanderers](https://www.amazon.com/Wanderers-Novel-Chuck-Wendig/dp/0399182101) (Audiobook), Chuck Wendig
+* [Salvation Logs](https://www.audible.com/pd/Salvation-Lost-Audiobook/1515982793?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=E79717WC32F16W46CSXN&ref=a_lib_c4_libItem_1515982793) (Audiobook), Peter F. Hamilton
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -86,4 +86,4 @@
 * [Diamond Dogs, Turquoise Days](https://www.audible.com/pd/Diamond-Dogs-Turquoise-Days-Audiobook/B0128481DI?pf_rd_p=ae76b2bb-e63d-4a67-b357-dab3dee05ca1&pf_rd_r=7EBCZEBMWCV7Z5PQZDMV&ref=a_lib_c4_libItem_B0128481DI) (Audiobook), Alistair Reynolds (9/5/19)
 * [Artemis](https://www.audible.com/pd/Artemis-Audiobook/B072R1CY4P?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=2V95EV2E1XCWV59SRWR4&ref=a_lib_c4_libItem_B072R1CY4P) (Audiobook), Andy Weir (9/18/19)
 * [Paradox Bound](https://www.audible.com/pd/Paradox-Bound-Audiobook/B074WH171J?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=7WDM553K12P3KKCQBJ5R&ref=a_lib_c4_libItem_B074WH171J), Peter Clines (10/1/19)
-
+* [Wanderers](https://www.amazon.com/Wanderers-Novel-Chuck-Wendig/dp/0399182101) (Audiobook), Chuck Wendig (11/6/19)
