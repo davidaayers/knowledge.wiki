@@ -1,4 +1,4 @@
-*2019 Books, Reading: Backlog (Owned), Wishlist, Finished*
+*2019 Books, Reading, Backlog (Owned), Wishlist, Finished*
 
 ## Non-Fiction
 
