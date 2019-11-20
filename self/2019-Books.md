@@ -52,7 +52,7 @@
 ## Fiction
 
 ### Reading
-* [Salvation Lost](https://www.audible.com/pd/Salvation-Lost-Audiobook/1515982793?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=E79717WC32F16W46CSXN&ref=a_lib_c4_libItem_1515982793) (Audiobook), Peter F. Hamilton
+* [Children of Ruin](https://www.audible.com/pd/Children-of-Ruin-Audiobook/1549119788?qid=1574278042&sr=1-1&pf_rd_p=e81b7c27-6880-467a-b5a7-13cef5d729fe&pf_rd_r=0E6XVHW3R012ZXXAJYJS&ref=a_search_c3_lProduct_1_1) (Audiobook), Adrian Tchaikovsky
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -88,3 +88,4 @@
 * [Artemis](https://www.audible.com/pd/Artemis-Audiobook/B072R1CY4P?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=2V95EV2E1XCWV59SRWR4&ref=a_lib_c4_libItem_B072R1CY4P) (Audiobook), Andy Weir (9/18/19)
 * [Paradox Bound](https://www.audible.com/pd/Paradox-Bound-Audiobook/B074WH171J?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=7WDM553K12P3KKCQBJ5R&ref=a_lib_c4_libItem_B074WH171J), Peter Clines (10/1/19)
 * [Wanderers](https://www.amazon.com/Wanderers-Novel-Chuck-Wendig/dp/0399182101) (Audiobook), Chuck Wendig (11/6/19)
+* [Salvation Lost](https://www.audible.com/pd/Salvation-Lost-Audiobook/1515982793?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=E79717WC32F16W46CSXN&ref=a_lib_c4_libItem_1515982793) (Audiobook), Peter F. Hamilton (11/20/19)
