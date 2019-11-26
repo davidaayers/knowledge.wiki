@@ -4,6 +4,7 @@
 
 ### Reading
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan
+* [Dry, A Memoir](https://www.audible.com/pd/Dry-Audiobook/B002V0C988?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=VAY9K8SHBTPRSQW0W8KT&ref=a_lib_c4_libItem_B002V0C988) (Audiobook), Augusten Burroughs
 
 ### Backlog (Owned)
 
