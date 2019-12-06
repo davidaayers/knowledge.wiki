@@ -64,6 +64,7 @@
 ### Wishlist
 
 * [Gideon The Ninth](https://www.amazon.com/Gideon-Ninth-Tamsyn-Muir/dp/1250313198/ref=sr_1_1?crid=2GFOHINS1DXMI&keywords=gideon+the+ninth&qid=1568051844&s=gateway&sprefix=gideon+th%2Caps%2C197&sr=8-1), Tamsyn Muir
+* [The Three-Body Problem Series](https://www.amazon.com/gp/bookseries/B00YUQP6AE/ref=dp_st_0765382032), Cixin Liu
 
 ### Finished
 
