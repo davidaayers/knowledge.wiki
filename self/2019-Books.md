@@ -41,6 +41,7 @@
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
 * [Difficult Conversations: How to Discuss What Matters Most](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447/ref=sr_1_3?crid=352RV2HSL4LJT&keywords=difficult+conversations&qid=1565654039&s=gateway&sprefix=difficult+c%2Caps%2C175&sr=8-3), y Douglas Stone, Bruce Patton, Sheila Heen
 * [The Making of a Manager: What to Do When Everyone Looks to You](https://www.amazon.com/Making-Manager-What-Everyone-Looks/dp/0735219567/ref=pd_sim_14_6/134-5257870-6462449?_encoding=UTF8&pd_rd_i=0735219567&pd_rd_r=184f0dac-7f3c-11e9-b0f3-5fc5494b71c2&pd_rd_w=2xjmH&pd_rd_wg=emVmo&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=7AGVT7VJY3HEGQR5NM85&psc=1&refRID=7AGVT7VJY3HEGQR5NM85), Julie Zhuo
+* [How to Invent Everything: A Survival Guide for the Stranded Time Traveler](https://www.amazon.com/How-Invent-Everything-Survival-Stranded/dp/073522014X), Ryan North
 
 ### Finished
 * [The Sketchnote Handbook Video Edition: the illustrated guide to visual note taking](https://www.amazon.com/gp/product/0321885112/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1), Mike Rohde (March, 2019)
