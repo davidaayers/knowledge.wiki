@@ -54,6 +54,7 @@
 ## Fiction
 
 ### Reading
+* [Galactic North](https://www.audible.com/pd/Galactic-North-Audiobook/B002V8MRS2?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=45VG4VAZYT4S1EG2MNTC&ref=a_lib_c4_libItem_B002V8MRS2) (Audiobook) Alastair Reynolds
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
