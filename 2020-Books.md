@@ -42,6 +42,7 @@
 * [The Making of a Manager: What to Do When Everyone Looks to You](https://www.amazon.com/Making-Manager-What-Everyone-Looks/dp/0735219567/ref=pd_sim_14_6/134-5257870-6462449?_encoding=UTF8&pd_rd_i=0735219567&pd_rd_r=184f0dac-7f3c-11e9-b0f3-5fc5494b71c2&pd_rd_w=2xjmH&pd_rd_wg=emVmo&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=7AGVT7VJY3HEGQR5NM85&psc=1&refRID=7AGVT7VJY3HEGQR5NM85), Julie Zhuo
 * [How to Invent Everything: A Survival Guide for the Stranded Time Traveler](https://www.amazon.com/How-Invent-Everything-Survival-Stranded/dp/073522014X), Ryan North
 
+### Finished
 
 ## Fiction
 
