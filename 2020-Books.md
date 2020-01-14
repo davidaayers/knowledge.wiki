@@ -3,7 +3,6 @@
 ## Non-Fiction
 
 ### Reading
-* [David and Goliath: Underdogs, Misfits, and the Art of Battling Giants](https://www.audible.com/pd/David-and-Goliath-Audiobook/B00EKQO0AG?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=CE7KGS8BBFQJ1J9YWTT4&ref=a_lib_c4_libItem_B00EKQO0AG) (Audiobook), Malcolm Gladwell
 
 
 ### Backlog (Owned)
@@ -46,10 +45,12 @@
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
+* [David and Goliath: Underdogs, Misfits, and the Art of Battling Giants](https://www.audible.com/pd/David-and-Goliath-Audiobook/B00EKQO0AG?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=CE7KGS8BBFQJ1J9YWTT4&ref=a_lib_c4_libItem_B00EKQO0AG) (Audiobook), Malcolm Gladwell (1/10/20)
 
 ## Fiction
 
 ### Reading
+* [Gideon The Ninth](https://www.amazon.com/Gideon-Ninth-Tamsyn-Muir/dp/1250313198/ref=sr_1_1?crid=2GFOHINS1DXMI&keywords=gideon+the+ninth&qid=1568051844&s=gateway&sprefix=gideon+th%2Caps%2C197&sr=8-1) (Audiobook), Tamsyn Muir
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -58,7 +59,6 @@
 
 ### Wishlist
 
-* [Gideon The Ninth](https://www.amazon.com/Gideon-Ninth-Tamsyn-Muir/dp/1250313198/ref=sr_1_1?crid=2GFOHINS1DXMI&keywords=gideon+the+ninth&qid=1568051844&s=gateway&sprefix=gideon+th%2Caps%2C197&sr=8-1), Tamsyn Muir
 * [The Three-Body Problem Series](https://www.amazon.com/gp/bookseries/B00YUQP6AE/ref=dp_st_0765382032), Cixin Liu
 
 ### Finished
