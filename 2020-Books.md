@@ -3,11 +3,10 @@
 ## Non-Fiction
 
 ### Reading
-
+* [Resilient Management](https://abookapart.com/products/resilient-management), Lara Hogan
 
 ### Backlog (Owned)
 
-* [Resilient Management](https://abookapart.com/products/resilient-management), Lara Hogan
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
 * [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
 * [Why Zebras Don't Get Ulcers](https://www.amazon.com/Why-Zebras-Dont-Ulcers-Third/dp/0805073698), Rober Sapolsky
