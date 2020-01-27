@@ -43,6 +43,7 @@
 * [On Writing Well](https://www.amazon.com/Writing-Well-Classic-Guide-Nonfiction/dp/0060891548/ref=sr_1_2), William Zissler
 * [The Elements of Style](https://www.amazon.com/Elements-Style-Fourth-William-Strunk/dp/020530902X), William Strunk Jr., E. B. White
 * [Revising Prose](https://www.amazon.com/Revising-Prose-5th-Richard-Lanham/dp/0321441699/), Richard A. Lanham
+* [White Fragility:Why It's So Hard for White People to Talk About Racism](https://www.amazon.com/White-Fragility-People-About-Racism/dp/0807047414), Robin DiAngelo
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
