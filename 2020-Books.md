@@ -8,7 +8,6 @@
 ### Backlog (Owned)
 
 * [Resilient Management](https://abookapart.com/products/resilient-management), Lara Hogan
-* [Remote: Office Not Required](https://www.amazon.com/Remote-Office-Required-Jason-Fried/dp/0091954673/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=), Jason Fried & David Heinemeier Hansson
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
 * [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
 * [Why Zebras Don't Get Ulcers](https://www.amazon.com/Why-Zebras-Dont-Ulcers-Third/dp/0805073698), Rober Sapolsky
@@ -42,10 +41,14 @@
 * [The Making of a Manager: What to Do When Everyone Looks to You](https://www.amazon.com/Making-Manager-What-Everyone-Looks/dp/0735219567/ref=pd_sim_14_6/134-5257870-6462449?_encoding=UTF8&pd_rd_i=0735219567&pd_rd_r=184f0dac-7f3c-11e9-b0f3-5fc5494b71c2&pd_rd_w=2xjmH&pd_rd_wg=emVmo&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=7AGVT7VJY3HEGQR5NM85&psc=1&refRID=7AGVT7VJY3HEGQR5NM85), Julie Zhuo
 * [How to Invent Everything: A Survival Guide for the Stranded Time Traveler](https://www.amazon.com/How-Invent-Everything-Survival-Stranded/dp/073522014X), Ryan North
 * [Become an Effective Software Engineering Manager](https://pragprog.com/book/jsengman/become-an-effective-software-engineering-manager), James Stanier
+* [On Writing Well](https://www.amazon.com/Writing-Well-Classic-Guide-Nonfiction/dp/0060891548/ref=sr_1_2), William Zissler
+* [The Elements of Style](https://www.amazon.com/Elements-Style-Fourth-William-Strunk/dp/020530902X), William Strunk Jr., E. B. White
+* [Revising Prose](https://www.amazon.com/Revising-Prose-5th-Richard-Lanham/dp/0321441699/), Richard A. Lanham
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
 * [David and Goliath: Underdogs, Misfits, and the Art of Battling Giants](https://www.audible.com/pd/David-and-Goliath-Audiobook/B00EKQO0AG?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=CE7KGS8BBFQJ1J9YWTT4&ref=a_lib_c4_libItem_B00EKQO0AG) (Audiobook), Malcolm Gladwell (1/10/20)
+* [Remote: Office Not Required](https://www.amazon.com/Remote-Office-Required-Jason-Fried/dp/0091954673/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=), Jason Fried & David Heinemeier Hansson (1/27/20)
 
 ## Fiction
 
