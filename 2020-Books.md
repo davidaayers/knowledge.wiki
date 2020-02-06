@@ -50,6 +50,7 @@
 * [David and Goliath: Underdogs, Misfits, and the Art of Battling Giants](https://www.audible.com/pd/David-and-Goliath-Audiobook/B00EKQO0AG?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=CE7KGS8BBFQJ1J9YWTT4&ref=a_lib_c4_libItem_B00EKQO0AG) (Audiobook), Malcolm Gladwell (1/10/20)
 * [Remote: Office Not Required](https://www.amazon.com/Remote-Office-Required-Jason-Fried/dp/0091954673/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=), Jason Fried & David Heinemeier Hansson (1/27/20)
 * [Resilient Management](https://abookapart.com/products/resilient-management), Lara Hogan (1/29/20)
+* [Team Tempo](https://www.blurb.com/b/7693002-team-tempo)
 
 ## Fiction
 
