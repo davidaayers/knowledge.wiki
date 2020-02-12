@@ -55,7 +55,6 @@
 ## Fiction
 
 ### Reading
-* [Terminus](https://www.audible.com/pd/Terminus-Audiobook/B082MSS5NN?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=RYVFMD1XE8NXK55R1TGF&ref=a_lib_c4_libItem_B082MSS5NN) (Audiobook), Peter Clines
 
 ### Backlog (Owned)
 * [The Three-Body Problem Series](https://www.amazon.com/gp/bookseries/B00YUQP6AE/ref=dp_st_0765382032) (Audiobook), Cixin Liu
@@ -70,4 +69,5 @@
 ### Finished
 
 * [Gideon The Ninth](https://www.amazon.com/Gideon-Ninth-Tamsyn-Muir/dp/1250313198/ref=sr_1_1?crid=2GFOHINS1DXMI&keywords=gideon+the+ninth&qid=1568051844&s=gateway&sprefix=gideon+th%2Caps%2C197&sr=8-1) (Audiobook), Tamsyn Muir (1/30/20)
+* [Terminus](https://www.audible.com/pd/Terminus-Audiobook/B082MSS5NN?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=RYVFMD1XE8NXK55R1TGF&ref=a_lib_c4_libItem_B082MSS5NN) (Audiobook), Peter Clines (2/10/20)
 
