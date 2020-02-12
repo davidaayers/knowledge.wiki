@@ -3,13 +3,13 @@
 ## Non-Fiction
 
 ### Reading
+* [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
 
 ### Backlog (Owned)
 
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
 * [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
 * [Why Zebras Don't Get Ulcers](https://www.amazon.com/Why-Zebras-Dont-Ulcers-Third/dp/0805073698), Rober Sapolsky
-* [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
 * [Antifragile: Things That Gain from Disorder](https://www.amazon.com/Antifragile-Things-That-Disorder-Incerto/dp/1400067820/ref=sr_1_1?crid=2MRULHBHQYDTJ&keywords=antifragile&qid=1548193810&s=Books&sprefix=antifra%2Cstripbooks%2C157&sr=1-1), Nassim Nicholas Taleb
 * [Sprint](https://www.amazon.com/Sprint-Solve-Problems-Test-Ideas/dp/150112174X/ref=sr_1_1?keywords=sprint&qid=1548193864&s=Books&sr=1-1), Jake Knapp & Others
 * [Lean UX: Designing Great Products with Agile Teams](https://www.amazon.com/Lean-UX-Designing-Great-Products/dp/1491953608/ref=sr_1_1?crid=PX95AF39NOW0&keywords=lean+ux&qid=1548193939&s=Books&sprefix=lean+ux%2Cstripbooks%2C216&sr=1-1), Jeff Gothelf & Josh Seiden
