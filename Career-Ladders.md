@@ -1,0 +1,2 @@
+* [Publicly published engineering career ladders](https://github.com/bmoeskau/engineering-ladders) 
+* [Career Progression at CharlieHR](https://www.charliehr.com/blog/career-progression-framework-why-2/)
