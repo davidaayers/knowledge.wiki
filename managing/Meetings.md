@@ -2,7 +2,7 @@ Running effective & useful meetings
 
 ## My Meeting Manifesto
 
-I have sent versions of this at a couple of different companies. Here's the gist:
+_I have sent versions of this at a couple of different companies; here's the best version so far_
 
 I have observed that there are some things going on that I believe end up causing all of us various levels of grief as we go about our work week. Specifically, there are some patterns I have observed around how [XXX company] runs meetings:
 
