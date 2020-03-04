@@ -1,13 +1,5 @@
 Running effective & useful meetings
 
-## My Personal Meeting Rules 
-
-When I have control of meetings:
-* No devices
-* Agendas, with any pre-read material (exception: brainstorming meetings; still need to clearly describe the topic that's being brainstormed about)
-* 45 minutes (or 20 minutes for short meetings) - give people a chance to get to their next meeting. This *must* be enforced. When it's time for the meeting to be over, end it
-* Take notes and recap *decisions* to everyone that attended
-
 ## My Meeting Manifesto
 
 I have sent versions of this at a couple of different companies. Here's the gist:
@@ -31,6 +23,7 @@ _For meetings that you are scheduling_:
 * Don’t schedule a 30 minute meeting, unless you are absolutely certain your agenda allows for it. For something like getting some key people together and making a quick decision, 30 minutes might be fine. But these are likely very rare. Any sort of discussion around any topic is likely going to take longer than 30 minutes.
 * Schedule other meetings for 45-50 minutes (if you’ve seen an invite from me, you’ve likely notices that I do this already). If the meeting runs a few minutes over, there is still time to get to the next one. Or time to quickly check your email. 
 * End your meetings on time. If you didn’t finish the topics that you wanted to cover, schedule a follow up meeting.
+* Take notes and recap *decisions* and *action items* to everyone that attended
 
 _For meetings that you are attending_:
 * Don’t pull out your phone, unless you absolutely have to.
