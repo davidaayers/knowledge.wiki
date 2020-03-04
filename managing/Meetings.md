@@ -28,7 +28,7 @@ _For meetings that you are scheduling_:
 _For meetings that you are attending_:
 * Don’t pull out your phone, unless you absolutely have to.
 * Don’t have your laptop open, unless you are presenting or taking notes (and actually, you know, take notes).
-** If you are so busy that you feel you need to work on something during a meeting, just don’t go to the meeting. By choosing to work on something else on your laptop during a meeting, you are effectively stealing everyone’s time, and sending a subtle message that what you’re working on is more important than the meeting. Which might be true! In which case, skip the meeting, or ask to have it rescheduled.
+  * If you are so busy that you feel you need to work on something during a meeting, just don’t go to the meeting. By choosing to work on something else on your laptop during a meeting, you are effectively stealing everyone’s time, and sending a subtle message that what you’re working on is more important than the meeting. Which might be true! In which case, skip the meeting, or ask to have it rescheduled.
 * Give you full attention. Limit side conversations.
 
 Please share this with your teams, and let’s try to set a positive example for the rest of the company! It’s not my intent to point fingers at anyone, and I’m not trying to make any of this punitive. Let’s be gentle and help each other do better around this; it might take a while to break some old habits and build new ones. I also realize that some of the statements I made above are a bit hyperbolic; I’m sure lots of us already do lots of these things.
