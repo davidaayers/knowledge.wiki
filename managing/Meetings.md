@@ -21,7 +21,7 @@ _For meetings that you are scheduling_:
 * If a meeting is purely a status update, consider providing that via email instead of scheduling a meeting. There’s nothing intrinsically wrong with status update meetings, and sometimes they can be useful, but be mindful of what really needs a meeting and what doesn’t.
 * If there is supporting documentation or pre-read information that’s useful, include it in the meeting invite.
 * Don’t schedule a 30 minute meeting, unless you are absolutely certain your agenda allows for it. For something like getting some key people together and making a quick decision, 30 minutes might be fine. But these are likely very rare. Any sort of discussion around any topic is likely going to take longer than 30 minutes.
-* Schedule other meetings for 45-50 minutes (if you’ve seen an invite from me, you’ve likely notices that I do this already). If the meeting runs a few minutes over, there is still time to get to the next one. Or time to quickly check your email. 
+* Schedule other meetings for 45-50 minutes (if you’ve seen an invite from me, you’ve likely noticed that I do this already). If the meeting runs a few minutes over, there is still time to get to the next one. Or time to quickly check your email. 
 * End your meetings on time. If you didn’t finish the topics that you wanted to cover, schedule a follow up meeting.
 * Take notes and recap *decisions* and *action items* to everyone that attended
 
