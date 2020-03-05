@@ -15,8 +15,13 @@ Now, I realize that I’m not going to be able to change anything outside of the
 
 So, here is my ask of each of you:
 
+_Before you schedule a meeting_:
+* Can this meeting be an email or a group slack message?
+
 _For meetings that you are scheduling_:
 * Decide in advance what the purposes of the meeting is, and what outcomes we want at the end of the meeting.
+* When you schedule the meeting, be aware of an actually *look* at people's availability. If you have to schedule on top of someone else's meeting, check with them first, or assume their attendance is optional.
+* See if there's a way to minimize time away from people's flow; can this meeting be scheduled in a block of other meetings? 
 * Include this information in an agenda that is send with the meeting invite.
 * If a meeting is purely a status update, consider providing that via email instead of scheduling a meeting. There’s nothing intrinsically wrong with status update meetings, and sometimes they can be useful, but be mindful of what really needs a meeting and what doesn’t.
 * If there is supporting documentation or pre-read information that’s useful, include it in the meeting invite.
