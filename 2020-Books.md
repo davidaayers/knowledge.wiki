@@ -45,6 +45,7 @@
 * [White Fragility:Why It's So Hard for White People to Talk About Racism](https://www.amazon.com/White-Fragility-People-About-Racism/dp/0807047414), Robin DiAngelo
 * [We Should All Be Feminists](https://www.amazon.com/We-Should-All-Be-Feminists/dp/110191176X), Chimamanda Ngozi Adichie
 * [Team Tempo](https://www.blurb.com/b/7693002-team-tempo)
+* [Gödel, Escher, Bach: An Eternal Golden Braid ](https://www.amazon.com/Gödel-Escher-Bach-Eternal-Golden/dp/0465026567/), Douglas R. Hofstadter 
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
