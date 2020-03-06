@@ -42,6 +42,6 @@ Please share this with your teams, and let’s try to set a positive example for
 
 Consider implementing "meeting free" days. I setup meeting-free Fridays at one of my jobs; I blocked my calendar for the entire year every Friday with a meeting that said "Meeting Free Friday", and gave permission to my team to do the same, and we promised each other not to schedule meetings on Fridays. It actually (mostly) worked; there were times when people outside out technology group would schedule something, but that was actually pretty rare.
 
-## Useful links
+## Other Interesting Ideas
 
 * Use semantic emojis in calendar invites to pack more meaning into invites: https://twitter.com/sallylait/status/1088879973912506369?s=12
