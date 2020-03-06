@@ -38,7 +38,9 @@ _For meetings that you are attending_:
 
 Please share this with your teams, and let’s try to set a positive example for the rest of the company! It’s not my intent to point fingers at anyone, and I’m not trying to make any of this punitive. Let’s be gentle and help each other do better around this; it might take a while to break some old habits and build new ones. I also realize that some of the statements I made above are a bit hyperbolic; I’m sure lots of us already do lots of these things.
 
+## Bonus Points
 
+Consider implementing "meeting free" days. I setup meeting-free Fridays at one of my jobs; I blocked my calendar for the entire year every Friday with a meeting that said "Meeting Free Friday", and gave permission to my team to do the same, and we promised each other not to schedule meetings on Fridays. It actually (mostly) worked; there were times when people outside out technology group would schedule something, but that was actually pretty rare.
 
 ## Useful links
 
