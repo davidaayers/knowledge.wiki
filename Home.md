@@ -15,4 +15,4 @@ Inspired by:
 * https://github.com/kylecoberly/knowledge/wiki
 * https://github.com/kimschles/schlesinger-knowledge/wiki
 
-[Meta Information](Knowledge.md)
+[Meta Information](Knowledge)
