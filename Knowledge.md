@@ -18,7 +18,7 @@ git@github.com:davidaayers/knowledge.wiki.git
 
 ## Folders
 
-The wiki can be organized into folders, but only if you clone it locally. The folders don't show up on github, but they do allow you to locally organize the file structions. Any new pages created on github itself will be created at the root.
+The wiki can be organized into folders, but only if you clone it locally. The folders don't show up on github, but they do allow you to locally organize the file structions. Any new pages created on github itself will be created at the root. If you do organize into folders, be aware that the filenames need to be globally unique.
 
 ## Running locally
 
