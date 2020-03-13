@@ -1,3 +1,7 @@
-## Notes on Documentation
+# Documentation
+
+Communication through writing is an important part of being a good software engineer & teammate.
+
+## Links
 
 * [Better Documentation Through Empathy](https://www.slideshare.net/EvaParish/better-documentation-through-empathy-129272446) - Lightning talk at DevOpsDaysNYC

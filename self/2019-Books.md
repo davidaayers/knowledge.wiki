@@ -1,4 +1,6 @@
-*2019 Books - Finished*
+# 2019 Books
+
+*2019 Books - Finished* -- 2019 was a good reading (and listening) year. Lots of books finished. Let's so if I can keep it up!
 
 ## Non-Fiction
 

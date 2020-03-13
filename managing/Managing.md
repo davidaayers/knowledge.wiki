@@ -1,9 +1,12 @@
+# Being a Manager
 Useful information about managing people
 
-# Subcategories
+## Subcategories
 * [Hiring](Hiring)
 * [Meetings](Meetings)
-* [IT Specific Management](IT-Specific)
+* [Technology Specific Management](Technology-Specific)
+* [One-on-Ones](One-on-Ones)
+* [Build a Team](Building-Teams)
 * [Taking over a Team](New-Team)
 
 Probably need a new page for this, but I like this article about writing produce specs, and it can be expanded, I think, on how to write good plans in general for IT projects:

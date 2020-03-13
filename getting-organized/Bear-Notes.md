@@ -1,4 +1,8 @@
-# Setting up Bear Notes
+# Bear Notes
+
+[Bear Notes](https://bear.app/) is an Mac & IOS note taking app that's awesome. I was an Evernote user for years, but transitioned to Bear and only stopped when I switched to a Windows machine for work (at which point I switched to Notion, but I never really loved it, despite the great community around Notion).
+
+I did start using pocket for links, which I like, so I probably won't use the bookmarklet listed here when I switch back to a mac.
 
 ## Chrome Integration
 
