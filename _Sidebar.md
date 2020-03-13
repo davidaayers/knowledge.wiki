@@ -1,11 +1,11 @@
-# [Home](Home)
+## [Home](Home)
 
-# Personal
+## Personal
 * [Books](2020-Books)
 * [Getting Organized](Getting-Organized)
 * [Smart Home](SmartHome)
 
-# Technology
+## Technology
 * [Architecture](Architecture)
 * [Coding](Coding)
 * [Managing](Managing)
