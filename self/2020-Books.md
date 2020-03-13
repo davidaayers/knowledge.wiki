@@ -61,13 +61,16 @@
 * [The Dark Forest](https://www.audible.com/pd/The-Dark-Forest-Audiobook/B010PKSKBA) (Audiobook), Cixin Liu
 
 ### Backlog (Owned)
+* [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu
+* [Revenger](https://www.audible.com/pd/Revenger-Audiobook/B01N4PGYYB) (Audiobook), Alastair Reynolds
+* [Dune](https://www.audible.com/pd/Dune-Audiobook/B002V1OF70) (Audiobook), Frank Herbert
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
 
 ### Wishlist
 * [This is How You Lose the Time War](https://www.amazon.com/This-How-You-Lose-Time-ebook/dp/B07MNG496J), Amal El-Mohtar & Max Gladstone 
-
+* [Sixteenth Watch](https://www.amazon.com/Sixteenth-Watch-Myke-Cole-ebook/dp/B07NTZ2S98), Myke Cole
 
 ### Finished
 * [Gideon The Ninth](https://www.amazon.com/Gideon-Ninth-Tamsyn-Muir/dp/1250313198/ref=sr_1_1?crid=2GFOHINS1DXMI&keywords=gideon+the+ninth&qid=1568051844&s=gateway&sprefix=gideon+th%2Caps%2C197&sr=8-1) (Audiobook), Tamsyn Muir (1/30/20)
