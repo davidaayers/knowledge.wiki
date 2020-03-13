@@ -1,5 +1,3 @@
-# Building Teams
-
 ## Culture
 
 * [Building a Culture of High Performance](https://www.charliehr.com/blog/what-we-did-when-our-investors-told-us-we-werent-working-hard-enough/) - [Rob O'Donovan](https://twitter.com/rjodonovan), CEO @ [CharlieHR](https://www.charliehr.com)

@@ -1,5 +1,3 @@
-# Smart Home
-
 I'm working to automate my house using SmartThings and other stuff. These are some notes about that process.
 
 ## SmartThings

@@ -1,5 +1,3 @@
-# Coding
-
 Being a better coder.
 
 * [React & React Native](React) - learning react stuff

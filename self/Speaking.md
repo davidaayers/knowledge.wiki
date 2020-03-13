@@ -1,5 +1,3 @@
-# Speaking
-
 I'm working on speaking more. On my personal website ([iamagiantnerd.com](http://iamagiantnerd.com)), I list the events that I have spoken at as well as any upcoming engagements. 
 
 ## Articles

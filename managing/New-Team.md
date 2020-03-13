@@ -1,5 +1,3 @@
-# Taking Over A New Team
-
 A couple of times in my career, I have had to take over for an existing team. This can be a difficult time for the people that I'm a new manager for; it's important that trust be established quickly.
 
 Things that have worked for me:

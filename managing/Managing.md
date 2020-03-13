@@ -1,4 +1,3 @@
-# Being a Manager
 Useful information about managing people
 
 ## Subcategories

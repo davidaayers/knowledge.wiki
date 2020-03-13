@@ -1,5 +1,3 @@
-# Commit Message & Code Reviews
-
 Various things I have run across that that help people be better at writing commit messages, and writing code to be code reviewed
 
 ## On Commits:

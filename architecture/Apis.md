@@ -1,5 +1,3 @@
-# APIs
-
 Developing and consuming APIs
 
 ## Links

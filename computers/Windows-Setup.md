@@ -1,5 +1,3 @@
-# Windows Setup
-
 I recently switched to a windows machine as my primary work computer, after being a mac user for the last 10+ years. I'm recording some of my learning and programs I find useful here (Update - I'm switching back to a mac as my work computer, but this stuff is still useful for my home machine, which is still a windows computer).
 
 Things I actually installed:

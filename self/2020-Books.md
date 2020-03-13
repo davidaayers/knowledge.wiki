@@ -1,5 +1,3 @@
-# 2020 Books
-
 *2020 Books, Reading, Backlog (Owned), Wishlist, Finished*
 
 ## Non-Fiction

@@ -1,5 +1,3 @@
-# Documentation
-
 Communication through writing is an important part of being a good software engineer & teammate.
 
 ## Links

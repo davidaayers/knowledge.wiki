@@ -1,5 +1,3 @@
-# Communication
-
 Written & verbal communication is incredibly important.
 
 ## Articles
