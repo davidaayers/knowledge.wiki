@@ -27,3 +27,5 @@ Github's wiki runs under [Gollum](https://github.com/gollum/gollum), which can a
 ## Reference
 
 Most of this is covered in this [article](https://grantwinney.com/5-things-you-can-do-with-a-locally-cloned-github-wiki/), which gave me a good starting point.
+
+The wiki uses [Github flavored markdown](https://github.github.com/gfm/).
