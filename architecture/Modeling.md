@@ -1,0 +1,6 @@
+Modeling & diagraming is a useful tool to help people understand architecture.
+
+* [Agile modeling](http://agilemodeling.com/essays/agileArchitecture.htm)
+* [Text based modeling twitter thread](https://twitter.com/susanpotter/status/1189165775275331584)
+* [Why Architectural Diagrams?](https://www.infoq.com/articles/why-architectural-diagrams)
+

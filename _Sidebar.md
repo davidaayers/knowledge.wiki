@@ -1,14 +1,15 @@
 __[Home](Home)__
 
-__Personal__
+__[Self](Self)__
 * [Books](2020-Books)
 * [Getting Organized](Getting-Organized)
 * [Smart Home](SmartHome)
+* [Computers](Computers)
+* [Home](Home)
 
 __Technology__
 * [Architecture](Architecture)
 * [Coding](Coding)
-* [Managing](Managing)
 
 __Management__
 * [Managing](Managing)
