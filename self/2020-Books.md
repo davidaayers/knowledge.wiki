@@ -48,6 +48,7 @@
 * [Team Tempo](https://www.blurb.com/b/7693002-team-tempo)
 * [Gödel, Escher, Bach: An Eternal Golden Braid ](https://www.amazon.com/Gödel-Escher-Bach-Eternal-Golden/dp/0465026567/), Douglas R. Hofstadter 
 * [Escape Velocity: Better Metrics for Agile Teams](https://leanpub.com/escapevelocity), Doc Norton
+* [Fundamentals of Software Architecture](https://www.amazon.com/Fundamentals-Software-Architecture-Comprehensive-Characteristics/dp/1492043451), Mark Richards & Neil Ford
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
