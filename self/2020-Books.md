@@ -3,7 +3,7 @@
 ## Non-Fiction
 
 ### Reading
-* [The Unicorn Project](https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving/dp/1942788762), by Gene Kim
+* [The Principles of Product Development Flow](https://www.amazon.com/Principles-Product-Development-Flow-Generation/dp/1935401009/), Donald G. Reinertsen
 
 ### Backlog (Owned)
 
@@ -15,7 +15,6 @@
 * [Sprint](https://www.amazon.com/Sprint-Solve-Problems-Test-Ideas/dp/150112174X/ref=sr_1_1?keywords=sprint&qid=1548193864&s=Books&sr=1-1), Jake Knapp & Others
 * [Lean UX: Designing Great Products with Agile Teams](https://www.amazon.com/Lean-UX-Designing-Great-Products/dp/1491953608/ref=sr_1_1?crid=PX95AF39NOW0&keywords=lean+ux&qid=1548193939&s=Books&sprefix=lean+ux%2Cstripbooks%2C216&sr=1-1), Jeff Gothelf & Josh Seiden
 * [Stories For Work: The Essential Guide To Business Storytelling](https://www.amazon.com/STORIES-WORK-ESSENTIAL-BUSINESS-STORYTELLING/dp/0730343294/ref=sr_1_1?keywords=stories+for+work&qid=1548194040&s=Books&sr=1-1), Gabrielle Dolan
-* [The Principles of Product Development Flow](https://www.amazon.com/Principles-Product-Development-Flow-Generation/dp/1935401009/ref=sr_1_2?crid=24KRM8KC9LUFH&keywords=principles+of+product+development+flow&qid=1548194096&s=Books&sprefix=principles+of+produ%2Cstripbooks%2C155&sr=1-2-catcorr), Donald G. Reinertsen
 * [Let the Story Do the Work: The Art of Storytelling for Business Success](https://www.amazon.com/Let-Story-Do-Work-Storytelling/dp/0814438016/ref=sr_1_2?crid=AI9YMZXKG9Y3&keywords=let+the+story+do+the+work&qid=1548194124&s=Books&sprefix=let+the+stor%2Cstripbooks%2C153&sr=1-2), Esther Choy
 * [Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers](https://www.amazon.com/Gamestorming-Playbook-Innovators-Rulebreakers-Changemakers/dp/0596804172/ref=sr_1_1?crid=33OUK10KIV9U&keywords=gamestorming&qid=1548194177&s=Books&sprefix=gamestor%2Cstripbooks%2C155&sr=1-1), Dave Gray & Sunni Brown & James Macanufo
 * [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott
@@ -49,13 +48,14 @@
 * [Gödel, Escher, Bach: An Eternal Golden Braid ](https://www.amazon.com/Gödel-Escher-Bach-Eternal-Golden/dp/0465026567/), Douglas R. Hofstadter 
 * [Escape Velocity: Better Metrics for Agile Teams](https://leanpub.com/escapevelocity), Doc Norton
 * [Fundamentals of Software Architecture](https://www.amazon.com/Fundamentals-Software-Architecture-Comprehensive-Characteristics/dp/1492043451), Mark Richards & Neil Ford
+* [The Problem with Software](https://mitpress.mit.edu/books/problem-software)
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
 * [David and Goliath: Underdogs, Misfits, and the Art of Battling Giants](https://www.audible.com/pd/David-and-Goliath-Audiobook/B00EKQO0AG?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=CE7KGS8BBFQJ1J9YWTT4&ref=a_lib_c4_libItem_B00EKQO0AG) (Audiobook), Malcolm Gladwell (1/10/20)
 * [Remote: Office Not Required](https://www.amazon.com/Remote-Office-Required-Jason-Fried/dp/0091954673/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=), Jason Fried & David Heinemeier Hansson (1/27/20)
 * [Resilient Management](https://abookapart.com/products/resilient-management), Lara Hogan (1/29/20)
-
+* [The Unicorn Project](https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving/dp/1942788762), by Gene Kim (1/23/20)
 
 ## Fiction
 
