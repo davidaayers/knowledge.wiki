@@ -49,13 +49,16 @@
 * [Escape Velocity: Better Metrics for Agile Teams](https://leanpub.com/escapevelocity), Doc Norton
 * [Fundamentals of Software Architecture](https://www.amazon.com/Fundamentals-Software-Architecture-Comprehensive-Characteristics/dp/1492043451), Mark Richards & Neil Ford
 * [The Problem with Software](https://mitpress.mit.edu/books/problem-software)
+* [Difficult Conversations](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447)
+* [Multipliers](https://www.amazon.com/Multipliers-Revised-Updated-Leaders-Everyone/dp/0062663070)
+* [Writing Without Bullshit](https://www.amazon.com/Writing-Without-Bullshit-Career-Saying/dp/0062477153)
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
 * [David and Goliath: Underdogs, Misfits, and the Art of Battling Giants](https://www.audible.com/pd/David-and-Goliath-Audiobook/B00EKQO0AG?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=CE7KGS8BBFQJ1J9YWTT4&ref=a_lib_c4_libItem_B00EKQO0AG) (Audiobook), Malcolm Gladwell (1/10/20)
 * [Remote: Office Not Required](https://www.amazon.com/Remote-Office-Required-Jason-Fried/dp/0091954673/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=), Jason Fried & David Heinemeier Hansson (1/27/20)
 * [Resilient Management](https://abookapart.com/products/resilient-management), Lara Hogan (1/29/20)
-* [The Unicorn Project](https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving/dp/1942788762), by Gene Kim (1/23/20)
+* [The Unicorn Project](https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving/dp/1942788762), by Gene Kim (3/23/20)
 
 ## Fiction
 
