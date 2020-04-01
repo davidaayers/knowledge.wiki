@@ -52,6 +52,10 @@
 * [Difficult Conversations](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447)
 * [Multipliers](https://www.amazon.com/Multipliers-Revised-Updated-Leaders-Everyone/dp/0062663070)
 * [Writing Without Bullshit](https://www.amazon.com/Writing-Without-Bullshit-Career-Saying/dp/0062477153)
+* [Refactoring Databases: Evolutionary Database Design](https://www.amazon.com/Refactoring-Databases-Evolutionary-paperback-Addison-Wesley/dp/0321774515)
+* [Leading the Transformation](https://www.amazon.com/Leading-Transformation-Applying-DevOps-Principles-ebook/dp/B07B43BLLB/)
+* [Project to Product](https://www.amazon.com/Project-Product-Survive-Disruption-Framework-ebook-dp-B07F3DJMZ1/dp/B07F3DJMZ1/)
+* [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Technologies-Management-Innovation-ebook/dp/B012BLTM6I)
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
