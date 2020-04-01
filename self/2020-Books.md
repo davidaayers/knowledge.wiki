@@ -56,6 +56,7 @@
 * [Leading the Transformation](https://www.amazon.com/Leading-Transformation-Applying-DevOps-Principles-ebook/dp/B07B43BLLB/)
 * [Project to Product](https://www.amazon.com/Project-Product-Survive-Disruption-Framework-ebook-dp-B07F3DJMZ1/dp/B07F3DJMZ1/)
 * [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Technologies-Management-Innovation-ebook/dp/B012BLTM6I)
+* [The Art of the Long View: Planning for the Future in an Uncertain World](https://www.amazon.com/Art-Long-View-Planning-Uncertain/dp/0385267320)
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
