@@ -58,6 +58,7 @@
 * [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Technologies-Management-Innovation-ebook/dp/B012BLTM6I)
 * [The Art of the Long View: Planning for the Future in an Uncertain World](https://www.amazon.com/Art-Long-View-Planning-Uncertain/dp/0385267320)
 * [The Five Dysfunctions of a Team: A Leadership Fable](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756)
+* [Designing Data-Intensive Applications](https://www.amazon.com/dp/B06XPJML5D/)
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
