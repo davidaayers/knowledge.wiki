@@ -8,6 +8,14 @@ I'm working on speaking more. On my personal website ([iamagiantnerd.com](http:/
 
 * [Omnibus collection of speaking links](https://github.com/vmbrasseur/Public_Speaking)
 
+## Abstracts
+* [http://www.oreilly.com/conferences/sample_proposals.html](http://www.oreilly.com/conferences/sample_proposals.html)  
+* [https://marcysutton.com/writing-winning-talk-abstracts/](https://marcysutton.com/writing-winning-talk-abstracts/)  
+* [http://frazzleddad.blogspot.com/2009/10/writing-good-session-abstract.html](http://frazzleddad.blogspot.com/2009/10/writing-good-session-abstract.html)  
+* [https://www.rsaconference.com/events/us16/speakers/submission-examples](https://www.rsaconference.com/events/us16/speakers/submission-examples)  
+* [https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/](https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/)  
+* [https://www.thatconference.com/Sessions/CallForSpeakers](https://www.thatconference.com/Sessions/CallForSpeakers)  
+
 ## Books
 
 * [Talk Like Ted](https://www.amazon.com/Talk-Like-TED-Public-Speaking-Secrets/dp/1250041120). Great tips from Ted presenters.
