@@ -10,4 +10,5 @@ Various things I have run across that that help people be better at writing comm
 * https://www.atlassian.com/agile/software-development/code-reviews
 * https://kickstarter.engineering/a-guide-to-mindful-communication-in-code-reviews-48aab5282e5e
 * https://blog.pragmaticengineer.com/good-code-reviews-better-code-reviews/
+* https://conventionalcomments.org/
 
