@@ -22,7 +22,7 @@ _For meetings that you are scheduling_:
 * Decide in advance what the purposes of the meeting is, and what outcomes we want at the end of the meeting.
 * When you schedule the meeting, be aware of an actually *look* at people's availability. If you have to schedule on top of someone else's meeting, check with them first, or assume their attendance is optional.
 * See if there's a way to minimize time away from people's flow; can this meeting be scheduled in a block of other meetings? 
-* Include this information in an agenda that is send with the meeting invite.
+* Include this information in an agenda that is send with the meeting invite. [This article](https://www.linkedin.com/pulse/what-science-says-meeting-agendas-may-surprise-you-plus-rogelberg/) has some pretty good tips on crafting a good meeting agenda. I particularly like the part where he suggests that agenda items be written in the form of a question.
 * If a meeting is purely a status update, consider providing that via email instead of scheduling a meeting. There’s nothing intrinsically wrong with status update meetings, and sometimes they can be useful, but be mindful of what really needs a meeting and what doesn’t.
 * If there is supporting documentation or pre-read information that’s useful, include it in the meeting invite.
 * Don’t schedule a 30 minute meeting, unless you are absolutely certain your agenda allows for it. For something like getting some key people together and making a quick decision, 30 minutes might be fine. But these are likely very rare. Any sort of discussion around any topic is likely going to take longer than 30 minutes.
