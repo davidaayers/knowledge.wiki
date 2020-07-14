@@ -3,3 +3,4 @@ Communication through writing is an important part of being a good software engi
 ## Links
 
 * [Better Documentation Through Empathy](https://www.slideshare.net/EvaParish/better-documentation-through-empathy-129272446) - Lightning talk at DevOpsDaysNYC
+* [Awesome Readme](https://github.com/matiassingers/awesome-readme) - List of great readmes, as examples of how to do it well
