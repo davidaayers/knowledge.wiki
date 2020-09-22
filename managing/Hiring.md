@@ -6,3 +6,4 @@ Information about hiring & interviewing great people.
 * https://www.ongig.com/text-analyzer/#/
 * http://gender-decoder.katmatfield.com/
 * https://joblint.org/
+* https://dd-scan.com/
