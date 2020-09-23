@@ -4,6 +4,7 @@ A collections of links and thoughts about Architecture.
 * [APIs](Apis)
 * [Documentation](Documentation)
 * [Modeling](Modeling)
+* [Microservices](Microservices)
 * [Architecture Playbook](https://nocomplexity.com/documents/arplaybook/introduction.html)
 
 ## Links
