@@ -60,6 +60,7 @@
 * [The Five Dysfunctions of a Team: A Leadership Fable](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756)
 * [Designing Data-Intensive Applications](https://www.amazon.com/dp/B06XPJML5D/)
 * [Upstream: The Quest to Solve Problems Before They Happen](https://www.amazon.com/Upstream-Quest-Problems-Before-Happen/dp/1982134720)
+* [Mastering Salesforce DevOps: A Practical Guide to Building Trust While Delivering Innovation](https://www.amazon.com/Mastering-Salesforce-DevOps-Delivering-Innovation/dp/1484254724)
 
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
