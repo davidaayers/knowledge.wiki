@@ -10,3 +10,13 @@ A collections of links and thoughts about Architecture.
 ## Links
 * [Awesome System Design](https://github.com/madd86/awesome-system-design) - Omnibus collection of links to system design resources
 * [Architecture Playbook](https://nocomplexity.com/documents/arplaybook/introduction.html)
+
+## ADR
+* https://github.com/joelparkerhenderson/architecture_decision_record
+
+## Guilds
+* https://github.com/jakubnabrdalik/architecture-guild
+* https://tech.trivago.com/2016/03/24/team-work-made-simple-with-guilds/
+* https://medium.com/policygenius-stories/revisiting-agile-guilds-charter-guilds-59c622d7c987
+* https://medium.com/webcom-engineering-and-product/agile-guilds-the-yodle-way-47dc00f6cd3a
+* https://www.infoq.com/articles/architecture-guild-800-friends/
