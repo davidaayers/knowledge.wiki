@@ -23,6 +23,7 @@
 
 ### Wishlist
 
+* Good Strategy/Bad Strategy (https://www.amazon.com/dp/B004J4WKEC)
 * [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402), David J. Anderson
 * [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
 * [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
@@ -74,10 +75,9 @@
 ## Fiction
 
 ### Reading
-* [The Dark Forest](https://www.audible.com/pd/The-Dark-Forest-Audiobook/B010PKSKBA) (Audiobook), Cixin Liu
+* [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu
 
 ### Backlog (Owned)
-* [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu
 * [Revenger](https://www.audible.com/pd/Revenger-Audiobook/B01N4PGYYB) (Audiobook), Alastair Reynolds
 * [Dune](https://www.audible.com/pd/Dune-Audiobook/B002V1OF70) (Audiobook), Frank Herbert
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -92,4 +92,6 @@
 * [Gideon The Ninth](https://www.amazon.com/Gideon-Ninth-Tamsyn-Muir/dp/1250313198/ref=sr_1_1?crid=2GFOHINS1DXMI&keywords=gideon+the+ninth&qid=1568051844&s=gateway&sprefix=gideon+th%2Caps%2C197&sr=8-1) (Audiobook), Tamsyn Muir (1/30/20)
 * [Terminus](https://www.audible.com/pd/Terminus-Audiobook/B082MSS5NN?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=RYVFMD1XE8NXK55R1TGF&ref=a_lib_c4_libItem_B082MSS5NN) (Audiobook), Peter Clines (2/10/20)
 * [The Three-Body Problem](https://www.amazon.com/Three-Body-Problem-Cixin-Liu/dp/0765382032/ref=bseries_primary_1_0765382032) (Audiobook), Cixin Liu, (2/25/20)
+* [The Dark Forest](https://www.audible.com/pd/The-Dark-Forest-Audiobook/B010PKSKBA) (Audiobook), Cixin Liu (Finished sometime in late 2020)
+* [The Last Emperox](https://www.amazon.com/Last-Emperox-Interdependency-John-Scalzi/dp/0765389169) (Audiobook), John Scalzi (Finished sometime in November 2020)
 
