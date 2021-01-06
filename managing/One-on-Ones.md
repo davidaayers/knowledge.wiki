@@ -23,3 +23,4 @@ Which isn't to say that 1:1s aren't a good time for status reports, just that 1:
 * [20 open questions](https://wherewithall.com/resources/20-Great-Open-Questions.pdf) - Laura Hogan
 * [Top 10 Questions Managers are asking during 1:1 Meetings](https://hackernoon.com/top-10-questions-managers-are-asking-during-1-1-meetings-c2c9ee8ad201) - Brennan McEachran
 * [Mega list of questions](https://github.com/VGraupera/1on1-questions) - Vidal Graupera
+* [3 Random Questions](https://mishnit.github.io/101.html)

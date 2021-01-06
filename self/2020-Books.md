@@ -2,69 +2,6 @@
 
 ## Non-Fiction
 
-### Reading
-* [The Principles of Product Development Flow](https://www.amazon.com/Principles-Product-Development-Flow-Generation/dp/1935401009/), Donald G. Reinertsen
-
-### Backlog (Owned)
-
-* [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
-* [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
-* [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
-* [Why Zebras Don't Get Ulcers](https://www.amazon.com/Why-Zebras-Dont-Ulcers-Third/dp/0805073698), Rober Sapolsky
-* [Antifragile: Things That Gain from Disorder](https://www.amazon.com/Antifragile-Things-That-Disorder-Incerto/dp/1400067820/ref=sr_1_1?crid=2MRULHBHQYDTJ&keywords=antifragile&qid=1548193810&s=Books&sprefix=antifra%2Cstripbooks%2C157&sr=1-1), Nassim Nicholas Taleb
-* [Sprint](https://www.amazon.com/Sprint-Solve-Problems-Test-Ideas/dp/150112174X/ref=sr_1_1?keywords=sprint&qid=1548193864&s=Books&sr=1-1), Jake Knapp & Others
-* [Lean UX: Designing Great Products with Agile Teams](https://www.amazon.com/Lean-UX-Designing-Great-Products/dp/1491953608/ref=sr_1_1?crid=PX95AF39NOW0&keywords=lean+ux&qid=1548193939&s=Books&sprefix=lean+ux%2Cstripbooks%2C216&sr=1-1), Jeff Gothelf & Josh Seiden
-* [Stories For Work: The Essential Guide To Business Storytelling](https://www.amazon.com/STORIES-WORK-ESSENTIAL-BUSINESS-STORYTELLING/dp/0730343294/ref=sr_1_1?keywords=stories+for+work&qid=1548194040&s=Books&sr=1-1), Gabrielle Dolan
-* [Let the Story Do the Work: The Art of Storytelling for Business Success](https://www.amazon.com/Let-Story-Do-Work-Storytelling/dp/0814438016/ref=sr_1_2?crid=AI9YMZXKG9Y3&keywords=let+the+story+do+the+work&qid=1548194124&s=Books&sprefix=let+the+stor%2Cstripbooks%2C153&sr=1-2), Esther Choy
-* [Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers](https://www.amazon.com/Gamestorming-Playbook-Innovators-Rulebreakers-Changemakers/dp/0596804172/ref=sr_1_1?crid=33OUK10KIV9U&keywords=gamestorming&qid=1548194177&s=Books&sprefix=gamestor%2Cstripbooks%2C155&sr=1-1), Dave Gray & Sunni Brown & James Macanufo
-* [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott
-* [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
-* [Kafka: The Definitive Guide](https://www.amazon.com/Kafka-Definitive-Real-Time-Stream-Processing/dp/1491936169/ref=sr_1_1?crid=3N1HEUAOUL7NK&keywords=kafka+the+definitive+guide&qid=1548193986&s=Books&sprefix=kafka+the+d%2Cstripbooks%2C159&sr=1-1), Neha Narkhede & Gwen Shapira & Todd Palino. Same as above.
-
-### Wishlist
-
-* Good Strategy/Bad Strategy (https://www.amazon.com/dp/B004J4WKEC)
-* [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402), David J. Anderson
-* [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
-* [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
-* [How to Do Nothing](https://www.amazon.com/How-Do-Nothing-Resisting-Attention/dp/1612197493/ref=sr_1_1?keywords=how+to+do+nothing&qid=1555522993&s=gateway&sr=8-1), Jenny Odell
-* [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson
-* [War and Peace and IT](https://www.amazon.com/War-Peace-Business-Leadership-Technology/dp/1942788711/ref=sr_1_1?keywords=war+and+peace+and+it&qid=1557851950&s=gateway&sr=8-1), Mark Schwartz
-* [Seeing What Other's Don't](https://www.amazon.com/Seeing-What-Others-Dont-Remarkable/dp/1610392515/ref=sr_1_1?keywords=seeing+what+other%27s+dont&qid=1560115352&s=gateway&sr=8-1), Gary Klein
-* [Range: Why Generalists Triumph in a Specialized World](https://www.amazon.com/dp/B07H1ZYWTM), David J. Epstein
-* [7 Rules for Positive, Productive Change](https://www.amazon.com/Rules-Positive-Productive-Change-Results-ebook/dp/B07R1ZLFVC/), Esther Derby
-* [Behind Closed Doors: Secrets of Great Management](https://www.amazon.com/gp/product/0976694026/ref=dbs_a_def_rwt_bibl_vppi_i2), Esther Derby
-* [Team Topologies: Organizing Business and Technology Teams for Fast Flow](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1558946985&sr=8-1), by Matthew Skelton, Manuel Pais
-* [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
-* [Difficult Conversations: How to Discuss What Matters Most](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447/ref=sr_1_3?crid=352RV2HSL4LJT&keywords=difficult+conversations&qid=1565654039&s=gateway&sprefix=difficult+c%2Caps%2C175&sr=8-3), y Douglas Stone, Bruce Patton, Sheila Heen
-* [The Making of a Manager: What to Do When Everyone Looks to You](https://www.amazon.com/Making-Manager-What-Everyone-Looks/dp/0735219567/ref=pd_sim_14_6/134-5257870-6462449?_encoding=UTF8&pd_rd_i=0735219567&pd_rd_r=184f0dac-7f3c-11e9-b0f3-5fc5494b71c2&pd_rd_w=2xjmH&pd_rd_wg=emVmo&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=7AGVT7VJY3HEGQR5NM85&psc=1&refRID=7AGVT7VJY3HEGQR5NM85), Julie Zhuo
-* [How to Invent Everything: A Survival Guide for the Stranded Time Traveler](https://www.amazon.com/How-Invent-Everything-Survival-Stranded/dp/073522014X), Ryan North
-* [Become an Effective Software Engineering Manager](https://pragprog.com/book/jsengman/become-an-effective-software-engineering-manager), James Stanier
-* [On Writing Well](https://www.amazon.com/Writing-Well-Classic-Guide-Nonfiction/dp/0060891548/ref=sr_1_2), William Zissler
-* [The Elements of Style](https://www.amazon.com/Elements-Style-Fourth-William-Strunk/dp/020530902X), William Strunk Jr., E. B. White
-* [Revising Prose](https://www.amazon.com/Revising-Prose-5th-Richard-Lanham/dp/0321441699/), Richard A. Lanham
-* [White Fragility:Why It's So Hard for White People to Talk About Racism](https://www.amazon.com/White-Fragility-People-About-Racism/dp/0807047414), Robin DiAngelo
-* [We Should All Be Feminists](https://www.amazon.com/We-Should-All-Be-Feminists/dp/110191176X), Chimamanda Ngozi Adichie
-* [Team Tempo](https://www.blurb.com/b/7693002-team-tempo)
-* [Gödel, Escher, Bach: An Eternal Golden Braid ](https://www.amazon.com/Gödel-Escher-Bach-Eternal-Golden/dp/0465026567/), Douglas R. Hofstadter 
-* [Escape Velocity: Better Metrics for Agile Teams](https://leanpub.com/escapevelocity), Doc Norton
-* [Fundamentals of Software Architecture](https://www.amazon.com/Fundamentals-Software-Architecture-Comprehensive-Characteristics/dp/1492043451), Mark Richards & Neil Ford
-* [The Problem with Software](https://mitpress.mit.edu/books/problem-software)
-* [Difficult Conversations](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447)
-* [Multipliers](https://www.amazon.com/Multipliers-Revised-Updated-Leaders-Everyone/dp/0062663070)
-* [Writing Without Bullshit](https://www.amazon.com/Writing-Without-Bullshit-Career-Saying/dp/0062477153)
-* [Refactoring Databases: Evolutionary Database Design](https://www.amazon.com/Refactoring-Databases-Evolutionary-paperback-Addison-Wesley/dp/0321774515)
-* [Leading the Transformation](https://www.amazon.com/Leading-Transformation-Applying-DevOps-Principles-ebook/dp/B07B43BLLB/)
-* [Project to Product](https://www.amazon.com/Project-Product-Survive-Disruption-Framework-ebook-dp-B07F3DJMZ1/dp/B07F3DJMZ1/)
-* [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Technologies-Management-Innovation-ebook/dp/B012BLTM6I)
-* [The Art of the Long View: Planning for the Future in an Uncertain World](https://www.amazon.com/Art-Long-View-Planning-Uncertain/dp/0385267320)
-* [The Five Dysfunctions of a Team: A Leadership Fable](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756)
-* [Designing Data-Intensive Applications](https://www.amazon.com/dp/B06XPJML5D/)
-* [Upstream: The Quest to Solve Problems Before They Happen](https://www.amazon.com/Upstream-Quest-Problems-Before-Happen/dp/1982134720)
-* [Mastering Salesforce DevOps: A Practical Guide to Building Trust While Delivering Innovation](https://www.amazon.com/Mastering-Salesforce-DevOps-Delivering-Innovation/dp/1484254724)
-* [Inside the Nudge Unit: How Small Changes Can Make a Big Difference](https://www.amazon.com/Inside-Nudge-Unit-Changes-Difference/dp/0753556553)
-* [Nudge: Improving Decisions About Health, Wealth, and Happiness](https://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X)
-
 ### Finished
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440), Alan A. A. Donovan & Brian W. Kernighan (1/3/20)
 * [David and Goliath: Underdogs, Misfits, and the Art of Battling Giants](https://www.audible.com/pd/David-and-Goliath-Audiobook/B00EKQO0AG?pf_rd_p=6a5ce8e4-798e-4a64-8bc5-71dcf66d673f&pf_rd_r=CE7KGS8BBFQJ1J9YWTT4&ref=a_lib_c4_libItem_B00EKQO0AG) (Audiobook), Malcolm Gladwell (1/10/20)
@@ -72,21 +9,11 @@
 * [Resilient Management](https://abookapart.com/products/resilient-management), Lara Hogan (1/29/20)
 * [The Unicorn Project](https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving/dp/1942788762), by Gene Kim (3/23/20)
 
+### Abandoned
+* [The Principles of Product Development Flow](https://www.amazon.com/Principles-Product-Development-Flow-Generation/dp/1935401009/), Donald G. Reinertsen
+  - Though recommended by many, I found it tough to digest and relate to my role in software engineering.
+
 ## Fiction
-
-### Reading
-* [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu
-
-### Backlog (Owned)
-* [Revenger](https://www.audible.com/pd/Revenger-Audiobook/B01N4PGYYB) (Audiobook), Alastair Reynolds
-* [Dune](https://www.audible.com/pd/Dune-Audiobook/B002V1OF70) (Audiobook), Frank Herbert
-* [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
-* [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
-* [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
-
-### Wishlist
-* [This is How You Lose the Time War](https://www.amazon.com/This-How-You-Lose-Time-ebook/dp/B07MNG496J), Amal El-Mohtar & Max Gladstone 
-* [Sixteenth Watch](https://www.amazon.com/Sixteenth-Watch-Myke-Cole-ebook/dp/B07NTZ2S98), Myke Cole
 
 ### Finished
 * [Gideon The Ninth](https://www.amazon.com/Gideon-Ninth-Tamsyn-Muir/dp/1250313198/ref=sr_1_1?crid=2GFOHINS1DXMI&keywords=gideon+the+ninth&qid=1568051844&s=gateway&sprefix=gideon+th%2Caps%2C197&sr=8-1) (Audiobook), Tamsyn Muir (1/30/20)
@@ -94,4 +21,3 @@
 * [The Three-Body Problem](https://www.amazon.com/Three-Body-Problem-Cixin-Liu/dp/0765382032/ref=bseries_primary_1_0765382032) (Audiobook), Cixin Liu, (2/25/20)
 * [The Dark Forest](https://www.audible.com/pd/The-Dark-Forest-Audiobook/B010PKSKBA) (Audiobook), Cixin Liu (Finished sometime in late 2020)
 * [The Last Emperox](https://www.amazon.com/Last-Emperox-Interdependency-John-Scalzi/dp/0765389169) (Audiobook), John Scalzi (Finished sometime in November 2020)
-
