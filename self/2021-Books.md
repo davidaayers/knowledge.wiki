@@ -63,6 +63,7 @@
 * [Mastering Salesforce DevOps: A Practical Guide to Building Trust While Delivering Innovation](https://www.amazon.com/Mastering-Salesforce-DevOps-Delivering-Innovation/dp/1484254724)
 * [Inside the Nudge Unit: How Small Changes Can Make a Big Difference](https://www.amazon.com/Inside-Nudge-Unit-Changes-Difference/dp/0753556553)
 * [Nudge: Improving Decisions About Health, Wealth, and Happiness](https://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X)
+* [Dynamic Reteaming: The Art and Wisdom of Changing Teams](https://www.amazon.com/Dynamic-Reteaming-Wisdom-Changing-Teams-ebook/dp/B08B48ZTJ5/)
 
 ### Finished
 
