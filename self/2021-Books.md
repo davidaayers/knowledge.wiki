@@ -64,6 +64,8 @@
 * [Inside the Nudge Unit: How Small Changes Can Make a Big Difference](https://www.amazon.com/Inside-Nudge-Unit-Changes-Difference/dp/0753556553)
 * [Nudge: Improving Decisions About Health, Wealth, and Happiness](https://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X)
 * [Dynamic Reteaming: The Art and Wisdom of Changing Teams](https://www.amazon.com/Dynamic-Reteaming-Wisdom-Changing-Teams-ebook/dp/B08B48ZTJ5/)
+* [How to Measure Anything: Finding the Value of Intangibles in Business](https://www.amazon.com/How-Measure-Anything-Intangibles-Business/dp/1118539273)
+* [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555)
 
 ### Finished
 
@@ -71,10 +73,9 @@
 
 ### Reading
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton
-* [Revenger](https://www.audible.com/pd/Revenger-Audiobook/B01N4PGYYB) (Audiobook), Alastair Reynolds
+* [Level Five](https://www.audible.com/pd/Level-Five-Audiobook/B07DKW5TNG) (Audiobook), William Ledbetter
 
 ### Backlog (Owned)
-* [Dune](https://www.audible.com/pd/Dune-Audiobook/B002V1OF70) (Audiobook), Frank Herbert
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
@@ -85,3 +86,5 @@
 
 ### Finished
 * [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu 1/22/2021
+* [Revenger](https://www.audible.com/pd/Revenger-Audiobook/B01N4PGYYB) (Audiobook), Alastair Reynolds 2/7/2021
+* [Dune](https://www.audible.com/pd/Dune-Audiobook/B002V1OF70) (Audiobook), Frank Herbert 3/1/2021

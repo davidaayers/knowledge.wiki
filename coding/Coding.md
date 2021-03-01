@@ -6,6 +6,8 @@ Being a better coder.
 * [Learning a new codebase](New-Codebase)
 * [Code as Craft](Code-As-Craft)
 * [CI/CD](Ci-Cd)
+* [Code Reviews](Code-Reviews)
+* [Learning Coding](Learning-Coding)
 
 ## Links
 * [Omnibus Coding Link Collection](https://github.com/PizzaPokerGuy/ultimate-coding-resources)

@@ -1,0 +1,21 @@
+Code Reviews
+
+* https://techbeacon.com/app-dev-testing/10-commandments-navigating-code-reviews
+* https://smartbear.com/learn/code-review/guide-to-code-review-process/
+* https://www.pagerduty.com/blog/better-code-reviews-empathy
+* https://blog.pragmaticengineer.com/good-code-reviews-better-code-reviews/
+* https://engineeringblog.yelp.com/amp/2017/11/code-review-guidelines.html
+* https://dmitryshvetsov.com/how-to-speed-up-code-review-process-and-improve-the-code-review-process
+* https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/
+* https://blog.jetbrains.com/upsource/2018/10/16/webinar-recording-code-review-best-practices/
+* https://www.youtube.com/watch?v=iVLXK07Q86Y&feature=youtu.be
+* https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/
+* https://kickstarter.engineering/a-guide-to-mindful-communication-in-code-reviews-48aab5282e5e
+* https://www.netlify.com/blog/2020/03/05/feedback-ladders-how-we-encode-code-reviews-at-netlify/
+* https://mtlynch.io/human-code-reviews-1/
+* https://mtlynch.io/human-code-reviews-2/
+* https://mtlynch.io/code-review-love/
+* https://github.com/Dobiasd/articles/blob/master/refactoring_suggestions_are_a_compliment.md
+* https://github.com/google/eng-practices/blob/master/review/reviewer/index.md
+* https://github.com/google/eng-practices/blob/master/review/developer/index.md
+* https://www.notion.so/How-to-do-Code-Reviews-1c33cbf7597a4d61aeb3905b86844baf

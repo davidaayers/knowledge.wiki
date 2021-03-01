@@ -3,6 +3,7 @@ I'm working on speaking more. On my personal website ([iamagiantnerd.com](http:/
 ## Articles
 
 * [Mr Roger's Rules for Talking to Children](https://getpocket.com/explore/item/mr-rogers-had-a-simple-set-of-rules-for-talking-to-children). This may sound condescending, but it's really about making the words you use as simple as possible. Not just for kids. 
+* [Crafting an oustanding technical talk](https://nivenly.com/crafting-an-outstanding-technical-talk/)
 
 ## Collections
 
@@ -15,6 +16,7 @@ I'm working on speaking more. On my personal website ([iamagiantnerd.com](http:/
 * [https://www.rsaconference.com/events/us16/speakers/submission-examples](https://www.rsaconference.com/events/us16/speakers/submission-examples)  
 * [https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/](https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/)  
 * [https://www.thatconference.com/Sessions/CallForSpeakers](https://www.thatconference.com/Sessions/CallForSpeakers)  
+* [How to Write a Successful Conference Abstract](https://www.youtube.com/watch?v=N0g3QoCuqH4&feature=youtu.be])
 
 ## Books
 
