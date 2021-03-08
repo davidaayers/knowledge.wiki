@@ -22,7 +22,8 @@
 
 ### Wishlist
 
-* Good Strategy/Bad Strategy (https://www.amazon.com/dp/B004J4WKEC)
+* [Getting to Nimble: How to Transform Your Company into a Digital Leader](https://www.amazon.com/Getting-Nimble-Transform-Company-Digital-ebook/dp/B08PQ2BHQT/)
+* [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC)
 * [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402), David J. Anderson
 * [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
 * [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
