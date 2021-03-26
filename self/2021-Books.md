@@ -74,7 +74,7 @@
 
 ### Reading
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton
-* [Level Five](https://www.audible.com/pd/Level-Five-Audiobook/B07DKW5TNG) (Audiobook), William Ledbetter
+* [Dune Messiah](https://www.audible.com/pd/Dune-Messiah-Audiobook/B002V8H660) (Audiobook), Frank Herbert
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -89,3 +89,6 @@
 * [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu 1/22/2021
 * [Revenger](https://www.audible.com/pd/Revenger-Audiobook/B01N4PGYYB) (Audiobook), Alastair Reynolds 2/7/2021
 * [Dune](https://www.audible.com/pd/Dune-Audiobook/B002V1OF70) (Audiobook), Frank Herbert 3/1/2021
+* [Level Five](https://www.audible.com/pd/Level-Five-Audiobook/B07DKW5TNG) (Audiobook), William Ledbetter (3/12/2021)
+* [Level 6](https://www.audible.com/pd/Level-Six-Audiobook/B08NFC4TQJ) (Audiobook), William Ledbetter
+ (3/23/2021)
