@@ -74,7 +74,7 @@
 
 ### Reading
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton
-* [Shadow Captain](https://www.audible.com/pd/Shadow-Captain-Audiobook/B07MMTN2Z9), Alistair Reynolds
+* [Bone Silence](https://www.audible.com/pd/Bone-Silence-Audiobook/1549158082) (Audiobook), Alistair Reynolds
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -95,4 +95,5 @@
  (3/23/2021)
 * [Dune Messiah](https://www.audible.com/pd/Dune-Messiah-Audiobook/B002V8H660) (Audiobook), Frank Herbert (4/1/2021)
 * [Children of Dune](https://www.audible.com/pd/Children-of-Dune-Audiobook/B002V57VRC) (Audiobook), Frank Herbert (4/15/2021)
+* [Shadow Captain](https://www.audible.com/pd/Shadow-Captain-Audiobook/B07MMTN2Z9) (Audiobook), Alistair Reynolds (5/6/2021)
 
