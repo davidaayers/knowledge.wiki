@@ -74,7 +74,7 @@
 
 ### Reading
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton
-* [Children of Dune](https://www.audible.com/pd/Children-of-Dune-Audiobook/B002V57VRC) (Audiobook), Frank Herbert
+* [Shadow Captain](https://www.audible.com/pd/Shadow-Captain-Audiobook/B07MMTN2Z9), Alistair Reynolds
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -84,6 +84,7 @@
 ### Wishlist
 * [This is How You Lose the Time War](https://www.amazon.com/This-How-You-Lose-Time-ebook/dp/B07MNG496J), Amal El-Mohtar & Max Gladstone 
 * [Sixteenth Watch](https://www.amazon.com/Sixteenth-Watch-Myke-Cole-ebook/dp/B07NTZ2S98), Myke Cole
+* [An Absolutely Remarkable Thing](https://www.amazon.com/An-Absolutely-Remarkable-Thing-audiobook/dp/B079J4CY2N/)
 
 ### Finished
 * [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu 1/22/2021
@@ -93,3 +94,5 @@
 * [Level 6](https://www.audible.com/pd/Level-Six-Audiobook/B08NFC4TQJ) (Audiobook), William Ledbetter
  (3/23/2021)
 * [Dune Messiah](https://www.audible.com/pd/Dune-Messiah-Audiobook/B002V8H660) (Audiobook), Frank Herbert (4/1/2021)
+* [Children of Dune](https://www.audible.com/pd/Children-of-Dune-Audiobook/B002V57VRC) (Audiobook), Frank Herbert (4/15/2021)
+
