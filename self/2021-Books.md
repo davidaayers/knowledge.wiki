@@ -74,12 +74,13 @@
 
 ### Reading
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton
-* [Bone Silence](https://www.audible.com/pd/Bone-Silence-Audiobook/1549158082) (Audiobook), Alistair Reynolds
+* [Project Hail Mary](https://www.audible.com/pd/Project-Hail-Mary-Audiobook/B08G9PRS1K) (Audiobook), Andy Weir
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
+* [God Emperor of Dune](https://www.audible.com/pd/God-Emperor-of-Dune-Audiobook/B002V5D08G) (Audiobook), Frank Herbert
 
 ### Wishlist
 * [This is How You Lose the Time War](https://www.amazon.com/This-How-You-Lose-Time-ebook/dp/B07MNG496J), Amal El-Mohtar & Max Gladstone 
@@ -96,4 +97,4 @@
 * [Dune Messiah](https://www.audible.com/pd/Dune-Messiah-Audiobook/B002V8H660) (Audiobook), Frank Herbert (4/1/2021)
 * [Children of Dune](https://www.audible.com/pd/Children-of-Dune-Audiobook/B002V57VRC) (Audiobook), Frank Herbert (4/15/2021)
 * [Shadow Captain](https://www.audible.com/pd/Shadow-Captain-Audiobook/B07MMTN2Z9) (Audiobook), Alistair Reynolds (5/6/2021)
-
+* [Bone Silence](https://www.audible.com/pd/Bone-Silence-Audiobook/1549158082) (Audiobook), Alistair Reynolds (6/1/2021)
