@@ -43,7 +43,7 @@ Please share this with your teams, and let’s try to set a positive example for
 * It's usually much easier to find time for recurring meetings by looking 1-2 months in the future, and schedule the recurrance starting then, and backfill with one off meetings.
 * If you have recurring meetings, make sure they don't outlive their usefulness. Perform retrospectives with the attendees after a time to ensure they still make sense.
 * You can setup Outlook to [automatically shorten meetings](https://support.microsoft.com/en-us/office/make-all-your-events-shorter-automatically-8fa0fdcb-5eee-4e12-9452-8d59ee33f70a#ID0EABAAA=Windows_Desktop). Doesn't work on a mac, but you *can* set it up on the web outlook (outlook.com) and the mac will honor the settings.
-* A bit tongue-in-cheek, but you can use https://shoulditbeameeting.com/#/ to help answer the question.
+* A bit tongue-in-cheek, but you can use [Should it be a meeting?](https://shoulditbeameeting.com/#/) to help answer the question.
 
 ## Bonus Points
 
