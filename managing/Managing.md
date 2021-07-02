@@ -5,6 +5,9 @@ Useful information about managing people
 * [How to help people](https://wherewithall.com/resources/How-to-Help-Flowchart.pdf)
   - flowchart on determing Mentoring, Coaching, or Sponsoring from Lara Hogan
 
+## Decision Making
+* [HBR Article on the Cynefin Framework](https://hbr.org/2007/11/a-leaders-framework-for-decision-making)
+
 ## Links
 * [Omnibus collection of Eng Mgr Resources](https://mishnit.github.io/)
 * [Collection of Manager READMEs](https://hackernoon.com/12-manager-readmes-from-silicon-valleys-top-tech-companies-26588a660afe)
