@@ -67,6 +67,7 @@
 * [Dynamic Reteaming: The Art and Wisdom of Changing Teams](https://www.amazon.com/Dynamic-Reteaming-Wisdom-Changing-Teams-ebook/dp/B08B48ZTJ5/)
 * [How to Measure Anything: Finding the Value of Intangibles in Business](https://www.amazon.com/How-Measure-Anything-Intangibles-Business/dp/1118539273)
 * [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555)
+* [Designing Regenerative Cultures](https://www.amazon.com/Designing-Regenerative-Cultures-Daniel-Christian/dp/1909470775)
 
 ### Finished
 
@@ -74,7 +75,7 @@
 
 ### Reading
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton
-* [God Emperor of Dune](https://www.audible.com/pd/God-Emperor-of-Dune-Audiobook/B002V5D08G) (Audiobook), Frank Herbert
+* [The Death of Dulgath: The Riyria Chronicles, Book 3](https://www.audible.com/pd/The-Death-of-Dulgath-Audiobook/B014WY3T34), Michael J. Sullivan
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -99,3 +100,6 @@
 * [Bone Silence](https://www.audible.com/pd/Bone-Silence-Audiobook/1549158082) (Audiobook), Alistair Reynolds (6/1/2021)
 * [Project Hail Mary](https://www.audible.com/pd/Project-Hail-Mary-Audiobook/B08G9PRS1K) (Audiobook), Andy Weir (6/9/2021)
 * [God Emperor of Dune](https://www.audible.com/pd/God-Emperor-of-Dune-Audiobook/B002V5D08G) (Audiobook), Frank Herbert (7/2/2021)
+* [The Crown Tower: The Riyria Chronicles, Book 1](https://www.audible.com/pd/The-Crown-Tower-Audiobook/B00DZ0G088) (Audiobook), Michael J. Sullivan (7/16/2021)
+* [The Rose and the Thorn: The Riyria Chronicles, Book 2](https://www.audible.com/pd/The-Rose-and-the-Thorn-Audiobook/B00F5BVQQQ), Michael J. Sullivan (7/23/2021)
+
