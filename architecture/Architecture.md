@@ -14,6 +14,7 @@ A collections of links and thoughts about Architecture.
 ## ADR
 * https://github.com/joelparkerhenderson/architecture_decision_record
 * [10 Real World Examples of ADRs](https://www.theurlist.com/sample-adrs)
+* https://www.agilealliance.org/resources/experience-reports/distribute-design-authority-with-architecture-decision-records/
 
 ## Guilds
 * https://github.com/jakubnabrdalik/architecture-guild

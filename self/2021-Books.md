@@ -3,7 +3,7 @@
 ## Non-Fiction
 
 ### Reading
-* [The Five Dysfunctions of a Team: A Leadership Fable](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756/)
+
 
 ### Backlog (Owned)
 
@@ -74,11 +74,13 @@
 
 ### Finished
 * [Accelerate: Building and Scaling High Performing Technology Organizations](https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/) 8/20/2021 (2nd read)
+* [The Five Dysfunctions of a Team: A Leadership Fable](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756/), Patrick Lencioni (8/28/2021)
+
 
 ## Fiction
 
 ### Reading
-* [Heretics of Dune](https://www.audible.com/pd/Heretics-of-Dune-Audiobook/B002V1CA2M)
+* [Shards of Earth](https://www.audible.com/pd/Shards-of-Earth-Audiobook/1549106392), Adrian Tchaikovsky
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -89,6 +91,7 @@
 * [This is How You Lose the Time War](https://www.amazon.com/This-How-You-Lose-Time-ebook/dp/B07MNG496J), Amal El-Mohtar & Max Gladstone 
 * [Sixteenth Watch](https://www.amazon.com/Sixteenth-Watch-Myke-Cole-ebook/dp/B07NTZ2S98), Myke Cole
 * [An Absolutely Remarkable Thing](https://www.amazon.com/An-Absolutely-Remarkable-Thing-audiobook/dp/B079J4CY2N/)
+* [The Book of Accidents](https://www.audible.com/pd/The-Book-of-Accidents-Audiobook/0593213823?qid=1631541852), Chuck Wendig
 
 ### Finished
 * [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu 1/22/2021
@@ -107,4 +110,5 @@
 * [The Rose and the Thorn: The Riyria Chronicles, Book 2](https://www.audible.com/pd/The-Rose-and-the-Thorn-Audiobook/B00F5BVQQQ), Michael J. Sullivan (7/23/2021)
 * [The Death of Dulgath: The Riyria Chronicles, Book 3](https://www.audible.com/pd/The-Death-of-Dulgath-Audiobook/B014WY3T34), Michael J. Sullivan (8/1/2021)
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton (8/7/2021)
-* [The Disappearance of Winter's Daughter: The Riyria Chronicles, Book 3](https://www.audible.com/pd/The-Disappearance-of-Winters-Daughter-Audiobook/B071D42T27) (8/20/2021)
+* [The Disappearance of Winter's Daughter: The Riyria Chronicles, Book 4](https://www.audible.com/pd/The-Disappearance-of-Winters-Daughter-Audiobook/B071D42T27) (8/20/2021)
+* [Heretics of Dune](https://www.audible.com/pd/Heretics-of-Dune-Audiobook/B002V1CA2M), Frank Herbert (9/13/2021)
