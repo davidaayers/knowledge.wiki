@@ -71,6 +71,8 @@
 * [Designing Regenerative Cultures](https://www.amazon.com/Designing-Regenerative-Cultures-Daniel-Christian/dp/1909470775)
 * [Thinking in Systems: A Primer](https://www.amazon.com/Thinking-Systems-Donella-H-Meadows/dp/1603580557)
 * [Several Short Sentences About Writing](https://www.amazon.com/Several-Short-Sentences-About-Writing/dp/0307279413)
+* [One Page Proposal](https://www.amazon.com/One-Page-Proposal-Business-Pitch-Persuasive/dp/0060988606)
+
 
 ### Finished
 * [Accelerate: Building and Scaling High Performing Technology Organizations](https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/) 8/20/2021 (2nd read)
@@ -80,7 +82,7 @@
 ## Fiction
 
 ### Reading
-* [Shards of Earth](https://www.audible.com/pd/Shards-of-Earth-Audiobook/1549106392), Adrian Tchaikovsky
+* [Theft of Swords: Riyria Revelations, Volume 1](https://www.audible.com/pd/Theft-of-Swords-Audiobook/B007KSJKI8), Michael J. Sullivan
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -112,3 +114,4 @@
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton (8/7/2021)
 * [The Disappearance of Winter's Daughter: The Riyria Chronicles, Book 4](https://www.audible.com/pd/The-Disappearance-of-Winters-Daughter-Audiobook/B071D42T27) (8/20/2021)
 * [Heretics of Dune](https://www.audible.com/pd/Heretics-of-Dune-Audiobook/B002V1CA2M), Frank Herbert (9/13/2021)
+* [Shards of Earth](https://www.audible.com/pd/Shards-of-Earth-Audiobook/1549106392), Adrian Tchaikovsky (9/29/2021)
