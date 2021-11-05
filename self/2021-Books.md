@@ -17,9 +17,10 @@
 * [Stories For Work: The Essential Guide To Business Storytelling](https://www.amazon.com/STORIES-WORK-ESSENTIAL-BUSINESS-STORYTELLING/dp/0730343294/ref=sr_1_1?keywords=stories+for+work&qid=1548194040&s=Books&sr=1-1), Gabrielle Dolan
 * [Let the Story Do the Work: The Art of Storytelling for Business Success](https://www.amazon.com/Let-Story-Do-Work-Storytelling/dp/0814438016/ref=sr_1_2?crid=AI9YMZXKG9Y3&keywords=let+the+story+do+the+work&qid=1548194124&s=Books&sprefix=let+the+stor%2Cstripbooks%2C153&sr=1-2), Esther Choy
 * [Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers](https://www.amazon.com/Gamestorming-Playbook-Innovators-Rulebreakers-Changemakers/dp/0596804172/ref=sr_1_1?crid=33OUK10KIV9U&keywords=gamestorming&qid=1548194177&s=Books&sprefix=gamestor%2Cstripbooks%2C155&sr=1-1), Dave Gray & Sunni Brown & James Macanufo
-* [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
 * [Kafka: The Definitive Guide](https://www.amazon.com/Kafka-Definitive-Real-Time-Stream-Processing/dp/1491936169/ref=sr_1_1?crid=3N1HEUAOUL7NK&keywords=kafka+the+definitive+guide&qid=1548193986&s=Books&sprefix=kafka+the+d%2Cstripbooks%2C159&sr=1-1), Neha Narkhede & Gwen Shapira & Todd Palino. Same as above.
+* [Domain Driven Design Quickly](https://www.infoq.com/minibooks/domain-driven-design-quickly/)
+* [Learning Domain-Driven Design](https://www.amazon.com/Learning-Domain-Driven-Design-Vlad-Khononov-ebook/dp/B09J2CMJZY)
 
 ### Wishlist
 
@@ -77,6 +78,7 @@
 ### Finished
 * [Accelerate: Building and Scaling High Performing Technology Organizations](https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/) 8/20/2021 (2nd read)
 * [The Five Dysfunctions of a Team: A Leadership Fable](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756/), Patrick Lencioni (8/28/2021)
+* [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott (11/3/2021)
 
 
 ## Fiction
