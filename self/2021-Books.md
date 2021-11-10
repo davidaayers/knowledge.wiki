@@ -3,7 +3,7 @@
 ## Non-Fiction
 
 ### Reading
-
+* [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
 
 ### Backlog (Owned)
 
@@ -17,7 +17,6 @@
 * [Stories For Work: The Essential Guide To Business Storytelling](https://www.amazon.com/STORIES-WORK-ESSENTIAL-BUSINESS-STORYTELLING/dp/0730343294/ref=sr_1_1?keywords=stories+for+work&qid=1548194040&s=Books&sr=1-1), Gabrielle Dolan
 * [Let the Story Do the Work: The Art of Storytelling for Business Success](https://www.amazon.com/Let-Story-Do-Work-Storytelling/dp/0814438016/ref=sr_1_2?crid=AI9YMZXKG9Y3&keywords=let+the+story+do+the+work&qid=1548194124&s=Books&sprefix=let+the+stor%2Cstripbooks%2C153&sr=1-2), Esther Choy
 * [Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers](https://www.amazon.com/Gamestorming-Playbook-Innovators-Rulebreakers-Changemakers/dp/0596804172/ref=sr_1_1?crid=33OUK10KIV9U&keywords=gamestorming&qid=1548194177&s=Books&sprefix=gamestor%2Cstripbooks%2C155&sr=1-1), Dave Gray & Sunni Brown & James Macanufo
-* [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans. My role changed and I'm not doing much software anymore. Still want to finish this, just putting it on the backburner.
 * [Kafka: The Definitive Guide](https://www.amazon.com/Kafka-Definitive-Real-Time-Stream-Processing/dp/1491936169/ref=sr_1_1?crid=3N1HEUAOUL7NK&keywords=kafka+the+definitive+guide&qid=1548193986&s=Books&sprefix=kafka+the+d%2Cstripbooks%2C159&sr=1-1), Neha Narkhede & Gwen Shapira & Todd Palino. Same as above.
 * [Domain Driven Design Quickly](https://www.infoq.com/minibooks/domain-driven-design-quickly/)
 * [Learning Domain-Driven Design](https://www.amazon.com/Learning-Domain-Driven-Design-Vlad-Khononov-ebook/dp/B09J2CMJZY)
@@ -84,9 +83,11 @@
 ## Fiction
 
 ### Reading
-* [Theft of Swords: Riyria Revelations, Volume 1](https://www.audible.com/pd/Theft-of-Swords-Audiobook/B007KSJKI8), Michael J. Sullivan
+* [The Prey of Gods](https://www.audible.com/pd/The-Prey-of-Gods-Audiobook/B0773TG34V) (Audiobook), Nicky Drayden
 
 ### Backlog (Owned)
+* [Rise of Empire, Riyria Revelations, Volume 2](https://www.audible.com/pd/Rise-of-Empire-Audiobook/B0081IIZ6Y) (Audiobook), Michael J. Sullivan
+* [Heir of Novron, Riyria Revelations, Volume 3 ](https://www.audible.com/pd/Heir-of-Novron-Audiobook/B008UCYCSQ) (Audiobook), Michael J. Sullivan
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
@@ -114,6 +115,7 @@
 * [The Rose and the Thorn: The Riyria Chronicles, Book 2](https://www.audible.com/pd/The-Rose-and-the-Thorn-Audiobook/B00F5BVQQQ), Michael J. Sullivan (7/23/2021)
 * [The Death of Dulgath: The Riyria Chronicles, Book 3](https://www.audible.com/pd/The-Death-of-Dulgath-Audiobook/B014WY3T34), Michael J. Sullivan (8/1/2021)
 * [The Saints of Salvation](https://www.amazon.com/gp/product/B082S391KF/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1), Peter F. Hamilton (8/7/2021)
-* [The Disappearance of Winter's Daughter: The Riyria Chronicles, Book 4](https://www.audible.com/pd/The-Disappearance-of-Winters-Daughter-Audiobook/B071D42T27) (8/20/2021)
-* [Heretics of Dune](https://www.audible.com/pd/Heretics-of-Dune-Audiobook/B002V1CA2M), Frank Herbert (9/13/2021)
-* [Shards of Earth](https://www.audible.com/pd/Shards-of-Earth-Audiobook/1549106392), Adrian Tchaikovsky (9/29/2021)
+* [The Disappearance of Winter's Daughter: The Riyria Chronicles, Book 4](https://www.audible.com/pd/The-Disappearance-of-Winters-Daughter-Audiobook/B071D42T27) (Audiobook), Michael J. Sullivan (8/20/2021)
+* [Heretics of Dune](https://www.audible.com/pd/Heretics-of-Dune-Audiobook/B002V1CA2M) (Audiobook), Frank Herbert (9/13/2021)
+* [Shards of Earth](https://www.audible.com/pd/Shards-of-Earth-Audiobook/1549106392) (Audiobook), Adrian Tchaikovsky (9/29/2021)
+* [Theft of Swords: Riyria Revelations, Volume 1](https://www.audible.com/pd/Theft-of-Swords-Audiobook/B007KSJKI8) (Audiobook), Michael J. Sullivan (11/10/2021)
