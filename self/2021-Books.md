@@ -72,7 +72,7 @@
 * [Thinking in Systems: A Primer](https://www.amazon.com/Thinking-Systems-Donella-H-Meadows/dp/1603580557)
 * [Several Short Sentences About Writing](https://www.amazon.com/Several-Short-Sentences-About-Writing/dp/0307279413)
 * [One Page Proposal](https://www.amazon.com/One-Page-Proposal-Business-Pitch-Persuasive/dp/0060988606)
-
+* [The Tech Executive Operating System](https://www.amazon.com/Tech-Executive-Operating-System-Organization/dp/1484268946)
 
 ### Finished
 * [Accelerate: Building and Scaling High Performing Technology Organizations](https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/) 8/20/2021 (2nd read)
@@ -83,10 +83,9 @@
 ## Fiction
 
 ### Reading
-* [The Prey of Gods](https://www.audible.com/pd/The-Prey-of-Gods-Audiobook/B0773TG34V) (Audiobook), Nicky Drayden
+* [Rise of Empire, Riyria Revelations, Volume 2](https://www.audible.com/pd/Rise-of-Empire-Audiobook/B0081IIZ6Y) (Audiobook), Michael J. Sullivan
 
 ### Backlog (Owned)
-* [Rise of Empire, Riyria Revelations, Volume 2](https://www.audible.com/pd/Rise-of-Empire-Audiobook/B0081IIZ6Y) (Audiobook), Michael J. Sullivan
 * [Heir of Novron, Riyria Revelations, Volume 3 ](https://www.audible.com/pd/Heir-of-Novron-Audiobook/B008UCYCSQ) (Audiobook), Michael J. Sullivan
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
@@ -119,3 +118,4 @@
 * [Heretics of Dune](https://www.audible.com/pd/Heretics-of-Dune-Audiobook/B002V1CA2M) (Audiobook), Frank Herbert (9/13/2021)
 * [Shards of Earth](https://www.audible.com/pd/Shards-of-Earth-Audiobook/1549106392) (Audiobook), Adrian Tchaikovsky (9/29/2021)
 * [Theft of Swords: Riyria Revelations, Volume 1](https://www.audible.com/pd/Theft-of-Swords-Audiobook/B007KSJKI8) (Audiobook), Michael J. Sullivan (11/10/2021)
+* [The Prey of Gods](https://www.audible.com/pd/The-Prey-of-Gods-Audiobook/B0773TG34V) (Audiobook), Nicky Drayden (11/18/2021)
