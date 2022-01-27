@@ -10,6 +10,8 @@ A collections of links and thoughts about Architecture.
 ## Links
 * [Awesome System Design](https://github.com/madd86/awesome-system-design) - Omnibus collection of links to system design resources
 * [Architecture Playbook](https://nocomplexity.com/documents/arplaybook/introduction.html)
+* [Design in Software](https://twitter.com/geepawhill/status/1482829349908799503?s=12)
+* [Ultimate DevSecOps Library](https://github.com/sottlmarek/DevSecOps)
 
 ## ADR
 * https://github.com/joelparkerhenderson/architecture_decision_record
