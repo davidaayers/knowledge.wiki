@@ -4,6 +4,7 @@
 
 ### Reading
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
+* [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson
 
 ### Backlog (Owned)
 
@@ -23,13 +24,13 @@
 
 ### Wishlist
 
+* [Storyworthy: Engage, Teach, Persuade, and Change Your Life through the Power of Storytelling](https://www.amazon.com/Storyworthy-Engage-Persuade-through-Storytelling/dp/1608685489/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1643726769&sr=8-1)
 * [Getting to Nimble: How to Transform Your Company into a Digital Leader](https://www.amazon.com/Getting-Nimble-Transform-Company-Digital-ebook/dp/B08PQ2BHQT/)
 * [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC)
 * [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402), David J. Anderson
 * [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
 * [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
 * [How to Do Nothing](https://www.amazon.com/How-Do-Nothing-Resisting-Attention/dp/1612197493/ref=sr_1_1?keywords=how+to+do+nothing&qid=1555522993&s=gateway&sr=8-1), Jenny Odell
-* [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson
 * [War and Peace and IT](https://www.amazon.com/War-Peace-Business-Leadership-Technology/dp/1942788711/ref=sr_1_1?keywords=war+and+peace+and+it&qid=1557851950&s=gateway&sr=8-1), Mark Schwartz
 * [Seeing What Other's Don't](https://www.amazon.com/Seeing-What-Others-Dont-Remarkable/dp/1610392515/ref=sr_1_1?keywords=seeing+what+other%27s+dont&qid=1560115352&s=gateway&sr=8-1), Gary Klein
 * [Range: Why Generalists Triumph in a Specialized World](https://www.amazon.com/dp/B07H1ZYWTM), David J. Epstein
@@ -78,14 +79,15 @@
 * https://www.amazon.com/Code-Breaker-Jennifer-Doudna-Editing/dp/1982115858
 
 ### Finished
-
+* [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Fun (2/6/2022)
 
 ## Fiction
 
 ### Reading
-* [Heir of Novron, Riyria Revelations, Volume 3 ](https://www.audible.com/pd/Heir-of-Novron-Audiobook/B008UCYCSQ) (Audiobook), Michael J. Sullivan
+* [Leviathan Falls, Expanse, Book 9](https://www.audible.com/pd/Leviathan-Falls-Audiobook/1980035962), James S.A. Corey
 
 ### Backlog (Owned)
+* [Inhibitor Phase, Relevation Space, Book 7](https://www.audible.com/pd/Inhibitor-Phase-Audiobook/B09F8VYDVH), Alastair Reynolds
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
@@ -99,4 +101,5 @@
 
 ### Finished
 * [Rise of Empire, Riyria Revelations, Volume 2](https://www.audible.com/pd/Rise-of-Empire-Audiobook/B0081IIZ6Y) (Audiobook), Michael J. Sullivan (1/4/2022)
+* [Heir of Novron, Riyria Revelations, Volume 3 ](https://www.audible.com/pd/Heir-of-Novron-Audiobook/B008UCYCSQ) (Audiobook), Michael J. Sullivan (2/4/2022)
 

@@ -12,6 +12,7 @@ A collections of links and thoughts about Architecture.
 * [Architecture Playbook](https://nocomplexity.com/documents/arplaybook/introduction.html)
 * [Design in Software](https://twitter.com/geepawhill/status/1482829349908799503?s=12)
 * [Ultimate DevSecOps Library](https://github.com/sottlmarek/DevSecOps)
+* [Scaling Architecture Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
 
 ## ADR
 * https://github.com/joelparkerhenderson/architecture_decision_record
