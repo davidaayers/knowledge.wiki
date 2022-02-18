@@ -79,15 +79,14 @@
 * https://www.amazon.com/Code-Breaker-Jennifer-Doudna-Editing/dp/1982115858
 
 ### Finished
-* [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Fun (2/6/2022)
+* [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Funt (2/6/2022)
 
 ## Fiction
 
 ### Reading
-* [Leviathan Falls, Expanse, Book 9](https://www.audible.com/pd/Leviathan-Falls-Audiobook/1980035962), James S.A. Corey
+* [Inhibitor Phase, Relevation Space, Book 7](https://www.audible.com/pd/Inhibitor-Phase-Audiobook/B09F8VYDVH), Alastair Reynolds
 
 ### Backlog (Owned)
-* [Inhibitor Phase, Relevation Space, Book 7](https://www.audible.com/pd/Inhibitor-Phase-Audiobook/B09F8VYDVH), Alastair Reynolds
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
@@ -102,4 +101,5 @@
 ### Finished
 * [Rise of Empire, Riyria Revelations, Volume 2](https://www.audible.com/pd/Rise-of-Empire-Audiobook/B0081IIZ6Y) (Audiobook), Michael J. Sullivan (1/4/2022)
 * [Heir of Novron, Riyria Revelations, Volume 3 ](https://www.audible.com/pd/Heir-of-Novron-Audiobook/B008UCYCSQ) (Audiobook), Michael J. Sullivan (2/4/2022)
+* [Leviathan Falls, Expanse, Book 9](https://www.audible.com/pd/Leviathan-Falls-Audiobook/1980035962), James S.A. Corey (2/18/2022)
 
