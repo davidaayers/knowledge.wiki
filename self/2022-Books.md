@@ -83,8 +83,9 @@
 
 ## Fiction
 
+
 ### Reading
-* [Inhibitor Phase, Relevation Space, Book 7](https://www.audible.com/pd/Inhibitor-Phase-Audiobook/B09F8VYDVH), Alastair Reynolds
+* [The Kaiju Preservation Society](https://www.audible.com/pd/The-Kaiju-Preservation-Society-Audiobook/B098G33RYH) (Audiobook), John Scalzi 
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -101,5 +102,6 @@
 ### Finished
 * [Rise of Empire, Riyria Revelations, Volume 2](https://www.audible.com/pd/Rise-of-Empire-Audiobook/B0081IIZ6Y) (Audiobook), Michael J. Sullivan (1/4/2022)
 * [Heir of Novron, Riyria Revelations, Volume 3 ](https://www.audible.com/pd/Heir-of-Novron-Audiobook/B008UCYCSQ) (Audiobook), Michael J. Sullivan (2/4/2022)
-* [Leviathan Falls, Expanse, Book 9](https://www.audible.com/pd/Leviathan-Falls-Audiobook/1980035962), James S.A. Corey (2/18/2022)
-
+* [Leviathan Falls, Expanse, Book 9](https://www.audible.com/pd/Leviathan-Falls-Audiobook/1980035962) (Audiobook), James S.A. Corey (2/18/2022)
+* [Inhibitor Phase, Relevation Space, Book 7](https://www.audible.com/pd/Inhibitor-Phase-Audiobook/B09F8VYDVH) (Audiobook), Alastair Reynolds (3/4/2022)
+* [The Broken Room](https://www.audible.com/pd/The-Broken-Room-Audiobook/B09SGQ1B44) (Audiobook), Peter Clines (3/11/2022)

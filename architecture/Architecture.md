@@ -14,6 +14,9 @@ A collections of links and thoughts about Architecture.
 * [Ultimate DevSecOps Library](https://github.com/sottlmarek/DevSecOps)
 * [Scaling Architecture Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
 
+## DevOps
+* [4 Key Metrics](https://twitter.com/thiagoghisi/status/1493724529939542018?s=12)
+
 ## ADR
 * https://github.com/joelparkerhenderson/architecture_decision_record
 * [10 Real World Examples of ADRs](https://www.theurlist.com/sample-adrs)
