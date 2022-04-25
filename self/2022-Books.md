@@ -85,7 +85,7 @@
 
 
 ### Reading
-* [The Kaiju Preservation Society](https://www.audible.com/pd/The-Kaiju-Preservation-Society-Audiobook/B098G33RYH) (Audiobook), John Scalzi 
+* [Day Zero](https://www.audible.com/pd/Day-Zero-Audiobook/0063097877) (Audiobook), C. Robert Cargill
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -105,3 +105,6 @@
 * [Leviathan Falls, Expanse, Book 9](https://www.audible.com/pd/Leviathan-Falls-Audiobook/1980035962) (Audiobook), James S.A. Corey (2/18/2022)
 * [Inhibitor Phase, Relevation Space, Book 7](https://www.audible.com/pd/Inhibitor-Phase-Audiobook/B09F8VYDVH) (Audiobook), Alastair Reynolds (3/4/2022)
 * [The Broken Room](https://www.audible.com/pd/The-Broken-Room-Audiobook/B09SGQ1B44) (Audiobook), Peter Clines (3/11/2022)
+* [The Kaiju Preservation Society](https://www.audible.com/pd/The-Kaiju-Preservation-Society-Audiobook/B098G33RYH) (Audiobook), John Scalzi (3/24/2022)
+* [Impact Winter](https://www.audible.com/pd/Impact-Winter-Audiobook/B09PSLLWFG) (Audiobook), Travis Beacham (4/1/2022)
+* [Harrow the Ninth](https://www.audible.com/pd/Harrow-the-Ninth-Audiobook/1980004935) (Audiobook), Tamsyn Muir (4/25/2022)
