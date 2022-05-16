@@ -77,6 +77,7 @@
 * [Effective Remote Work](https://pragprog.com/titles/jsrw/effective-remote-work/)
 * [Essentialism](https://gregmckeown.com/books/essentialism/)
 * https://www.amazon.com/Code-Breaker-Jennifer-Doudna-Editing/dp/1982115858
+* [The Pyramid Principle: Logic in Writing and Thinking](https://smile.amazon.com/Pyramid-Principle-Logic-Writing-Thinking/dp/1292372265/), Barbara Minto
 
 ### Finished
 * [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Funt (2/6/2022)
@@ -85,7 +86,7 @@
 
 
 ### Reading
-* [Day Zero](https://www.audible.com/pd/Day-Zero-Audiobook/0063097877) (Audiobook), C. Robert Cargill
+* [The Book of Koli](https://www.audible.com/pd/The-Book-of-Koli-Audiobook/1549182749), M.R. Carey
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -108,3 +109,4 @@
 * [The Kaiju Preservation Society](https://www.audible.com/pd/The-Kaiju-Preservation-Society-Audiobook/B098G33RYH) (Audiobook), John Scalzi (3/24/2022)
 * [Impact Winter](https://www.audible.com/pd/Impact-Winter-Audiobook/B09PSLLWFG) (Audiobook), Travis Beacham (4/1/2022)
 * [Harrow the Ninth](https://www.audible.com/pd/Harrow-the-Ninth-Audiobook/1980004935) (Audiobook), Tamsyn Muir (4/25/2022)
+* [Day Zero](https://www.audible.com/pd/Day-Zero-Audiobook/0063097877) (Audiobook), C. Robert Cargill (5/14/2022)
