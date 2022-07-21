@@ -48,7 +48,6 @@
 * [We Should All Be Feminists](https://www.amazon.com/We-Should-All-Be-Feminists/dp/110191176X), Chimamanda Ngozi Adichie
 * [Team Tempo](https://www.blurb.com/b/7693002-team-tempo)
 * [Gödel, Escher, Bach: An Eternal Golden Braid ](https://www.amazon.com/Gödel-Escher-Bach-Eternal-Golden/dp/0465026567/), Douglas R. Hofstadter 
-* [Escape Velocity: Better Metrics for Agile Teams](https://leanpub.com/escapevelocity), Doc Norton
 * [Fundamentals of Software Architecture](https://www.amazon.com/Fundamentals-Software-Architecture-Comprehensive-Characteristics/dp/1492043451), Mark Richards & Neil Ford
 * [The Problem with Software](https://mitpress.mit.edu/books/problem-software)
 * [Difficult Conversations](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447)
@@ -77,6 +76,11 @@
 * [Essentialism](https://gregmckeown.com/books/essentialism/)
 * https://www.amazon.com/Code-Breaker-Jennifer-Doudna-Editing/dp/1982115858
 * [The Pyramid Principle: Logic in Writing and Thinking](https://smile.amazon.com/Pyramid-Principle-Logic-Writing-Thinking/dp/1292372265/), Barbara Minto
+* [The Culture Code: The Secrets of Highly Successful Groups ](https://www.amazon.com/Culture-Code-Secrets-Highly-Successful/dp/0804176981/), Daniel Coyle
+* https://www.amazon.com/Adweek-Copywriting-Handbook-Advertising-Copywriters/dp/B08QRTG6LX/
+* https://www.amazon.com/Writing-Works-Communicate-Effectively-Business/dp/0060956437/
+* https://www.amazon.com/Writing-Well-Classic-Guide-Nonfiction/dp/0060891548
+* https://www.amazon.com/gp/product/1625275773
 
 ### Finished
 * [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Funt (2/6/2022)
@@ -84,10 +88,9 @@
 
 
 ## Fiction
-
+* [The Fall of Koli](https://www.audible.com/pd/The-Fall-of-Koli-Audiobook/1549187465) (Audiobook), M.R. Carey
 
 ### Reading
-* [The Book of Koli](https://www.audible.com/pd/The-Book-of-Koli-Audiobook/1549182749), M.R. Carey
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -111,3 +114,7 @@
 * [Impact Winter](https://www.audible.com/pd/Impact-Winter-Audiobook/B09PSLLWFG) (Audiobook), Travis Beacham (4/1/2022)
 * [Harrow the Ninth](https://www.audible.com/pd/Harrow-the-Ninth-Audiobook/1980004935) (Audiobook), Tamsyn Muir (4/25/2022)
 * [Day Zero](https://www.audible.com/pd/Day-Zero-Audiobook/0063097877) (Audiobook), C. Robert Cargill (5/14/2022)
+* [The Book of Koli](https://www.audible.com/pd/The-Book-of-Koli-Audiobook/1549182749) (Audiobook), M.R. Carey (6/13/2022)
+* [The Trials of Koli](https://www.audible.com/pd/The-Trials-of-Koli-Audiobook/154918623X) (Audiobook), M.R. Carey (7/14/2022)
+
+
