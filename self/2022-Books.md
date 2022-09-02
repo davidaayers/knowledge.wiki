@@ -88,9 +88,10 @@
 
 
 ## Fiction
-* [The Fall of Koli](https://www.audible.com/pd/The-Fall-of-Koli-Audiobook/1549187465) (Audiobook), M.R. Carey
 
 ### Reading
+* [We are Legion (We Are Bob)](https://www.audible.com/pd/We-Are-Legion-We-Are-Bob-Audiobook/B01L082HJ2) (Audiobook), Dennis E. Taylor
+
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -116,5 +117,7 @@
 * [Day Zero](https://www.audible.com/pd/Day-Zero-Audiobook/0063097877) (Audiobook), C. Robert Cargill (5/14/2022)
 * [The Book of Koli](https://www.audible.com/pd/The-Book-of-Koli-Audiobook/1549182749) (Audiobook), M.R. Carey (6/13/2022)
 * [The Trials of Koli](https://www.audible.com/pd/The-Trials-of-Koli-Audiobook/154918623X) (Audiobook), M.R. Carey (7/14/2022)
+* [The Fall of Koli](https://www.audible.com/pd/The-Fall-of-Koli-Audiobook/1549187465) (Audiobook), M.R. Carey (8/16/2022)
+* [Eversion](https://www.audible.com/pd/Eversion-Audiobook/B0B2HK58DN) (Audiobook), Alistair Reynolds (8/31/2022)
 
 
