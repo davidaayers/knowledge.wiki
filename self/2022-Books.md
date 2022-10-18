@@ -3,10 +3,12 @@
 ## Non-Fiction
 
 ### Reading
-* [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
+* [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
+
 
 ### Backlog (Owned)
-
+* [Crucial Conversations](https://www.amazon.com/dp/1260474186), Joseph Grenny (et al)
+* [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
 * [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
 * [Chasing Stars](https://www.amazon.com/Chasing-Stars-Talent-Portability-Performance/dp/0691154511), Boris Groysberg
@@ -81,17 +83,18 @@
 * https://www.amazon.com/Writing-Works-Communicate-Effectively-Business/dp/0060956437/
 * https://www.amazon.com/Writing-Well-Classic-Guide-Nonfiction/dp/0060891548
 * https://www.amazon.com/gp/product/1625275773
+* [Docs for Developers: An Engineer’s Field Guide to Technical Writing](https://www.amazon.com/Docs-Developers-Engineers-Technical-Writing/dp/1484272161/)
 
 ### Finished
 * [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Funt (2/6/2022)
 * [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson (5/23/2022)
+* [The Obesity Code](https://www.audible.com/pd/The-Obesity-Code-Audiobook/B01MYMRVSQ) (Audiobook), Dr. Jason Fung (10/16/2022)
 
 
 ## Fiction
 
 ### Reading
-* [We are Legion (We Are Bob)](https://www.audible.com/pd/We-Are-Legion-We-Are-Bob-Audiobook/B01L082HJ2) (Audiobook), Dennis E. Taylor
-
+* [Nona the Ninth](https://www.audible.com/pd/Nona-the-Ninth-Audiobook/B0B1QVZKZG) (Audiobook), Tamsyn Muir
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -119,5 +122,9 @@
 * [The Trials of Koli](https://www.audible.com/pd/The-Trials-of-Koli-Audiobook/154918623X) (Audiobook), M.R. Carey (7/14/2022)
 * [The Fall of Koli](https://www.audible.com/pd/The-Fall-of-Koli-Audiobook/1549187465) (Audiobook), M.R. Carey (8/16/2022)
 * [Eversion](https://www.audible.com/pd/Eversion-Audiobook/B0B2HK58DN) (Audiobook), Alistair Reynolds (8/31/2022)
+* [We are Legion (We Are Bob)](https://www.audible.com/pd/We-Are-Legion-We-Are-Bob-Audiobook/B01L082HJ2) (Audiobook), Dennis E. Taylor (9/5/2022)
+* [For We Are Many](https://www.audible.com/pd/For-We-Are-Many-Audiobook/B01N17THEO) (Audiobook), Dennis E. Taylor (9/19/2022)
+* [All These Worlds](https://www.audible.com/pd/All-These-Worlds-Audiobook/B07341FZDC) (Audiobook), Dennis E. Taylor (9/22/2022)
+* [Heaven's River](https://www.audible.com/pd/Heavens-River-Audiobook/B088C4DBYP) (Audiobook), Dennis E. Taylor (10/10/22)
 
 
