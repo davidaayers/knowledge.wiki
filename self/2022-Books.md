@@ -3,6 +3,7 @@
 ## Non-Fiction
 
 ### Reading
+* [Fast. Feast. Repeat](https://www.audible.com/pd/Fast-Feast-Repeat-Audiobook/1250754100) (Audiobook), Gin Stephens
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
 
 
@@ -94,7 +95,6 @@
 ## Fiction
 
 ### Reading
-* [Nona the Ninth](https://www.audible.com/pd/Nona-the-Ninth-Audiobook/B0B1QVZKZG) (Audiobook), Tamsyn Muir
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
@@ -126,5 +126,5 @@
 * [For We Are Many](https://www.audible.com/pd/For-We-Are-Many-Audiobook/B01N17THEO) (Audiobook), Dennis E. Taylor (9/19/2022)
 * [All These Worlds](https://www.audible.com/pd/All-These-Worlds-Audiobook/B07341FZDC) (Audiobook), Dennis E. Taylor (9/22/2022)
 * [Heaven's River](https://www.audible.com/pd/Heavens-River-Audiobook/B088C4DBYP) (Audiobook), Dennis E. Taylor (10/10/22)
-
+* [Nona the Ninth](https://www.audible.com/pd/Nona-the-Ninth-Audiobook/B0B1QVZKZG) (Audiobook), Tamsyn Muir (10/31/22)
 
