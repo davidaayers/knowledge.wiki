@@ -1,8 +1,7 @@
-*2021 Books, Reading, Backlog (Owned), Wishlist, Finished* ([2020 Books](2020-Books))
+*2021 Books Read*
 
 ## Non-Fiction
 
-### Finished
 * [Accelerate: Building and Scaling High Performing Technology Organizations](https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/) 8/20/2021 (2nd read)
 * [The Five Dysfunctions of a Team: A Leadership Fable](https://www.amazon.com/Five-Dysfunctions-Team-Leadership-Fable/dp/0787960756/), Patrick Lencioni (8/28/2021)
 * [Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509/ref=sr_1_1?ie=UTF8&qid=1549907763&sr=8-1&keywords=radical+candor), Kim Scott (11/3/2021)
@@ -11,7 +10,6 @@
 
 ## Fiction
 
-### Finished
 * [Death's End](https://www.audible.com/pd/Deaths-End-Audiobook/B01LW7OXWP) (Audiobook), Cixin Liu 1/22/2021
 * [Revenger](https://www.audible.com/pd/Revenger-Audiobook/B01N4PGYYB) (Audiobook), Alastair Reynolds 2/7/2021
 * [Dune](https://www.audible.com/pd/Dune-Audiobook/B002V1OF70) (Audiobook), Frank Herbert 3/1/2021

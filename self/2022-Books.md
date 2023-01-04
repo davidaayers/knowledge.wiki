@@ -3,7 +3,6 @@
 ## Non-Fiction
 
 ### Reading
-* [Fast. Feast. Repeat](https://www.audible.com/pd/Fast-Feast-Repeat-Audiobook/1250754100) (Audiobook), Gin Stephens
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
 
 
@@ -90,9 +89,11 @@
 * [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Funt (2/6/2022)
 * [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson (5/23/2022)
 * [The Obesity Code](https://www.audible.com/pd/The-Obesity-Code-Audiobook/B01MYMRVSQ) (Audiobook), Dr. Jason Fung (10/16/2022)
+* [Fast. Feast. Repeat](https://www.audible.com/pd/Fast-Feast-Repeat-Audiobook/1250754100) (Audiobook), Gin Stephens (11/11/2022)
 
 
 ## Fiction
+* [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson
 
 ### Reading
 
@@ -127,4 +128,5 @@
 * [All These Worlds](https://www.audible.com/pd/All-These-Worlds-Audiobook/B07341FZDC) (Audiobook), Dennis E. Taylor (9/22/2022)
 * [Heaven's River](https://www.audible.com/pd/Heavens-River-Audiobook/B088C4DBYP) (Audiobook), Dennis E. Taylor (10/10/22)
 * [Nona the Ninth](https://www.audible.com/pd/Nona-the-Ninth-Audiobook/B0B1QVZKZG) (Audiobook), Tamsyn Muir (10/31/22)
+* [A Gift of Time](https://www.audible.com/pd/A-Gift-of-Time-Audiobook/B0777TY894) (Audiobook), Jerry Merritt (12/2/22)
 
