@@ -9,7 +9,7 @@ I can be found in various places on the internets:
 
 Inspired by a few others, I'm building a permanent place to store things I'd like to remember.
 
-* [2022 Books](2022-Books) - Books I'm reading, on my backlog, or have read this year
+* [2023 Books](2023-Books) - Books I'm reading, on my backlog, or have read this year
 
 Inspired by:
 
