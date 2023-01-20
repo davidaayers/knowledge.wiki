@@ -43,6 +43,9 @@ _For meetings that you are attending_:
 * Don't pull out your phone unless you have to.
 * Don't have your laptop open unless you are presenting or taking notes (and actually, you know, take notes).
 * Don't go to the meeting if you are so busy that you need to work on something during the meeting. Working on something else on your laptop during a meeting effectively steals everyone's time and sends a message that what you're working on is more important than the meeting, which might be true! In which case, skip the meeting, or ask to have it rescheduled. I'll admit that I struggle with this on the days I'm working from home, and I have even taken to pushing my chair back a bit and making sure my hands aren't near the keyboard.
+  * _Special Exception_: For some virtual meetings, when your attendance isn't necessarily mandatory, but you have an interest in the discussion (or otherwise might have chosen on-call, as defined above), we have been experimenting with "soft listening" in meetings, with some guidelines around it:
+    1) Let the attendees/meeting organizer know that you're going to do it (I have done this with a chat message to all attendees, something like "I'll be soft listening and off camera for most of the meeting, but I'm here if anyone needs me").
+    2) Go off camera, so your lack of attention isn't a distraction to others that are paying attention.
 * Give your full attention. Limit side conversations.
 
 Please share this with your teams, and let's try to set a positive example for the rest of the company! It's not my intent to point fingers at anyone, and I'm not trying to make any of this punitive. Let's be gentle and help each other do better around this; it might take a while to break some old habits and build new ones. I also realize that some of the statements I made above are hyperbolic; I'm sure lots of us already do these things.
