@@ -85,15 +85,19 @@
 * https://www.amazon.com/Writing-Well-Classic-Guide-Nonfiction/dp/0060891548
 * https://www.amazon.com/gp/product/1625275773
 * [Docs for Developers: An Engineer’s Field Guide to Technical Writing](https://www.amazon.com/Docs-Developers-Engineers-Technical-Writing/dp/1484272161/)
+* https://www.amazon.com/Software-Architect-Elevator-Redefining-Architects/dp/149207754
 
 ## Fiction
 
 ### Reading
-
-* [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson
-* [Blue Remembered Earth](https://www.audible.com/pd/Blue-Remembered-Earth-Audiobook/B0085W0LHW) (Audiobook), Alastair Reynolds
+* [On the Steel Breeze](https://www.audible.com/pd/On-the-Steel-Breeze-Audiobook/B00JMPC4SU) (Audiobook), Alastair Reynolds
 
 ### Finished
+* [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson (1/20/23)
+* [Blue Remembered Earth](https://www.audible.com/pd/Blue-Remembered-Earth-Audiobook/B0085W0LHW) (Audiobook), Alastair Reynolds (1/24/23)
+* [Agency](https://www.amazon.com/gp/product/B072NXSB14/), William Gibson (2/6/23)
+
+
 
 ### Backlog (Owned)
 * [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
