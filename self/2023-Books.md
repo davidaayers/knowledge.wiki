@@ -90,12 +90,13 @@
 ## Fiction
 
 ### Reading
-* [On the Steel Breeze](https://www.audible.com/pd/On-the-Steel-Breeze-Audiobook/B00JMPC4SU) (Audiobook), Alastair Reynolds
+* [Poseidon's Wake](https://www.audible.com/pd/Poseidons-Wake-Audiobook/B0163BF4CI) (Audiobook), Alastair Reynolds 
 
 ### Finished
 * [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson (1/20/23)
 * [Blue Remembered Earth](https://www.audible.com/pd/Blue-Remembered-Earth-Audiobook/B0085W0LHW) (Audiobook), Alastair Reynolds (1/24/23)
 * [Agency](https://www.amazon.com/gp/product/B072NXSB14/), William Gibson (2/6/23)
+* [On the Steel Breeze](https://www.audible.com/pd/On-the-Steel-Breeze-Audiobook/B00JMPC4SU) (Audiobook), Alastair Reynolds (2/17/23)
 
 
 
