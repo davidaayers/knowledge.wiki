@@ -90,13 +90,15 @@
 ## Fiction
 
 ### Reading
-* [Poseidon's Wake](https://www.audible.com/pd/Poseidons-Wake-Audiobook/B0163BF4CI) (Audiobook), Alastair Reynolds 
+* [Permafrost](https://www.audible.com/pd/Permafrost-Audiobook/1250264324) (Audiobook), Alastair Reynolds
 
 ### Finished
 * [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson (1/20/23)
 * [Blue Remembered Earth](https://www.audible.com/pd/Blue-Remembered-Earth-Audiobook/B0085W0LHW) (Audiobook), Alastair Reynolds (1/24/23)
 * [Agency](https://www.amazon.com/gp/product/B072NXSB14/), William Gibson (2/6/23)
 * [On the Steel Breeze](https://www.audible.com/pd/On-the-Steel-Breeze-Audiobook/B00JMPC4SU) (Audiobook), Alastair Reynolds (2/17/23)
+* [Poseidon's Wake](https://www.audible.com/pd/Poseidons-Wake-Audiobook/B0163BF4CI) (Audiobook), Alastair Reynolds (3/7/23)
+* [Century Rain](https://www.audible.com/pd/Century-Rain-Audiobook/B003OFT8M4) (Audiobook), Alistair Reynolds (3/18/23)
 
 
 
@@ -111,5 +113,4 @@
 * [Sixteenth Watch](https://www.amazon.com/Sixteenth-Watch-Myke-Cole-ebook/dp/B07NTZ2S98), Myke Cole
 * [An Absolutely Remarkable Thing](https://www.amazon.com/An-Absolutely-Remarkable-Thing-audiobook/dp/B079J4CY2N/)
 * [The Book of Accidents](https://www.audible.com/pd/The-Book-of-Accidents-Audiobook/0593213823?qid=1631541852), Chuck Wendig
-
 
