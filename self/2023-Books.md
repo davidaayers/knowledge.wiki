@@ -89,12 +89,13 @@
 * [Docs for Developers: An Engineer’s Field Guide to Technical Writing](https://www.amazon.com/Docs-Developers-Engineers-Technical-Writing/dp/1484272161/)
 * https://www.amazon.com/Software-Architect-Elevator-Redefining-Architects/dp/149207754
 * [Dynamic Reteaming](https://www.amazon.com/gp/product/1733567216/)
+* [Assessing Agile Quality Practices with QPAM](https://leanpub.com/qualityassessmentpracticesmodelqpam)
+* [Holistic Testing mini-book](https://agiletestingfellow.com/)
 
 ## Fiction
 
 ### Reading
-* [Eyes of the Void](https://www.audible.com/pd/Eyes-of-the-Void-Audiobook/B09VK6R673) (Audiobook), Adrian Tchaikovsky
-
+* [Cage of Souls](https://www.audible.com/pd/Cage-of-Souls-Audiobook/B0BTDSTWG9) (Audiobook), Adrian Tchaikovsky 
 
 ### Finished
 * [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson (1/20/23)
@@ -105,6 +106,7 @@
 * [Century Rain](https://www.audible.com/pd/Century-Rain-Audiobook/B003OFT8M4) (Audiobook), Alistair Reynolds (3/18/23)
 * [Permafrost](https://www.audible.com/pd/Permafrost-Audiobook/1250264324) (Audiobook), Alastair Reynolds (3/21/23)
 * [Children of Memory](https://www.audible.com/pd/Children-of-Memory-Audiobook/B0B8446C65) (Audiobook), Adrian Tchaikovsky (3/29/23)
+* [Eyes of the Void](https://www.audible.com/pd/Eyes-of-the-Void-Audiobook/B09VK6R673) (Audiobook), Adrian Tchaikovsky (5/1/2023)
 
 
 ### Backlog (Owned)
@@ -112,6 +114,7 @@
 * [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
 * [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
+* [In the Stacks](https://brandnewbox.com/inthestacks/) - Not a book, an online thing by Robin Sloan
  
 ### Wishlist
 * [This is How You Lose the Time War](https://www.amazon.com/This-How-You-Lose-Time-ebook/dp/B07MNG496J), Amal El-Mohtar & Max Gladstone 
