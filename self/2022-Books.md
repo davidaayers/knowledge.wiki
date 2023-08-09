@@ -16,7 +16,7 @@
 * [Inhibitor Phase, Relevation Space, Book 7](https://www.audible.com/pd/Inhibitor-Phase-Audiobook/B09F8VYDVH) (Audiobook), Alastair Reynolds (3/4/2022)
 * [The Broken Room](https://www.audible.com/pd/The-Broken-Room-Audiobook/B09SGQ1B44) (Audiobook), Peter Clines (3/11/2022)
 * [The Kaiju Preservation Society](https://www.audible.com/pd/The-Kaiju-Preservation-Society-Audiobook/B098G33RYH) (Audiobook), John Scalzi (3/24/2022)
-* [Impact Winter](https://www.audible.com/pd/Impact-Winter-Audiobook/B09PSLLWFG) (Audiobook), Travis Beacham (4/1/2022)
+* [Impact Winter, Season 1](https://www.audible.com/pd/Impact-Winter-Audiobook/B09PSLLWFG) (Audiobook), Travis Beacham (4/1/2022)
 * [Harrow the Ninth](https://www.audible.com/pd/Harrow-the-Ninth-Audiobook/1980004935) (Audiobook), Tamsyn Muir (4/25/2022)
 * [Day Zero](https://www.audible.com/pd/Day-Zero-Audiobook/0063097877) (Audiobook), C. Robert Cargill (5/14/2022)
 * [The Book of Koli](https://www.audible.com/pd/The-Book-of-Koli-Audiobook/1549182749) (Audiobook), M.R. Carey (6/13/2022)

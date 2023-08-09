@@ -4,6 +4,9 @@
 
 ### Reading
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
+* [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC)
+* [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
+
 
 ### Finished
 * [Outlive: The Science and Art of Longevity ](https://www.audible.com/pd/Outlive-Audiobook/B0B6444XS3), Dr. Peter Attia (Audiobook) (4/13/23)
@@ -30,7 +33,6 @@
 
 * [Storyworthy: Engage, Teach, Persuade, and Change Your Life through the Power of Storytelling](https://www.amazon.com/Storyworthy-Engage-Persuade-through-Storytelling/dp/1608685489/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1643726769&sr=8-1)
 * [Getting to Nimble: How to Transform Your Company into a Digital Leader](https://www.amazon.com/Getting-Nimble-Transform-Company-Digital-ebook/dp/B08PQ2BHQT/)
-* [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC)
 * [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402), David J. Anderson
 * [INSPIRED: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507/ref=sr_1_1?ie=UTF8&qid=1550764603&sr=8-1&keywords=inspired+by+marty+cagan), Marty Cagan
 * [How to Think](https://www.amazon.com/gp/product/0451499603?tag=randohouseinc19502-20), Alan Jacobs
@@ -41,7 +43,6 @@
 * [7 Rules for Positive, Productive Change](https://www.amazon.com/Rules-Positive-Productive-Change-Results-ebook/dp/B07R1ZLFVC/), Esther Derby
 * [Behind Closed Doors: Secrets of Great Management](https://www.amazon.com/gp/product/0976694026/ref=dbs_a_def_rwt_bibl_vppi_i2), Esther Derby
 * [Team Topologies: Organizing Business and Technology Teams for Fast Flow](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1558946985&sr=8-1), by Matthew Skelton, Manuel Pais
-* [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
 * [Difficult Conversations: How to Discuss What Matters Most](https://www.amazon.com/Difficult-Conversations-Discuss-What-Matters/dp/0143118447/ref=sr_1_3?crid=352RV2HSL4LJT&keywords=difficult+conversations&qid=1565654039&s=gateway&sprefix=difficult+c%2Caps%2C175&sr=8-3), y Douglas Stone, Bruce Patton, Sheila Heen
 * [The Making of a Manager: What to Do When Everyone Looks to You](https://www.amazon.com/Making-Manager-What-Everyone-Looks/dp/0735219567/ref=pd_sim_14_6/134-5257870-6462449?_encoding=UTF8&pd_rd_i=0735219567&pd_rd_r=184f0dac-7f3c-11e9-b0f3-5fc5494b71c2&pd_rd_w=2xjmH&pd_rd_wg=emVmo&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=7AGVT7VJY3HEGQR5NM85&psc=1&refRID=7AGVT7VJY3HEGQR5NM85), Julie Zhuo
 * [How to Invent Everything: A Survival Guide for the Stranded Time Traveler](https://www.amazon.com/How-Invent-Everything-Survival-Stranded/dp/073522014X), Ryan North
@@ -91,11 +92,15 @@
 * [Dynamic Reteaming](https://www.amazon.com/gp/product/1733567216/)
 * [Assessing Agile Quality Practices with QPAM](https://leanpub.com/qualityassessmentpracticesmodelqpam)
 * [Holistic Testing mini-book](https://agiletestingfellow.com/)
+* [Good to Great](https://www.amazon.com/Good-to-Great-Jim-Collins-audiobook/dp/B003VXI5MS/)
+* [Turning the Flywheel](https://www.amazon.com/Turning-Flywheel-Jim-Collins-audiobook/dp/B07MXPB17B/) (Companion to Good to Great)
+* [Writing Tools](https://www.hachettebookgroup.com/titles/roy-peter-clark/writing-tools-10th-anniversary-edition/9780316014991/)
+* https://www.profound-deming.com/
 
 ## Fiction
 
 ### Reading
-* [Cage of Souls](https://www.audible.com/pd/Cage-of-Souls-Audiobook/B0BTDSTWG9) (Audiobook), Adrian Tchaikovsky 
+* [Before They Are Hanged](https://www.audible.com/pd/Before-They-Are-Hanged-Audiobook/B014LL69TO) (Audiobook), Joe Abercrombie
 
 ### Finished
 * [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson (1/20/23)
@@ -106,13 +111,16 @@
 * [Century Rain](https://www.audible.com/pd/Century-Rain-Audiobook/B003OFT8M4) (Audiobook), Alistair Reynolds (3/18/23)
 * [Permafrost](https://www.audible.com/pd/Permafrost-Audiobook/1250264324) (Audiobook), Alastair Reynolds (3/21/23)
 * [Children of Memory](https://www.audible.com/pd/Children-of-Memory-Audiobook/B0B8446C65) (Audiobook), Adrian Tchaikovsky (3/29/23)
-* [Eyes of the Void](https://www.audible.com/pd/Eyes-of-the-Void-Audiobook/B09VK6R673) (Audiobook), Adrian Tchaikovsky (5/1/2023)
+* [Eyes of the Void](https://www.audible.com/pd/Eyes-of-the-Void-Audiobook/B09VK6R673) (Audiobook), Adrian Tchaikovsky (5/1/23)
+* [Cage of Souls](https://www.audible.com/pd/Cage-of-Souls-Audiobook/B0BTDSTWG9) (Audiobook), Adrian Tchaikovsky (5/23/23)
+* [Lords of Uncreation](https://www.audible.com/pd/Lords-of-Uncreation-Audiobook/B0BJ49MY6L), Adrian Tchaikovsky (6/21/23)
+* [Terminal World](https://www.audible.com/pd/Terminal-World-Audiobook/B003OFR65K), Alastair Reynolds (Audiobook) (7/14/23)
+* [Impact Winter, Season 2](https://www.audible.com/pd/Impact-Winter-Season-2-Audiobook/B0C66LN3JW), Travis Beacham (7/24/23)
+* [The Blade Itself](https://www.audible.com/pd/The-Blade-Itself-Audiobook/B014LL6R5U) (Audiobook), Joe Abercrombie (8/9/23)
+
 
 
 ### Backlog (Owned)
-* [The Raw Shark Texts](https://www.amazon.com/Raw-Shark-Texts-Novel/dp/1841959111/ref=sr_1_fkmrnull_1?crid=34AVNXK278NQN&keywords=raw+shark+text&qid=1548194481&sprefix=raw+shark%2Caps%2C156&sr=8-1-fkmrnull), Steven Hall
-* [The Teleportation Accident](https://www.amazon.com/Teleportation-Accident-Novel-Ned-Beauman/dp/1620400227/ref=sr_1_1?crid=301PB7DIYLDZO&keywords=the+teleportation+accident&qid=1548194548&sprefix=the+teleportation+%2Caps%2C162&sr=8-1), Ned Beauman
-* [Infinite Jest](https://www.amazon.com/Infinite-Jest-David-Foster-Wallace/dp/0316066524/ref=sr_1_1?crid=AKEGLZE2D3L9&keywords=infinite+jest&qid=1559489069&s=gateway&sprefix=infinite+jest%2Caps%2C179&sr=8-1), David Foster Wallace
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
 * [In the Stacks](https://brandnewbox.com/inthestacks/) - Not a book, an online thing by Robin Sloan
  
