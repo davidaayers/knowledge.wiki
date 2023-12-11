@@ -96,11 +96,12 @@
 * [Turning the Flywheel](https://www.amazon.com/Turning-Flywheel-Jim-Collins-audiobook/dp/B07MXPB17B/) (Companion to Good to Great)
 * [Writing Tools](https://www.hachettebookgroup.com/titles/roy-peter-clark/writing-tools-10th-anniversary-edition/9780316014991/)
 * https://www.profound-deming.com/
+* https://themoodelevator.com
 
 ## Fiction
 
 ### Reading
-* [Before They Are Hanged](https://www.audible.com/pd/Before-They-Are-Hanged-Audiobook/B014LL69TO) (Audiobook), Joe Abercrombie
+* [The Heroes](https://www.audible.com/pd/The-Heroes-Audiobook/B01A60YYKK) (Audiobook), Joe Abercrombie
 
 ### Finished
 * [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson (1/20/23)
@@ -117,6 +118,9 @@
 * [Terminal World](https://www.audible.com/pd/Terminal-World-Audiobook/B003OFR65K), Alastair Reynolds (Audiobook) (7/14/23)
 * [Impact Winter, Season 2](https://www.audible.com/pd/Impact-Winter-Season-2-Audiobook/B0C66LN3JW), Travis Beacham (7/24/23)
 * [The Blade Itself](https://www.audible.com/pd/The-Blade-Itself-Audiobook/B014LL6R5U) (Audiobook), Joe Abercrombie (8/9/23)
+* [Before They Are Hanged](https://www.audible.com/pd/Before-They-Are-Hanged-Audiobook/B014LL69TO) (Audiobook), Joe Abercrombie (9/5/23)
+* [Last Argument of Kings](https://www.audible.com/pd/Last-Argument-of-Kings-Audiobook/B014LL6Y4O) (Audiobook), Joe Abercrombie (9/25/23)
+* [Best Served Cold](https://www.audible.com/pd/Best-Served-Cold-Audiobook/B016N7P4OU) (Audiobook), Joe Abercrombie (12/7/23)
 
 
 
