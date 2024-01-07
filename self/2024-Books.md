@@ -3,9 +3,13 @@
 ## Non-Fiction
 
 ### Reading
-* [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
-* [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC)
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
+* [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
+* [The Go-Giver](https://www.amazon.com/gp/product/B00YBBKLKS/)
+
+### Finished
+* [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC) (1/7/24)
+
 
 ### Backlog (Owned)
 * [Crucial Conversations](https://www.amazon.com/dp/1260474186), Joseph Grenny (et al)
@@ -96,9 +100,10 @@
 ## Fiction
 
 ### Reading
-* [The Heroes](https://www.audible.com/pd/The-Heroes-Audiobook/B01A60YYKK) (Audiobook), Joe Abercrombie
+* [Red Country](https://www.audible.com/pd/Red-Country-Audiobook/B00A0XYUTE) (Audiobook), Joe Abercrombie
 
 ### Finished
+* [The Heroes](https://www.audible.com/pd/The-Heroes-Audiobook/B01A60YYKK) (Audiobook), Joe Abercrombie (1/4/24)
 
 
 ### Backlog (Owned)
