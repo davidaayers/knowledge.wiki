@@ -5,11 +5,11 @@
 ### Reading
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
-* [The Go-Giver](https://www.amazon.com/gp/product/B00YBBKLKS/)
 
 ### Finished
-* [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC) (1/7/24)
-
+* [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC), Richard Rumelt (1/7/24)
+* [The Go-Giver](https://www.amazon.com/gp/product/B00YBBKLKS/), Bob Berg & John Mann (1/8/24)
+* [Atomic Habits](https://www.audible.com/pd/Atomic-Habits-Audiobook/1524779261) (Audiobook), James Clear (2/8/24)
 
 ### Backlog (Owned)
 * [Crucial Conversations](https://www.amazon.com/dp/1260474186), Joseph Grenny (et al)
@@ -96,14 +96,17 @@
 * [Writing Tools](https://www.hachettebookgroup.com/titles/roy-peter-clark/writing-tools-10th-anniversary-edition/9780316014991/)
 * https://www.profound-deming.com/
 * https://themoodelevator.com
+* [The Power of Intuition](https://www.amazon.com/dp/0385502893), Gary Klein
 
 ## Fiction
 
 ### Reading
-* [Red Country](https://www.audible.com/pd/Red-Country-Audiobook/B00A0XYUTE) (Audiobook), Joe Abercrombie
+* [The Trouble With Peace](https://www.audible.com/pd/The-Trouble-with-Peace-Audiobook/1478916605) (Audiobook), Joe Abercrombie
 
 ### Finished
 * [The Heroes](https://www.audible.com/pd/The-Heroes-Audiobook/B01A60YYKK) (Audiobook), Joe Abercrombie (1/4/24)
+* [Red Country](https://www.audible.com/pd/Red-Country-Audiobook/B00A0XYUTE) (Audiobook), Joe Abercrombie (1/18/24)
+* [A Little Hatred](https://www.audible.com/pd/A-Little-Hatred-Audiobook/1478916591) (Audiobook), Joe Abercrombie (2/6/24)
 
 
 ### Backlog (Owned)
