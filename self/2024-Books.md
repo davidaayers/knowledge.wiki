@@ -3,16 +3,18 @@
 ## Non-Fiction
 
 ### Reading
-* [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
+* [Crucial Conversations](https://www.amazon.com/dp/1260474186) (Audiobook), Joseph Grenny (et al)
 
 ### Finished
 * [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC), Richard Rumelt (1/7/24)
 * [The Go-Giver](https://www.amazon.com/gp/product/B00YBBKLKS/), Bob Berg & John Mann (1/8/24)
 * [Atomic Habits](https://www.audible.com/pd/Atomic-Habits-Audiobook/1524779261) (Audiobook), James Clear (2/8/24)
+* [The Acid Watcher Diet](https://www.audible.com/pd/The-Acid-Watcher-Diet-Audiobook/0593340213) (Audiobook), Jonathan Aviv (2/19/24)
+* [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen (2/22/24)
+
 
 ### Backlog (Owned)
-* [Crucial Conversations](https://www.amazon.com/dp/1260474186), Joseph Grenny (et al)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
 * [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
@@ -97,19 +99,17 @@
 * https://www.profound-deming.com/
 * https://themoodelevator.com
 * [The Power of Intuition](https://www.amazon.com/dp/0385502893), Gary Klein
+* The Design of Everyday Things
 
 ## Fiction
 
 ### Reading
-* [The Trouble With Peace](https://www.audible.com/pd/The-Trouble-with-Peace-Audiobook/1478916605) (Audiobook), Joe Abercrombie
-
-### Finished
-* [The Heroes](https://www.audible.com/pd/The-Heroes-Audiobook/B01A60YYKK) (Audiobook), Joe Abercrombie (1/4/24)
-* [Red Country](https://www.audible.com/pd/Red-Country-Audiobook/B00A0XYUTE) (Audiobook), Joe Abercrombie (1/18/24)
-* [A Little Hatred](https://www.audible.com/pd/A-Little-Hatred-Audiobook/1478916591) (Audiobook), Joe Abercrombie (2/6/24)
-
+* [The Black Cauldron](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 
 ### Backlog (Owned)
+* [The Castle of Llyr](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
+* [Taran, Wanderer](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
+* [The High King](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
 * [In the Stacks](https://brandnewbox.com/inthestacks/) - Not a book, an online thing by Robin Sloan
  
@@ -118,4 +118,13 @@
 * [Sixteenth Watch](https://www.amazon.com/Sixteenth-Watch-Myke-Cole-ebook/dp/B07NTZ2S98), Myke Cole
 * [An Absolutely Remarkable Thing](https://www.amazon.com/An-Absolutely-Remarkable-Thing-audiobook/dp/B079J4CY2N/)
 * [The Book of Accidents](https://www.audible.com/pd/The-Book-of-Accidents-Audiobook/0593213823?qid=1631541852), Chuck Wendig
+* [Blindsight](https://www.goodreads.com/en/book/show/48484)
 
+### Finished
+* [The Heroes](https://www.audible.com/pd/The-Heroes-Audiobook/B01A60YYKK) (Audiobook), Joe Abercrombie (1/4/24)
+* [Red Country](https://www.audible.com/pd/Red-Country-Audiobook/B00A0XYUTE) (Audiobook), Joe Abercrombie (1/18/24)
+* [A Little Hatred](https://www.audible.com/pd/A-Little-Hatred-Audiobook/1478916591) (Audiobook), Joe Abercrombie (2/6/24)
+* [The Trouble With Peace](https://www.audible.com/pd/The-Trouble-with-Peace-Audiobook/1478916605) (Audiobook), Joe Abercrombie (3/1/24)
+* [The Book of Three](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (3/13/24)
+* [The Wisdom of Crowds](https://www.audible.com/pd/The-Wisdom-of-Crowds-Audiobook/1478916613) (Audiobook), Joe Abercrombie (3/19/24)
+* [Machine Vendetta](https://www.audible.com/pd/Machine-Vendetta-Audiobook/B0BWH5GVYS) (Audiobook), Alastair Reynolds (3/28/24)
