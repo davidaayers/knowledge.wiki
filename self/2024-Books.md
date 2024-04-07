@@ -4,7 +4,6 @@
 
 ### Reading
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
-* [Crucial Conversations](https://www.amazon.com/dp/1260474186) (Audiobook), Joseph Grenny (et al)
 
 ### Finished
 * [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC), Richard Rumelt (1/7/24)
@@ -12,6 +11,7 @@
 * [Atomic Habits](https://www.audible.com/pd/Atomic-Habits-Audiobook/1524779261) (Audiobook), James Clear (2/8/24)
 * [The Acid Watcher Diet](https://www.audible.com/pd/The-Acid-Watcher-Diet-Audiobook/0593340213) (Audiobook), Jonathan Aviv (2/19/24)
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen (2/22/24)
+* [Crucial Conversations](https://www.amazon.com/dp/1260474186) (Audiobook), Joseph Grenny (et al) (4/5/24)
 
 
 ### Backlog (Owned)
@@ -105,6 +105,7 @@
 
 ### Reading
 * [The Black Cauldron](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
+* [Red Rising](https://www.audible.com/pd/Red-Rising-Audiobook/B00I2VWW5U) (Audiobook), Pierce Brown
 
 ### Backlog (Owned)
 * [The Castle of Llyr](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
