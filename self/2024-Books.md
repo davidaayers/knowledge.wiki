@@ -105,7 +105,7 @@
 
 ### Reading
 * [The Black Cauldron](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
-* [Red Rising](https://www.audible.com/pd/Red-Rising-Audiobook/B00I2VWW5U) (Audiobook), Pierce Brown
+* [Golden Son](https://www.audible.com/pd/Golden-Son-Audiobook/B00R6S1RCY) (Audiobook)
 
 ### Backlog (Owned)
 * [The Castle of Llyr](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
@@ -129,3 +129,4 @@
 * [The Book of Three](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (3/13/24)
 * [The Wisdom of Crowds](https://www.audible.com/pd/The-Wisdom-of-Crowds-Audiobook/1478916613) (Audiobook), Joe Abercrombie (3/19/24)
 * [Machine Vendetta](https://www.audible.com/pd/Machine-Vendetta-Audiobook/B0BWH5GVYS) (Audiobook), Alastair Reynolds (3/28/24)
+* [Red Rising](https://www.audible.com/pd/Red-Rising-Audiobook/B00I2VWW5U) (Audiobook), Pierce Brown (4/17/24)
