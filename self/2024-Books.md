@@ -13,7 +13,6 @@
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen (2/22/24)
 * [Crucial Conversations](https://www.amazon.com/dp/1260474186) (Audiobook), Joseph Grenny (et al) (4/5/24)
 
-
 ### Backlog (Owned)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
 * [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
@@ -100,15 +99,15 @@
 * https://themoodelevator.com
 * [The Power of Intuition](https://www.amazon.com/dp/0385502893), Gary Klein
 * The Design of Everyday Things
+* https://jackdanger.com/books/executive-engineering/
 
 ## Fiction
 
 ### Reading
-* [Sharp Ends: Stories from the World of the First Law](https://www.audible.com/pd/Sharp-Ends-Audiobook/B01DWED6TC) (Audiobook), Joe Abercrombie
-* [The Black Cauldron](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
+* [Dark Age](https://www.audible.com/pd/Dark-Age-Audiobook/1980000174) (Audiobook), Pierce Brown
+* [The Castle of Llyr](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 
 ### Backlog (Owned)
-* [The Castle of Llyr](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 * [Taran, Wanderer](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 * [The High King](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
@@ -130,4 +129,11 @@
 * [The Wisdom of Crowds](https://www.audible.com/pd/The-Wisdom-of-Crowds-Audiobook/1478916613) (Audiobook), Joe Abercrombie (3/19/24)
 * [Machine Vendetta](https://www.audible.com/pd/Machine-Vendetta-Audiobook/B0BWH5GVYS) (Audiobook), Alastair Reynolds (3/28/24)
 * [Red Rising](https://www.audible.com/pd/Red-Rising-Audiobook/B00I2VWW5U) (Audiobook), Pierce Brown (4/17/24)
-* [Golden Son](https://www.audible.com/pd/Golden-Son-Audiobook/B00R6S1RCY) (Audiobook) (4/30/24)
+* [Golden Son](https://www.audible.com/pd/Golden-Son-Audiobook/B00R6S1RCY) (Audiobook), Pierce Brown (4/30/24)
+* [Sharp Ends: Stories from the World of the First Law](https://www.audible.com/pd/Sharp-Ends-Audiobook/B01DWED6TC) (Audiobook), Joe Abercrombie (5/9/24)
+* [Morning Star](https://www.audible.com/pd/Morning-Star-Audiobook/B019NMZ6FE) (Audiobook), Pierce Brown
+(5/25/24)
+* [The Black Cauldron](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (6/4/24)
+* [Iron Gold](https://www.audible.com/pd/Iron-Gold-Audiobook/B074NBTRGL) (Audiobook), Pierce Brown (6/18/24)
+* [Moonbound](https://www.audible.com/pd/Moonbound-Audiobook/B0CKM2MVVM) (Audiobook), Robin Sloan (6/24/24)
+
