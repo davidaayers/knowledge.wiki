@@ -4,6 +4,8 @@
 
 ### Reading
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
+* [The Engineering Executive's Primer](https://www.amazon.com/gp/product/B0CV4QGPXD/), Will Larson
+* [Adult Children of Emotionally Immature Parents](https://www.audible.com/pd/Adult-Children-of-Emotionally-Immature-Parents-Audiobook/B01F2M2GDO) (Audiobook), Lindsay C. Gibson
 
 ### Finished
 * [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC), Richard Rumelt (1/7/24)
@@ -12,6 +14,8 @@
 * [The Acid Watcher Diet](https://www.audible.com/pd/The-Acid-Watcher-Diet-Audiobook/0593340213) (Audiobook), Jonathan Aviv (2/19/24)
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen (2/22/24)
 * [Crucial Conversations](https://www.amazon.com/dp/1260474186) (Audiobook), Joseph Grenny (et al) (4/5/24)
+* [Dare to Lead: Brave Work. Tough Conversations. Whole Hearts](https://www.audible.com/pd/Dare-to-Lead-Audiobook/B07DJYBXNC) (Audiobook), Brene Brown (8/29/24)
+
 
 ### Backlog (Owned)
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
@@ -104,12 +108,8 @@
 ## Fiction
 
 ### Reading
-* [Dark Age](https://www.audible.com/pd/Dark-Age-Audiobook/1980000174) (Audiobook), Pierce Brown
-* [The Castle of Llyr](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 
 ### Backlog (Owned)
-* [Taran, Wanderer](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
-* [The High King](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
 * [In the Stacks](https://brandnewbox.com/inthestacks/) - Not a book, an online thing by Robin Sloan
  
@@ -136,4 +136,15 @@
 * [The Black Cauldron](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (6/4/24)
 * [Iron Gold](https://www.audible.com/pd/Iron-Gold-Audiobook/B074NBTRGL) (Audiobook), Pierce Brown (6/18/24)
 * [Moonbound](https://www.audible.com/pd/Moonbound-Audiobook/B0CKM2MVVM) (Audiobook), Robin Sloan (6/24/24)
+* [Dark Age](https://www.audible.com/pd/Dark-Age-Audiobook/1980000174) (Audiobook), Pierce Brown (7/12/24)
+* [Light Bringer](https://www.audible.com/pd/Light-Bringer-Audiobook/B0C28WLQP1) (Audiobook), Pierce Brow (7/25/24)
+* [Infinity Gate](https://www.audible.com/pd/Infinity-Gate-Audiobook/B0B8453CW2) (Audiobook), M.R. Carey (8/2/24)
+* [Echo of Worlds](https://www.audible.com/pd/Echo-of-Worlds-Audiobook/B0CKNMGPYB) (Audiobook), M.R. Carey (8/14/24)
+* [The Mercy of Gods: Captive's War, Book 1](https://www.audible.com/pd/The-Mercy-of-Gods-Audiobook/B0CQZ5167B) (Audiobook), James S.A. Corey (8/23/24)
+* [The Castle of Llyr](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (9/5/24)
+* [Taran, Wanderer](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (9/13/24)
+* [Impact Winter, Season 3](https://www.audible.com/pd/Impact-Winter-Season-3-Audiobook/B0D6GQWSBK), Travis Beacham (9/19/24)
+* [The High King](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (9/24/24)
+* [Not Till We Are Lost](https://www.audible.com/pd/Not-Till-We-Are-Lost-Audiobook/B0CW23CC7L) Audiobook, Dennis E. Taylor (9/26/24)
+
 
