@@ -1,11 +1,10 @@
-*2024 Books, Reading, Backlog (Owned), Wishlist, Finished* ([2023 Books](2023-Books))
+*2024 Books & Other Media, Reading, Backlog (Owned), Wishlist, Finished* ([2023 Books](2023-Books))
 
 ## Non-Fiction
 
 ### Reading
 * [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.amazon.com/dp/055338371X), Daniel Goleman
 * [The Engineering Executive's Primer](https://www.amazon.com/gp/product/B0CV4QGPXD/), Will Larson
-* [Adult Children of Emotionally Immature Parents](https://www.audible.com/pd/Adult-Children-of-Emotionally-Immature-Parents-Audiobook/B01F2M2GDO) (Audiobook), Lindsay C. Gibson
 
 ### Finished
 * [Good Strategy/Bad Strategy](https://www.amazon.com/dp/B004J4WKEC), Richard Rumelt (1/7/24)
@@ -15,9 +14,12 @@
 * [Thanks for the Feedback: The Science and Art of Receiving Feedback Well](https://www.amazon.com/Thanks-Feedback-Science-Receiving-Well/dp/0143127136/ref=sr_1_1?crid=9RIENX0FOT3T&keywords=thanks+for+the+feedback&qid=1565653964&s=gateway&sprefix=thanks+for+the+fee%2Caps%2C173&sr=8-1), by Douglas Stone, Sheila Heen (2/22/24)
 * [Crucial Conversations](https://www.amazon.com/dp/1260474186) (Audiobook), Joseph Grenny (et al) (4/5/24)
 * [Dare to Lead: Brave Work. Tough Conversations. Whole Hearts](https://www.audible.com/pd/Dare-to-Lead-Audiobook/B07DJYBXNC) (Audiobook), Brene Brown (8/29/24)
+* [Adult Children of Emotionally Immature Parents](https://www.audible.com/pd/Adult-Children-of-Emotionally-Immature-Parents-Audiobook/B01F2M2GDO) (Audiobook), Lindsay C. Gibson (10/2/24)
 
 
 ### Backlog (Owned)
+* High Output Management - Recommended by Tim Lobner
+* The Hard Thing About Hard Things - Recommended by Tim Lobner
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/ref=sr_1_2?crid=2FWM6KQW7N77K&keywords=domain+driven+design&qid=1548194577&sprefix=domain+%2Caps%2C165&sr=8-2), Eric Evans
 * [Scarcity: Why Having Too Little Means So Much](https://www.amazon.com/Scarcity-Having-Little-Means-Much/dp/0805092641/ref=sr_1_1?keywords=scarcity&qid=1548193719&s=Books&sr=1-1), by Sendhil Mullainathan & Eldar Shafir
 * [Mindset](https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck/dp/1400062756/ref=sr_1_1?crid=8S7SYAALID42&keywords=mindset+carol+dweck&qid=1548189556&s=Books&sprefix=mindset%2Cstripbooks%2C159&sr=1-1), Carol Dweck
@@ -108,8 +110,10 @@
 ## Fiction
 
 ### Reading
+* [Lonesome Dove](https://www.audible.com/pd/Lonesome-Dove-Audiobook/B09NLB3KND) (Audiobook), Larry McMurtry
 
 ### Backlog (Owned)
+* [Gnomon](https://www.audible.com/pd/Gnomon-Audiobook/1984833758), Nick Harkaway
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
 * [In the Stacks](https://brandnewbox.com/inthestacks/) - Not a book, an online thing by Robin Sloan
  
@@ -146,5 +150,9 @@
 * [Impact Winter, Season 3](https://www.audible.com/pd/Impact-Winter-Season-3-Audiobook/B0D6GQWSBK), Travis Beacham (9/19/24)
 * [The High King](https://www.amazon.com/Chronicles-Prydain-Lloyd-Alexander-ebook/dp/B00FIL33QY/), Lloyd Alexander (9/24/24)
 * [Not Till We Are Lost](https://www.audible.com/pd/Not-Till-We-Are-Lost-Audiobook/B0CW23CC7L) Audiobook, Dennis E. Taylor (9/26/24)
+* [Exodus: The Archimedes Engine](https://www.audible.com/pd/Exodus-The-Archimedes-Engine-Audiobook/B0CTKSG1VB) (Audiobook), Peter F. Hamilton (10/22/24)
+* [Livesuit](https://www.audible.com/pd/Livesuit-Audiobook/B0DG33GL7C) (The Captive's War, Novella) (Audiobook), James S.A. Corey (10/24/24)
+* [I'm Starting to Worry About This Black Box of Doom](https://www.audible.com/pd/Im-Starting-to-Worry-About-This-Black-Box-of-Doom-Audiobook/B0CT4JPXYF) (Audiobook), Jason Pargin (10/29/24)
+* [The Department of Midnight](https://www.departmentofmidnight.com/) (Podcast Audio Drama), Warren Ellis (10/31/24)
 
 
