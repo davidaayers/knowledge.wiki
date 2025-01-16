@@ -1,7 +1,6 @@
 *2022 Books Read* 
 
 ## Non-Fiction
-
 * [A Minute To Think](https://smile.amazon.com/Minute-Think-Reclaim-Creativity-Busyness/dp/0062970259/), Juliet Funt (2/6/2022)
 * [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186), Will Larson (5/23/2022)
 * [The Obesity Code](https://www.audible.com/pd/The-Obesity-Code-Audiobook/B01MYMRVSQ) (Audiobook), Dr. Jason Fung (10/16/2022)
@@ -9,7 +8,6 @@
 
 
 ## Fiction
-
 * [Rise of Empire, Riyria Revelations, Volume 2](https://www.audible.com/pd/Rise-of-Empire-Audiobook/B0081IIZ6Y) (Audiobook), Michael J. Sullivan (1/4/2022)
 * [Heir of Novron, Riyria Revelations, Volume 3 ](https://www.audible.com/pd/Heir-of-Novron-Audiobook/B008UCYCSQ) (Audiobook), Michael J. Sullivan (2/4/2022)
 * [Leviathan Falls, Expanse, Book 9](https://www.audible.com/pd/Leviathan-Falls-Audiobook/1980035962) (Audiobook), James S.A. Corey (2/18/2022)

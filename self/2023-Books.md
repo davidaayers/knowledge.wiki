@@ -1,13 +1,9 @@
 *2023 Books Read*
 
 ## Non-Fiction
-
-### Finished
 * [Outlive: The Science and Art of Longevity ](https://www.audible.com/pd/Outlive-Audiobook/B0B6444XS3), Dr. Peter Attia (Audiobook) (4/13/23)
 
 ## Fiction
-
-### Finished
 * [The Peripheral](https://www.amazon.com/Peripheral-William-Gibson-ebook/dp/B00INIXKV2/), William Gibson (1/20/23)
 * [Blue Remembered Earth](https://www.audible.com/pd/Blue-Remembered-Earth-Audiobook/B0085W0LHW) (Audiobook), Alastair Reynolds (1/24/23)
 * [Agency](https://www.amazon.com/gp/product/B072NXSB14/), William Gibson (2/6/23)
