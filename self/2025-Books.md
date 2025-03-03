@@ -7,6 +7,7 @@
 * [The Engineering Executive's Primer](https://www.amazon.com/gp/product/B0CV4QGPXD/), Will Larson
 
 ### Finished
+* [High Output Management](https://www.audible.com/pd/High-Output-Management-Audiobook/0593459326) (Audiobook), Andrew S. Grove (2/3/25)
 
 
 ### Backlog (Owned)
@@ -27,7 +28,6 @@
 
 ### Wishlist
 
-* High Output Management - Recommended by Tim Lobner
 * https://www.amazon.com/Playing-Win-Strategy-Really-Works/dp/1491528796#customerReviews
 * The Hard Thing About Hard Things - Recommended by Tim Lobner
 * [Storyworthy: Engage, Teach, Persuade, and Change Your Life through the Power of Storytelling](https://www.amazon.com/Storyworthy-Engage-Persuade-through-Storytelling/dp/1608685489/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1643726769&sr=8-1)
@@ -103,8 +103,7 @@
 ## Fiction
 
 ### Reading
-* [Alien Clay](https://www.audible.com/pd/Alien-Clay-Audiobook/B0CLQFYQK8) (Audiobook), Adrian Tchaikovsky
-
+* [The God Thief](https://www.audible.com/pd/The-God-Thief-Audiobook/B074G3YHQD) (Audiobook), Ben Hale
 
 ### Backlog (Owned)
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
@@ -119,3 +118,8 @@
 
 ### Finished
 * [Gnomon](https://www.audible.com/pd/Gnomon-Audiobook/1984833758) (Audiobook), Nick Harkaway (1/15/25)
+* [Alien Clay](https://www.audible.com/pd/Alien-Clay-Audiobook/B0CLQFYQK8) (Audiobook), Adrian Tchaikovsky (1/27/25)
+* [Drumindor - Riyria Chronicles, Book 5](https://www.audible.com/pd/Drumindor-Audiobook/B0D828ZG1Y) (Audiobook), Michael J. Sullivan (2/13/25)
+* [Providence](https://www.audible.com/pd/Providence-Audiobook/0593163508) (Audiobook), Max Barry (1/18/25)
+* [Jack of Thieves](https://www.audible.com/pd/Jack-of-Thieves-Audiobook/B06VX45VH5) (Audiobook), Ben Hale (2/24/25)
+* [Thief in the Myst](https://www.audible.com/pd/Thief-in-the-Myst-Audiobook/B07148X2JD) (Audiobook), Ben Hale (2/28/25)
