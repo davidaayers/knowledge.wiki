@@ -28,6 +28,8 @@
 
 ### Wishlist
 
+* https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X/ref=sr_1_1
+* https://www.amazon.com/Careless-People-Cautionary-Power-Idealism/dp/1250391237/ref=sr_1_1 - Recommended by Virginia Suliman
 * https://www.amazon.com/Playing-Win-Strategy-Really-Works/dp/1491528796#customerReviews
 * The Hard Thing About Hard Things - Recommended by Tim Lobner
 * [Storyworthy: Engage, Teach, Persuade, and Change Your Life through the Power of Storytelling](https://www.amazon.com/Storyworthy-Engage-Persuade-through-Storytelling/dp/1608685489/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1643726769&sr=8-1)
@@ -103,9 +105,11 @@
 ## Fiction
 
 ### Reading
-* [The God Thief](https://www.audible.com/pd/The-God-Thief-Audiobook/B074G3YHQD) (Audiobook), Ben Hale
+* [The Eye of the Bedlam Bride](https://www.audible.com/pd/The-Eye-of-the-Bedlam-Bride-Audiobook/B0CDXWSS5D) (Audiobook), Matt Dinniman
 
 ### Backlog (Owned)
+* [Starter Villain](https://www.audible.com/pd/Starter-Villain-Audiobook/B0C6FPMDGV) (Audiobook), John Scalzi
+* [The Book That Wouldn't Burn](https://www.audible.com/pd/The-Book-That-Wouldnt-Burn-Audiobook/B0B9P72LZC) (Audiobook), Mark Lawrence
 * [Something, Something, Something, Murder](https://nextdraft.com/something-something-something-murder/) - Not a book, but an online serial that was published week by week for Nextdraft.
 * [In the Stacks](https://brandnewbox.com/inthestacks/) - Not a book, an online thing by Robin Sloan
  
@@ -123,3 +127,9 @@
 * [Providence](https://www.audible.com/pd/Providence-Audiobook/0593163508) (Audiobook), Max Barry (1/18/25)
 * [Jack of Thieves](https://www.audible.com/pd/Jack-of-Thieves-Audiobook/B06VX45VH5) (Audiobook), Ben Hale (2/24/25)
 * [Thief in the Myst](https://www.audible.com/pd/Thief-in-the-Myst-Audiobook/B07148X2JD) (Audiobook), Ben Hale (2/28/25)
+* [The God Thief](https://www.audible.com/pd/The-God-Thief-Audiobook/B074G3YHQD) (Audiobook), Ben Hale (3/5/25)
+* [Dungeon Crawler Carl](https://www.audible.com/pd/Dungeon-Crawler-Carl-Audiobook/B08V8B2CGV) (Audiobook), Matt Dinniman (3/13/25)
+* [Carl's Doomsday Scenario](https://www.audible.com/pd/Carls-Doomsday-Scenario-Audiobook/B0934GTSGT) (Audiobook), Matt Dinniman (3/21/25)
+* [The Dungeon Anarchist's Cookbook](https://www.audible.com/pd/The-Dungeon-Anarchists-Cookbook-Audiobook/B094XCNV6G) (Audiobook), Matt Dinniman (4/1/25)
+* [The Gate of the Feral Gods](https://www.audible.com/pd/The-Gate-of-the-Feral-Gods-Audiobook/B09GCYRZRQ) (Audiobook), Matt Dinniman (4/10/25)
+* [The Butcher's Masquerade](https://www.audible.com/pd/The-Butchers-Masquerade-Audiobook/B09ZJ82C7Y) (Audiobook), Matt Dinniman (4/24/25)
